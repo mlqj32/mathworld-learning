@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-up-c3-s2",
+  "title": "分数除以整数",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c3-s2",
+  "relatedTopics": [
+    "primary-g6-up-c3-s1",
+    "primary-g6-up-c3-s3",
+    "primary-g6-up-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握分数除以整数的计算：分母不变，分子除以整数，或乘整数的倒数。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "计算法则",
+      "definition": "分数除以整数（0除外），等于分数乘这个整数的倒数。$\\frac{5}{6}$÷$2=\\frac{5}{6}$×$\\frac{1}{2}=\\frac{5}{12}$。也可理解为分母乘整数：$\\frac{5}{6}$÷$2=\\frac{5}{6×2}$。",
+      "intuition": "除以n等于乘$\\frac{1}{n}$。",
+      "example": "$\\frac{3}{4}$÷$3=\\frac{1}{4}$。",
+      "formula": "$\\frac{a}{b}\\div n=\\frac{a}{b\\times n}$"
+    },
+    {
+      "name": "意义",
+      "definition": "把一个分数平均分成若干份，求每份多少。如把$\\frac{4}{5}kg$平均分成2份，每份$\\frac{2}{5}kg$。",
+      "intuition": "平均分用除法。",
+      "example": "$\\frac{4}{5}$÷$2=\\frac{2}{5}$。"
+    }
+  ],
+  "keyPoints": [
+    "除以整数乘倒数",
+    "分母乘整数方法",
+    "0不能作除数",
+    "结果化最简"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$\\frac{7}{8}÷4=?$",
+      "approach": "×$\\frac{1}{4}$。",
+      "solution": "$\\frac{7}{32}$。"
+    },
+    {
+      "question": "$\\frac{2}{3}÷6=?$",
+      "approach": "2÷6或乘$\\frac{1}{6}$。",
+      "solution": "$\\frac{1}{9}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "分子分母都除",
+      "reason": "只除分子或乘倒数。"
+    },
+    {
+      "mistake": "除以0",
+      "reason": "除数不能为0。"
+    }
+  ],
+  "formulas": [
+    "$\\frac{a}{b}\\div n=\\frac{a}{b\\times n}$"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "senior-bx1-c3-s1",
+  "title": "3.1 函数的概念及其表示",
+  "level": "topic",
+  "parentSection": "senior-bx1-c3-s1",
+  "relatedTopics": [
+    "senior-bx1-c3-s2",
+    "senior-bx1-c3-s3",
+    "senior-bx1-c3-s4"
+  ],
+  "difficulty": 3,
+  "summary": "理解函数的定义域、值域与对应法则三要素，掌握函数的三种表示法（解析法、图象法、列表法），会求简单函数的定义域。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "函数的概念",
+      "definition": "设 A,B 是非空数集，若对 A 中每个 x，按某种对应法则 f 在 B 中有唯一确定的 y 与之对应，则称 f:$A\\to B$为函数，记$y=f(x)$。",
+      "intuition": "函数像一台机器：输入 x，按规则输出唯一 y。",
+      "formula": "$y=f(x)，x\\in D$",
+      "example": "$f(x)=x^2$，x$\\in\\mathbb{R}$，则$f(3)=9$。",
+      "counterexample": "一个 x 对应两个 y（如 $y^2=x$）不是函数，除非限定 y 的取值。"
+    },
+    {
+      "name": "定义域与值域",
+      "definition": "定义域 D 是自变量 x 的取值范围；值域是函数值 $f(x)$ 的集合。",
+      "intuition": "定义域是“允许输入的范围”，值域是“实际输出的范围”。",
+      "example": "$f(x)=\\dfrac1x$的定义域为$\\{x\\mid x\\neq0\\}$。"
+    }
+  ],
+  "keyPoints": [
+    "函数三要素：定义域、值域、对应法则",
+    "同一函数需定义域与对应法则均相同",
+    "求定义域：分母 $\\neq0$，偶次根下$\\geq0$，对数真数 >0"
+  ],
+  "formulas": [
+    "$f(x)=x^2$",
+    "$D_f=\\{x\\mid \\text{使 }f(x)\\text{ 有意义的 }x\\}$",
+    "$y=f(x)\\Leftrightarrow x\\mapsto f(x)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $f(x)=\\sqrt{x-1}+\\dfrac1{x-2}$的定义域。",
+      "approach": "根式与分式分别限制。",
+      "solution": "$x-1\\geq0$且$x\\neq2$，定义域 [$1,2)\\cup(2,+\\infty)$。"
+    },
+    {
+      "question": "判断 $f(x)=x$与$g(t)=t$ 是否为同一函数。",
+      "approach": "比较定义域与法则。",
+      "solution": "是，均为 $\\mathbb{R}$上的恒等对应。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "求定义域时只考虑分母忽略根式",
+      "reason": "多种限制需取交集。"
+    },
+    {
+      "mistake": "认为 $f(x)=x$与$f(x)=x,x\\in[0,1]$ 相同",
+      "reason": "定义域不同则不是同一函数。"
+    }
+  ]
+}

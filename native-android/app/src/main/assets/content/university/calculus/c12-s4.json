@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c12-s4",
+  "title": "第四节 函数展开成幂级数",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c12-s4",
+  "relatedTopics": [
+    "uni-calc-down-c12-s3",
+    "uni-calc-down-c12-s5",
+    "uni-calc-down-c12-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握函数展开成幂级数：直接法与间接法（代入、求导、积分）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "泰勒展开",
+      "definition": "$f(x)=\\sum\\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n$；麦克劳林$x_0=0$。",
+      "intuition": "系数由各阶导数确定。",
+      "example": "$e^x=\\sum x^n/n$!。",
+      "counterexample": "需 f 在 $x_0$ 某邻域有各阶导数且余项趋于零。"
+    },
+    {
+      "name": "间接展开",
+      "definition": "利用已知展开式通过代入、求导、积分得到新展开。",
+      "intuition": "避免重复求高阶导。",
+      "example": "$\\ln(1+x)=\\sum(-1)^{n-1}x^n/n$由$\\int 1/(1+x)$得。",
+      "counterexample": "收敛域可能缩小。"
+    }
+  ],
+  "keyPoints": [
+    "常用：$e^x,\\sin x,\\cos x,\\ln(1+x),(1+x)^\\alpha$",
+    "奇偶性简化系数",
+    "展开阶数与余项"
+  ],
+  "formulas": [
+    "$e^x=\\sum\\frac{x^n}{n!}$",
+    "$\\ln(1+x)=\\sum(-1)^{n-1}\\frac{x^n}{n}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "将 $1/(1+x^2)$ 展开为 x 的幂级数。",
+      "approach": "代入 -$x^2$到$1/(1-u)$。",
+      "solution": "$\\sum(-1)^n x^{2n}$，|$x|<1$。"
+    },
+    {
+      "question": "求 $\\sin x$的麦克劳林展开至$x^5$。",
+      "approach": "各阶导数在 0 取值。",
+      "solution": "$x-x^3/3$!+$x^5/5$!+$\\cdots$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "间接展开忘记收敛域",
+      "reason": "代入后域可能变"
+    },
+    {
+      "mistake": "非解析函数强行泰勒",
+      "reason": "如 $e^{-1/x^2}$ 在 0"
+    }
+  ]
+}

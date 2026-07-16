@@ -1,0 +1,54 @@
+{
+  "id": "primary-g3-up-c1-s1",
+  "title": "观察简单的立体积木",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c1-s1",
+  "relatedTopics": [
+    "primary-g3-up-c1-s2",
+    "primary-g3-up-c1-s3"
+  ],
+  "difficulty": 2,
+  "summary": "从正面、上面、侧面观察简单立体积木，理解同一物体不同方向看到的形状可能不同。",
+  "readingTimeMinutes": 8,
+  "concepts": [
+    {
+      "name": "观察方向",
+      "definition": "从不同方向看同一组积木，看到的平面图形可能不一样。",
+      "intuition": "像看一个盒子，正面是长方形，上面可能是正方形。",
+      "example": "两个叠放的正方体，正面看是竖着的长方形，上面看是正方形。"
+    },
+    {
+      "name": "空间想象",
+      "definition": "根据看到的形状，想象积木是怎么摆的。",
+      "intuition": "看到的只是“一个面”，要想到背后的立体结构。",
+      "example": "看到两个并排的正方形，可能是两个正方体并排。"
+    }
+  ],
+  "keyPoints": [
+    "不同方向看到不同形状",
+    "会描述从哪面看到什么",
+    "动手摆一摆验证"
+  ],
+  "typicalProblems": [
+    {
+      "question": "从上面看两个并排的正方体，看到什么形状？",
+      "approach": "上面看是两个正方形。",
+      "solution": "两个并排的正方形。"
+    },
+    {
+      "question": "从正面看一个圆柱，看到什么？",
+      "approach": "正面看是长方形。",
+      "solution": "长方形。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把立体形状当平面",
+      "reason": "看到的是某个面的形状，不是整个立体。"
+    },
+    {
+      "mistake": "方向搞混",
+      "reason": "明确是从正面、上面还是侧面看。"
+    }
+  ]
+}

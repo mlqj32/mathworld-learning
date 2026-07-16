@@ -1,0 +1,56 @@
+{
+  "id": "primary-g5-up-c6-s4",
+  "title": "组合图形的面积（困难）",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c6-s4",
+  "relatedTopics": [
+    "primary-g5-up-c6-s3",
+    "primary-g5-up-c6-s5",
+    "primary-g5-up-c6-s2"
+  ],
+  "difficulty": 2,
+  "summary": "求由基本图形组成的组合图形面积。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "分割法",
+      "definition": "把组合图形分割成学过的长方形、三角形、平行四边形等，分别求面积再相加。化整为零。L形分成两个长方形。",
+      "intuition": "化整为零。",
+      "example": "L形分成两个长方形。"
+    },
+    {
+      "name": "添补法",
+      "definition": "把组合图形补成大图形，减去多余部分。选分割或添补看哪种简便。补成大形再减。缺角矩形=大矩形-三角形。",
+      "intuition": "补成大形再减。",
+      "example": "缺角矩形=大矩形-三角形。"
+    }
+  ],
+  "keyPoints": [
+    "分割或添补",
+    "分别求面积",
+    "相加或相减",
+    "单位统一"
+  ],
+  "typicalProblems": [
+    {
+      "question": "长方形上切三角形，怎么求面积？",
+      "approach": "分割或添补。",
+      "solution": "长方形面积减三角形。"
+    },
+    {
+      "question": "两个相同梯形拼平行四边形？",
+      "approach": "利用公式关系。",
+      "solution": "梯形面积=平行四边形÷2。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "重复计算",
+      "reason": "每块只算一次。"
+    },
+    {
+      "mistake": "漏算一块",
+      "reason": "检查分割完整。"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "primary-g5-up-c6-s3",
+  "title": "梯形的面积",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c6-s3",
+  "relatedTopics": [
+    "primary-g5-up-c6-s2",
+    "primary-g5-up-c6-s4",
+    "primary-g5-up-c6-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握梯形面积公式$S=(a+b)h$÷2。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "面积公式",
+      "definition": "梯形面积=（上底+下底）×高÷2。两个完全一样的梯形可拼成平行四边形推导。平均底乘高。上底3下底5高4，S=(3+5)$×4÷$2=16。相关公式：S=$\\frac{(a+b)h}{2}$",
+      "intuition": "平均底乘高。",
+      "example": "上底3下底5高4，S=(3+5)$×4÷$2=16$。",
+      "formula": "$S=\\frac{(a+b)h}{2}$"
+    },
+    {
+      "name": "底与高",
+      "definition": "上底、下底是平行的两边，高是两条底间的垂直距离。高垂直于两底。直角梯形的高就是腰。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "高垂直于两底。",
+      "example": "直角梯形的高就是腰。"
+    }
+  ],
+  "keyPoints": [
+    "$S=($上+下)×高÷2",
+    "高垂直两底",
+    "单位平方",
+    "会逆求"
+  ],
+  "typicalProblems": [
+    {
+      "question": "上4下6高5面积？",
+      "approach": "(4+6)×5÷2。",
+      "solution": "25。"
+    },
+    {
+      "question": "$S=20$，上下底和8，高？",
+      "approach": "20×2÷8。",
+      "solution": "5。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忘除以2",
+      "reason": "梯形公式有÷2。"
+    },
+    {
+      "mistake": "腰当高",
+      "reason": "高必须垂直底。"
+    }
+  ],
+  "formulas": [
+    "$S=\\frac{(a+b)h}{2}$"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c1-s4",
+  "title": "§4 等可能概型(古典概型)",
+  "level": "topic",
+  "parentSection": "uni-prob-c1-s4",
+  "relatedTopics": [
+    "uni-prob-c1-s3",
+    "uni-prob-c1-s5",
+    "uni-prob-c1-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握古典概型：有限样本空间、等可能假设及计数法求概率。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "古典概型",
+      "definition": "试验样本空间有限 $\\Omega=\\{\\omega_1,\\ldots,\\omega_n\\}$，且每个样本点等可能：$P(A)=|A|/|\\Omega|$。",
+      "intuition": "计数问题。",
+      "example": "公平骰子 P($\\text{得6})=1/6$。",
+      "counterexample": "等可能假设需验证（对称、随机抽样等）。",
+      "formula": "$P(A)=\\frac{|A|}{|\\Omega|}$"
+    },
+    {
+      "name": "计数原理",
+      "definition": "乘法原理、排列 $P_n^m$、组合$C_n^m$；注意有序与无序。",
+      "intuition": "样本点计数技巧。",
+      "example": "从 52 张牌抽 5 张组合数 $C_{52}^5$。",
+      "counterexample": "重复抽样与不放回计数不同。"
+    }
+  ],
+  "keyPoints": [
+    "\"等可能\"是建模假设",
+    "复杂事件先化简",
+    "补集计数有时更简单"
+  ],
+  "formulas": [
+    "$P(A)=\\frac{m}{n}$",
+    "$C_n^m=\\frac{n!}{m!(n-m)!}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "从 5 男 3 女中选 3 人，求恰有 1 女的概率。",
+      "approach": "超几何型 $C_3^1 C_5^2/C_8^3$。",
+      "solution": "$15/56$。"
+    },
+    {
+      "question": "抛 3 枚公平硬币恰 2 正面的概率。",
+      "approach": "$\\Omega 8$点等可能。",
+      "solution": "$C_3^2/8=3/8$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "样本点不等可能仍用古典公式",
+      "reason": "如抛不均匀硬币"
+    },
+    {
+      "mistake": "排列组合用错",
+      "reason": "分清有序无序"
+    }
+  ]
+}

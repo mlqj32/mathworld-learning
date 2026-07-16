@@ -1,0 +1,60 @@
+{
+  "id": "senior-bx1-c4-s5",
+  "title": "4.5 函数的应用（二）",
+  "level": "topic",
+  "parentSection": "senior-bx1-c4-s5",
+  "relatedTopics": [
+    "senior-bx1-c4-s4",
+    "senior-bx1-c4-s3",
+    "senior-bx1-c4-s2"
+  ],
+  "difficulty": 3,
+  "summary": "综合运用指数、对数函数建立增长与衰减模型，理解二分法求方程近似解的思想，会分析函数零点。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "增长与衰减模型",
+      "definition": "指数增长 $y=ka^x$（$a>1$）；指数衰减$y=ka^{-x}$或$y=ke^{-\\lambda x}$；对数模型$y=a\\log x+b$描述缓慢增长。",
+      "intuition": "人口、放射性衰变常用指数；感官强度常用对数。",
+      "example": "半衰期 T：$N=N_0\\left(\\dfrac12\\right)^{t/T}$。"
+    },
+    {
+      "name": "零点与二分法",
+      "definition": "若 $f(a)f(b)<0$ 且 f 在 [a,b] 连续，则 (a,b) 内至少有一零点；二分法反复取中点缩小区间求近似解。",
+      "intuition": "端点异号说明中间必过零点，像“猜数游戏”不断折半。",
+      "formula": "$f(a)\\cdot f(b)<0 \\Rightarrow \\exists c\\in(a,b)，f(c)=0$"
+    }
+  ],
+  "keyPoints": [
+    "指数模型看底数与初始量",
+    "二分法需 $f(a)f(b)<0$ 且连续",
+    "零点个数结合单调性与最值分析"
+  ],
+  "formulas": [
+    "$N=N_0 a^t$",
+    "$f(a)f(b)<0$",
+    "$c=\\dfrac{a+b}{2}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "某细菌每小时翻倍，初始 100 个，t 小时后数量？",
+      "approach": "指数增长 $N=100\\cdot2^t$。",
+      "solution": "$N(t)=100\\cdot2^t$。"
+    },
+    {
+      "question": "用二分法思想说明 $x^3-x-1=0$ 在 (1,2) 有根。",
+      "approach": "算 f(1),$f(2)$ 符号。",
+      "solution": "$f(1)=-1<0$，f(2)=5>0$，由零点存在定理有根。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "二分法区间端点同号仍使用",
+      "reason": "必须 $f(a)f(b)<0$。"
+    },
+    {
+      "mistake": "增长模型选错（线性 vs 指数）",
+      "reason": "需根据“按比例增长”还是“按固定量增长”判断。"
+    }
+  ]
+}

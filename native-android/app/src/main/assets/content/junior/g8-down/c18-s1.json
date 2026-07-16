@@ -1,0 +1,63 @@
+{
+  "id": "junior-g8-down-c18-s1",
+  "title": "18.1 平行四边形",
+  "level": "topic",
+  "parentSection": "junior-g8-down-c18-s1",
+  "relatedTopics": [
+    "junior-g8-down-c18-s2",
+    "junior-g8-down-c17-s1",
+    "junior-g8-down-c17-s2"
+  ],
+  "difficulty": 3,
+  "summary": "理解平行四边形的定义、性质与判定，掌握对边平行且相等、对角相等、对角线互相平分等核心结论。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "平行四边形的性质",
+      "definition": "平行四边形对边相等、对角相等、对角线互相平分；周长等于两邻边之和的 2 倍。",
+      "intuition": "平行四边形像“推拉门”，对边始终平行且等长，对角线交点是“中心”。",
+      "formula": "$AB=CD，AD=BC，\\angle A=\\angle C，OA=OC，OB=OD$",
+      "example": "▱ABCD 中若 $AB=5$，AD=8$，则$CD=5$，BC=8$，周长 26。",
+      "counterexample": "对角线相等的四边形不一定是平行四边形（等腰梯形也可能）。"
+    },
+    {
+      "name": "平行四边形的判定",
+      "definition": "两组对边分别平行；或两组对边分别相等；或一组对边平行且相等；或对角线互相平分——满足其一即可判定为平行四边形。",
+      "intuition": "判定是性质的“反向钥匙”，从边、角、对角线任一条线索都能“认证身份”。",
+      "example": "四边形 ABCD 中 AB∥CD 且 $AB=CD$，则 ABCD 是平行四边形。"
+    }
+  ],
+  "keyPoints": [
+    "性质用“是平行四边形”推结论；判定用条件证“是平行四边形”",
+    "对角线互相平分是常用判定",
+    "平行四边形是中心对称图形，对称中心为对角线交点",
+    "面积 $S=$底×高"
+  ],
+  "formulas": [
+    "$S=ah$",
+    "$AB=CD，AD=BC$",
+    "$OA=OC，OB=OD$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "▱ABCD 对角线 AC、BD 交于 O，若 $AC=12$，求 AO 的长。",
+      "approach": "对角线互相平分。",
+      "solution": "$AO=AC/2=6$。"
+    },
+    {
+      "question": "四边形 ABCD 中 $AB=CD=6$，AD=BC=9$，且 AB∥CD，求证 ABCD 是平行四边形。",
+      "approach": "一组对边平行且相等。",
+      "solution": "AB∥CD 且 $AB=CD$，由判定定理，ABCD 是平行四边形。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把“一组对边平行”直接当平行四边形",
+      "reason": "梯形也仅一组对边平行，还需另一组对边平行或等长等条件。"
+    },
+    {
+      "mistake": "性质与判定条件混用",
+      "reason": "已知平行四边形用性质；要证平行四边形用判定。"
+    }
+  ]
+}

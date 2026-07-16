@@ -1,0 +1,61 @@
+{
+  "id": "primary-g1-up-c4-s1",
+  "title": "10的再认识",
+  "level": "topic",
+  "parentSection": "primary-g1-up-c4-s1",
+  "relatedTopics": [
+    "primary-g1-up-c4-s2",
+    "primary-g1-up-c4-s3",
+    "primary-g1-up-c4-s4"
+  ],
+  "difficulty": 1,
+  "summary": "进一步理解10是一个完整的数，10个一可以捆成一捆，为认识11～20做准备。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "10的再认识",
+      "definition": "10既是9+1的结果，也是计数的一个单位：10个一等于1个十。10根小棒捆成一捆，这一捆就表示1个十，也就是10。10个苹果可以看成1个十。",
+      "intuition": "10根小棒捆成一捆，这一捆就表示1个十，也就是10。",
+      "example": "10个苹果可以看成1个十。",
+      "counterexample": "10不是10个十，10个十是100。"
+    },
+    {
+      "name": "位值初步",
+      "definition": "在十位上写1表示1个十，在个位上写0表示0个一，合起来是10。左边一位表示有几个十，右边一位表示有几个一。10：十位1表示1个十，个位0表示0个一。",
+      "intuition": "左边一位表示有几个十，右边一位表示有几个一。",
+      "example": "10：十位1表示1个十，个位0表示0个一。",
+      "counterexample": "把10理解成1和0两个数"
+    }
+  ],
+  "keyPoints": [
+    "10是1个十",
+    "10个一捆成1个十",
+    "为11～20打基础",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "10个一是多少？",
+      "approach": "10个一等于1个十。",
+      "solution": "10个一等于10（1个十）。"
+    },
+    {
+      "question": "1个十是多少？",
+      "approach": "1个十就是10。",
+      "solution": "1个十是10。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把10理解成1和0两个数",
+      "reason": "10是一个数，表示1个十。"
+    },
+    {
+      "mistake": "混淆“10个一”和“10个十”",
+      "reason": "10个一是10，10个十是100。"
+    }
+  ],
+  "formulas": [
+    "$10个一=1个十$"
+  ]
+}

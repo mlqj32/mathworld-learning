@@ -1,0 +1,58 @@
+{
+  "id": "primary-g3-down-c2-s4",
+  "title": "有关0的除法",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c2-s4",
+  "relatedTopics": [
+    "primary-g3-down-c2-s3",
+    "primary-g3-down-c2-s5",
+    "primary-g3-down-c2-s2"
+  ],
+  "difficulty": 2,
+  "summary": "掌握0除以非0数得0，0不能作除数。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "0作被除数",
+      "definition": "0除以任何非0的数都得0。因为0÷5表示把0平均分成5份，每份是0。没有东西分，每份还是0。0÷$8=0$；0÷$100=0$。相关公式：$0\\div a=0 \\\\ (a\\neq0)$",
+      "intuition": "没有东西分，每份还是0。",
+      "example": "0÷$8=0$；0÷$100=0$。",
+      "formula": "$0\\div a=0\\ (a\\neq0)$"
+    },
+    {
+      "name": "0不能作除数",
+      "definition": "任何数除以0都没有意义，0不能作除数。因为无法确定商。除以0在数学中不允许。5÷0无意义。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "除以0在数学中不允许。",
+      "example": "5÷0无意义。",
+      "counterexample": "0÷$0=0$或任意数。"
+    }
+  ],
+  "keyPoints": [
+    "0÷非0数=0",
+    "0不能作除数",
+    "区分被除数除数",
+    "应用中有0的除法"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$0÷12=?$",
+      "approach": "0作被除数。",
+      "solution": "0。"
+    },
+    {
+      "question": "$12÷0=?$",
+      "approach": "0作除数。",
+      "solution": "无意义。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$0÷0=1$",
+      "reason": "0÷0无意义。"
+    },
+    {
+      "mistake": "$0÷0=0$",
+      "reason": "同样无意义。"
+    }
+  ]
+}

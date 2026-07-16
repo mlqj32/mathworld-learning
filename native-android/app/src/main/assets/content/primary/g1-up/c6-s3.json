@@ -1,0 +1,56 @@
+{
+  "id": "primary-g1-up-c6-s3",
+  "title": "图形的认识",
+  "level": "topic",
+  "parentSection": "primary-g1-up-c6-s3",
+  "relatedTopics": [
+    "primary-g1-up-c6-s2",
+    "primary-g1-up-c6-s1"
+  ],
+  "difficulty": 1,
+  "summary": "总复习图形的认识：立体图形的辨认、拼搭及与生活的联系，区分平面与立体。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "立体图形回顾",
+      "definition": "长方体、正方体、圆柱、球的特征及生活实例。看到物品先想它像哪种立体图形。魔方是正方体，罐头盒是圆柱。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "看到物品先想它像哪种立体图形。",
+      "example": "魔方是正方体，罐头盒是圆柱。"
+    },
+    {
+      "name": "图形应用",
+      "definition": "根据滚动性、稳定性等特征解决拼搭和选择问题。球易滚，长方体稳。搭高塔时把球放上面不合适。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "球易滚，长方体稳。",
+      "example": "搭高塔时把球放上面不合适。",
+      "counterexample": "名称不准确"
+    }
+  ],
+  "keyPoints": [
+    "辨认四种立体图形",
+    "联系生活举例",
+    "拼搭时考虑稳定性",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "下列哪个能滚动？（长方体、球）",
+      "approach": "球能滚动。",
+      "solution": "球。"
+    },
+    {
+      "question": "找出两个圆柱形的物品。",
+      "approach": "联系生活。",
+      "solution": "如易拉罐、笔筒等。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "名称不准确",
+      "reason": "要说“圆柱”不是“圆”。"
+    },
+    {
+      "mistake": "平面和立体混淆",
+      "reason": "本单元学的是立体图形。"
+    }
+  ]
+}

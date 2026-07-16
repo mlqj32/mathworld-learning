@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c1-s3",
+  "title": "§3 频率与概率",
+  "level": "topic",
+  "parentSection": "uni-prob-c1-s3",
+  "relatedTopics": [
+    "uni-prob-c1-s2",
+    "uni-prob-c1-s4",
+    "uni-prob-c1-s1"
+  ],
+  "difficulty": 4,
+  "summary": "理解频率稳定性与概率的公理化定义（三条公理）。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "频率",
+      "definition": "n 次试验中事件 A 发生次数 $n_A$，频率$f_n(A)=n_A/n$；大量试验下频率稳定于某常数。",
+      "intuition": "经验概率基础。",
+      "example": "抛硬币 n 很大时正面频率 $\\approx 0.5$。",
+      "counterexample": "有限 n 时频率随机波动。"
+    },
+    {
+      "name": "概率公理",
+      "definition": "$(1) P(A)\\geq 0$；$(2) P(\\Omega)=1$；(3) 可列可加：互斥$A_i$则$P(\\bigcup A_i)=\\sum P(A_i)$。",
+      "intuition": "严格概率定义。",
+      "example": "由公理推 $P(\\varnothing)=0$，$P(\\overline A)=1-P(A)$。",
+      "counterexample": "可列可加不可改为有限可加（一般）。",
+      "formula": "$P(\\Omega)=1$"
+    }
+  ],
+  "keyPoints": [
+    "频率稳定→统计定义概率（极限意义）",
+    "古典概型是公理特例",
+    "概率是测度，满足测度公理"
+  ],
+  "formulas": [
+    "$P(A\\cup B)=P(A)+P(B)-P(AB)$",
+    "$P(\\overline A)=1-P(A)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "由公理证 $P(\\varnothing)=0$。",
+      "approach": "用 $P(\\Omega\\cup\\varnothing)=P(\\Omega)$。",
+      "solution": "可列可加得 $P(\\varnothing)=0$。"
+    },
+    {
+      "question": "若 $P(A)=0.3,P(B)=0.5,P(AB)=0.1$，求$P(A\\cup B)$。",
+      "approach": "加法公式。",
+      "solution": "$0.3+0.5-0.1=0.7$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "频率=概率",
+      "reason": "频率是随机变量"
+    },
+    {
+      "mistake": "认为 $P(A)=0$ 则 A 不可能",
+      "reason": "连续型单点概率为 0 但可能"
+    }
+  ]
+}

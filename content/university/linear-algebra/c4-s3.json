@@ -1,0 +1,60 @@
+{
+  "id": "uni-la-c4-s3",
+  "title": "§3 向量组的秩",
+  "level": "topic",
+  "parentSection": "uni-la-c4-s3",
+  "relatedTopics": [
+    "uni-la-c4-s2",
+    "uni-la-c4-s4",
+    "uni-la-c4-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握极大无关组、向量组的秩及其求法。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "极大无关组",
+      "definition": "向量组的一个部分组若线性无关，且再添加组内任一向量都线性相关，则称该部分组为极大无关组；向量组的秩定义为极大无关组所含向量的个数，同一向量组的极大无关组不唯一，但秩唯一。",
+      "intuition": "最\"精简\"的生成集。",
+      "example": "(1,0,0),(0,1,0) 是 $\\mathbb{R}^3$中一组的极大无关组。",
+      "counterexample": "不唯一但秩唯一。"
+    },
+    {
+      "name": "求法",
+      "definition": "将向量组按列排成矩阵 A，用初等行变换化为行最简形；主元所在列对应的原向量构成一个极大无关组，主元个数即为秩 $R(A)$。若按行排则讨论行空间，结论对偶但步骤类似。",
+      "intuition": "初等变换不改变列空间秩。",
+      "example": "四向量组求秩。",
+      "counterexample": "行最简形主元位置对应原列。"
+    }
+  ],
+  "keyPoints": [
+    "秩=极大无关组向量个数",
+    "等价向量组秩相等",
+    "基是极大无关组"
+  ],
+  "formulas": [
+    "$R(\\mathbf\\alpha_1,\\ldots,\\mathbf\\alpha_m)\\leq\\min(m,n)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求向量组 $\\mathbf\\alpha_1=(1,1,0), \\\\ \\mathbf\\alpha_2=(1,0,1), \\\\ \\mathbf\\alpha_3=(0,1,1), \\\\ \\mathbf\\alpha_4=(2,1,1)$的秩及极大无关组。",
+      "approach": "列排矩阵化简。",
+      "solution": "秩 3，如 $\\mathbf\\alpha_1,\\mathbf\\alpha_2,\\mathbf\\alpha_3$。"
+    },
+    {
+      "question": "说明向量组秩不超过向量个数和维数。",
+      "approach": "$R\\leq\\min(m,n)$。",
+      "solution": "矩阵秩的基本界。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "极大无关组向量个数错",
+      "reason": "应等于秩"
+    },
+    {
+      "mistake": "非主元列一定可删",
+      "reason": "需看具体依赖"
+    }
+  ]
+}

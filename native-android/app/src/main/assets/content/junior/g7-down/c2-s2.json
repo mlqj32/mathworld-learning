@@ -1,0 +1,63 @@
+{
+  "id": "junior-g7-down-c2-s2",
+  "title": "8.2 立方根",
+  "level": "topic",
+  "parentSection": "junior-g7-down-c2-s2",
+  "relatedTopics": [
+    "junior-g7-down-c2-s1",
+    "junior-g7-down-c2-s3"
+  ],
+  "difficulty": 2,
+  "summary": "理解立方根的意义，会求正数、负数和 0 的立方根，知道开立方与立方的互逆关系。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "立方根",
+      "definition": "若 $x^3=a$，则 x 叫 a 的立方根，记作$\\sqrt[3]{a}$；任何实数都有唯一的立方根。",
+      "intuition": "立方根是“立方”的逆运算：哪个数自乘三次得到 a？",
+      "formula": "$x^3 = a \\Rightarrow x = \\sqrt[3]{a}$",
+      "example": "$\\sqrt[3]{8}=2$，$因为 2³=8；\\sqrt[3]{-27}=-3$，因为 (-3)³=-27。",
+      "counterexample": "立方根不像平方根有两个值，每个数只有一个立方根。"
+    },
+    {
+      "name": "立方根的性质",
+      "definition": "正数的立方根是正数，负数的立方根是负数，0 的立方根是 0。",
+      "intuition": "三个相同符号的数相乘，符号不变：正→正，负→负。",
+      "formula": "$\\sqrt[3]{-a} = -\\sqrt[3]{a}$",
+      "example": "$\\sqrt[3]{-64}=-4$。"
+    }
+  ],
+  "keyPoints": [
+    "任何实数都有唯一立方根",
+    "负数的立方根是负数",
+    "开立方与立方互为逆运算",
+    "被开方数扩大 1000 倍，立方根扩大 10 倍"
+  ],
+  "formulas": [
+    "$\\sqrt[3]{a^3}=a$",
+    "$(\\sqrt[3]{a})^3=a$",
+    "$\\sqrt[3]{-a}=-\\sqrt[3]{a}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\sqrt[3]{-125}$ 的值。",
+      "approach": "找三次方等于 -125 的数。",
+      "solution": "$\\sqrt[3]{-125}=-5$，因为 (-5)³=-125。"
+    },
+    {
+      "question": "若 $\\sqrt[3]{x}=-2$，求 x。",
+      "approach": "两边立方。",
+      "solution": "$x=(-2)$³=-8。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为 $\\sqrt[3]{-8}=\\pm2$",
+      "reason": "立方根只有一个值，$\\sqrt[3]{-8}=-2$。"
+    },
+    {
+      "mistake": "混淆平方根与立方根的符号规则",
+      "reason": "平方根对负数无实数值，立方根对负数仍有意义且为负。"
+    }
+  ]
+}

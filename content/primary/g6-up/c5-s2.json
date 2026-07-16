@@ -1,0 +1,61 @@
+{
+  "id": "primary-g6-up-c5-s2",
+  "title": "圆的周长",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c5-s2",
+  "relatedTopics": [
+    "primary-g6-up-c5-s1",
+    "primary-g6-up-c5-s3",
+    "primary-g6-up-c5-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握圆周长公式$C=$π$d=2$πr及应用。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "周长公式",
+      "definition": "圆的周长$C=$π$d=2$πr，π≈3.14。周长是边界一圈的长度。直径是半径的2倍。π是圆特有的常数。$r=5cm,C=2$π×5≈31.4cm。相关公式：$C=2\\pi r=\\pi d$",
+      "intuition": "π是圆特有的常数。",
+      "example": "$r=5cm,C=2$π×5≈31.4cm。",
+      "formula": "$C=2\\pi r=\\pi d$"
+    },
+    {
+      "name": "应用",
+      "definition": "半圆周长=πr+2r。已知C求r用$r=C$÷(2π)。实际问题注意单位。半圆要加直径。$r=3$半圆周长≈3π+6。",
+      "intuition": "半圆要加直径。",
+      "example": "$r=3$半圆周长≈3π+6。"
+    }
+  ],
+  "keyPoints": [
+    "$C=2πr=πd$",
+    "π取3.14或$\\frac{22}{7}$",
+    "半圆加直径",
+    "统一单位"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$d=10cm,$周长？",
+      "approach": "π×10。",
+      "solution": "10π≈31.4cm。"
+    },
+    {
+      "question": "$C=18.84cm,r=?$",
+      "approach": "$r=C$÷2π。",
+      "solution": "3cm。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "用πr²",
+      "reason": "周长不是面积。"
+    },
+    {
+      "mistake": "半圆忘加直径",
+      "reason": "半圆周长含直径。"
+    }
+  ],
+  "formulas": [
+    "$C=2\\pi r$",
+    "$C=\\pi d$"
+  ]
+}

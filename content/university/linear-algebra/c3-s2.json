@@ -1,0 +1,61 @@
+{
+  "id": "uni-la-c3-s2",
+  "title": "§2 矩阵的秩",
+  "level": "topic",
+  "parentSection": "uni-la-c3-s2",
+  "relatedTopics": [
+    "uni-la-c3-s1",
+    "uni-la-c3-s3"
+  ],
+  "difficulty": 5,
+  "summary": "掌握矩阵秩的定义、初等变换求秩及秩的性质。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "矩阵的秩",
+      "definition": "$R(A)=$行秩=列秩=非零子式的最高阶数；行阶梯形主元个数。",
+      "intuition": "线性无关行（列）的最大个数。",
+      "example": "$R\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}=1$。",
+      "counterexample": "零矩阵秩为 0。",
+      "formula": "$R(A)=\\text{行阶梯形主元个数}$"
+    },
+    {
+      "name": "秩的性质",
+      "definition": "$R(A)=R(A^T)$；$R(AB)\\leq\\min(R(A),R(B))$；P,Q 可逆则$R(PAQ)=R(A)$。",
+      "intuition": "初等变换不改变秩。",
+      "example": "满秩方阵可逆。",
+      "counterexample": "秩不等式取等需额外条件。"
+    }
+  ],
+  "keyPoints": [
+    "求秩：初等行变换化阶梯形",
+    "秩=主元个数",
+    "与解的结构密切相关"
+  ],
+  "formulas": [
+    "$R(A)=R(A^T)$",
+    "$R(AB)\\leq\\min(R(A),R(B))$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $A=\\begin{pmatrix}1&2&3\\\\2&4&6\\\\1&1&1\\end{pmatrix}$的秩。",
+      "approach": "行倍加。",
+      "solution": "$R(A)=2$。"
+    },
+    {
+      "question": "设 A 三阶，$R(A)=2$，|A| 是否为零？",
+      "approach": "秩小于阶则行列式为零。",
+      "solution": "|$A|=0$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "秩=行数或列数",
+      "reason": "需看主元个数"
+    },
+    {
+      "mistake": "$R(A+B)\\leq R(A)+R(B)$当等号",
+      "reason": "一般严格小于"
+    }
+  ]
+}

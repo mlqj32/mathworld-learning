@@ -1,0 +1,64 @@
+{
+  "id": "junior-g8-down-c16-s1",
+  "title": "16.1 二次根式",
+  "level": "topic",
+  "parentSection": "junior-g8-down-c16-s1",
+  "relatedTopics": [
+    "junior-g8-down-c16-s2",
+    "junior-g8-down-c16-s3"
+  ],
+  "difficulty": 3,
+  "summary": "理解二次根式的概念与双重非负性，掌握 $\\sqrt{a}$有意义的条件及$\\sqrt{a^2}=|a|$等化简要点。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "二次根式",
+      "definition": "一般地，形如 $\\sqrt{a}$（$a\\geq0$）的式子叫做二次根式；根号下的数 a 叫被开方数，a$\\geq0$时$\\sqrt{a}$才有意义。",
+      "intuition": "二次根式是“非负数开平方”的符号表示，结果默认取算术平方根（非负）。",
+      "formula": "$\\sqrt{a}\\ (a\\geq0),\\quad (\\sqrt{a})^2=a$",
+      "example": "$\\sqrt{25}=5$；$\\sqrt{(-4)^2}=\\sqrt{16}=4$。",
+      "counterexample": "$\\sqrt{-9}$在实数范围内无意义。"
+    },
+    {
+      "name": "二次根式的性质",
+      "definition": "$\\sqrt{a^2}=|a|$；积的算术平方根$\\sqrt{ab}=\\sqrt{a}\\sqrt{b}$（$a\\geq0,b\\geq0$）。",
+      "intuition": "开方前先保证非负；平方再开方要“脱壳”变绝对值。",
+      "formula": "$\\sqrt{a^2}=|a|,\\quad \\sqrt{ab}=\\sqrt{a}\\sqrt{b}\\ (a,b\\geq0)$",
+      "example": "$\\sqrt{(-3)^2}=|-3|=3$；$\\sqrt{4\\times9}=\\sqrt{4}\\times\\sqrt{9}=6$。",
+      "counterexample": "$\\sqrt{a+b}≠\\sqrt{a}+\\sqrt{b}$，如$\\sqrt{9+16}≠\\sqrt{9}+\\sqrt{16}$。"
+    }
+  ],
+  "keyPoints": [
+    "被开方数 $a≥0$ 是二次根式有意义的前提",
+    "算术平方根结果非负",
+    "化简 $\\sqrt{a^2}$要写成 |a|",
+    "积的平方根性质要求 a、b 均非负"
+  ],
+  "formulas": [
+    "$(\\sqrt{a})^2=a\\ (a\\geq0)$",
+    "$\\sqrt{a^2}=|a|$",
+    "$\\sqrt{ab}=\\sqrt{a}\\sqrt{b}\\ (a,b\\geq0)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "当 x 取何值时，$\\sqrt{x-3}$在实数范围内有意义？",
+      "approach": "被开方数非负。",
+      "solution": "x−$3≥0$，即$x≥3$。"
+    },
+    {
+      "question": "化简 $\\sqrt{(2-\\pi)^2}$。",
+      "approach": "用 $\\sqrt{a^2}=|a|$，注意 2−π<0。",
+      "solution": "|2−π|=π−2。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把 $\\sqrt{a^2}$直接写成 a",
+      "reason": "应写 |a|，当 $a<0$时$\\sqrt{a^2}=-a$。"
+    },
+    {
+      "mistake": "对 $\\sqrt{a+b}$拆成$\\sqrt{a}+\\sqrt{b}$",
+      "reason": "和的平方根不等于平方根的和。"
+    }
+  ]
+}

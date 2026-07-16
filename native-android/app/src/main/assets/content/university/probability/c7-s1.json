@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c7-s1",
+  "title": "§1 点估计",
+  "level": "topic",
+  "parentSection": "uni-prob-c7-s1",
+  "relatedTopics": [
+    "uni-prob-c7-s2",
+    "uni-prob-c7-s3",
+    "uni-prob-c7-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握矩估计法、最大似然估计法及估计量的无偏性、有效性。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "矩估计",
+      "definition": "令样本矩=总体矩：$\\bar X=E(X)$，$\\frac1n\\sum X_i^2=E(X^2)$等，解未知参数。",
+      "intuition": "简单直观。",
+      "example": "指数分布 $\\lambda=1/\\bar X$。",
+      "counterexample": "可能有多解需选低阶矩。"
+    },
+    {
+      "name": "最大似然",
+      "definition": "似然 $L(\\theta)=\\prod f(x_i;\\theta)$，取$\\hat\\theta$使 L 最大；常取$\\ln L$求导。",
+      "intuition": "概率最大原则。",
+      "example": "正态 $\\mu=\\bar X, \\\\ \\hat\\sigma^2=\\frac1n\\sum(X_i-\\bar X)^2$（MLE）。",
+      "counterexample": "需解似然方程。",
+      "formula": "$\\hat\\theta=\\arg\\max L(\\theta)$"
+    }
+  ],
+  "keyPoints": [
+    "无偏：$E(\\hat\\theta)=\\theta$",
+    "有效：方差最小",
+    "一致性：$n\\to\\infty$收敛真值"
+  ],
+  "formulas": [
+    "$\\hat\\lambda=\\bar X\\text{（泊松）}$",
+    "$\\hat\\theta=\\arg\\max\\ln L$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$X\\sim Poisson(\\lambda)$，矩估计与 MLE。",
+      "approach": "均 $\\hat\\lambda=\\bar X$。",
+      "solution": "$\\hat\\lambda=\\bar X$。"
+    },
+    {
+      "question": "$X\\sim U(0,\\theta)$，MLE 是什么？",
+      "approach": "L 随 $\\theta$减，$\\hat\\theta=\\max X_i$。",
+      "solution": "$\\hat\\theta=X_{(n)}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "MLE 必无偏",
+      "reason": "如 $\\sigma^2 MLE$用 n"
+    },
+    {
+      "mistake": "矩估计方程写错",
+      "reason": "阶数对应"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "path": "senior/bx1/c5-s3.json",
+    "id": "senior-bx1-c5-s3",
+    "hits": [
+      {
+        "field": "concepts[1].intuition",
+        "type": "dollar_differential",
+        "sample": "“$dfrac\\pi2$的奇数倍”换名，“偶数倍”不换名。"
+      }
+    ]
+  },
+  {
+    "path": "senior/xx3/c8-s3.json",
+    "id": "senior-xx3-c8-s3",
+    "hits": [
+      {
+        "field": "formulas[2]",
+        "type": "dollar_differential",
+        "sample": "$df=(r-1)(c-1)$"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c10-s2.json",
+    "id": "uni-calc-down-c10-s2",
+    "hits": [
+      {
+        "field": "concepts[0].formula",
+        "type": "dollar_differential",
+        "sample": "$d\\sigma=r\\,dr\\,d\\theta$"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c10-s3.json",
+    "id": "uni-calc-down-c10-s3",
+    "hits": [
+      {
+        "field": "concepts[1].definition",
+        "type": "dollar_differential",
+        "sample": "$x=\\rho\\sin\\varphi\\cos\\theta, \\\\ y=\\rho\\sin\\varphi\\sin\\theta, \\\\ z=\\rho\\cos\\varphi$，$dv=\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varp"
+      },
+      {
+        "field": "concepts[1].counterexample",
+        "type": "dollar_differential",
+        "sample": "柱坐标 $x=r\\cos\\theta,y=r\\sin\\theta,z=z$，$dv=r\\,dr\\,d\\theta\\,dz$。"
+      },
+      {
+        "field": "formulas[0]",
+        "type": "dollar_differential",
+        "sample": "$dv=r\\,dr\\,d\\theta\\,dz\\text{（柱）}$"
+      },
+      {
+        "field": "formulas[1]",
+        "type": "dollar_differential",
+        "sample": "$dv=\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta\\text{（球）}$"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c11-s1.json",
+    "id": "uni-calc-down-c11-s1",
+    "hits": [
+      {
+        "field": "concepts[0].definition",
+        "type": "dollar_differential",
+        "sample": "$\\int_L f(x,y)\\,ds=\\int_\\alpha^\\beta f(x(t),y(t))\\sqrt{x'^2+y'^2}\\,dt$；$ds=\\sqrt{dx^2+dy^2}$。"
+      },
+      {
+        "field": "concepts[0].formula",
+        "type": "dollar_differential",
+        "sample": "$ds=\\sqrt{x'^2+y'^2}\\,dt$"
+      },
+      {
+        "field": "keyPoints[2]",
+        "type": "dollar_differential",
+        "sample": "直角坐标 $y=y(x)$ 时 $ds=\\sqrt{1+y'^2}dx$"
+      },
+      {
+        "field": "formulas[0]",
+        "type": "dollar_differential",
+        "sample": "$ds=\\sqrt{dx^2+dy^2}$"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c11-s2.json",
+    "id": "uni-calc-down-c11-s2",
+    "hits": [
+      {
+        "field": "concepts[1].definition",
+        "type": "dollar_differential",
+        "sample": "$\\int_L Pdx+Qdy$仅与端点有关 $\\Leftrightarrow$存在 $\\varphi$使 $d\\varphi=Pdx+Qdy$即 $P=\\varphi_x,Q=\\varphi_y$；单连通域还需 $Q_x=P_y$。"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c11-s4.json",
+    "id": "uni-calc-down-c11-s4",
+    "hits": [
+      {
+        "field": "commonMistakes[0].mistake",
+        "type": "dollar_differential",
+        "sample": "dS 公式用 dxdy 而非 $d\\sigma$"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c2-s4.json",
+    "id": "uni-calc-up-c2-s4",
+    "hits": [
+      {
+        "field": "concepts[1].example",
+        "type": "dollar_differential",
+        "sample": "圆 $x=\\cos t, \\\\ y=\\sin t$则 $dy/dx=-\\cot t$。"
+      },
+      {
+        "field": "typicalProblems[1].approach",
+        "type": "dollar_differential",
+        "sample": "求 $dy/dx|_{t=1}=3t/2t|_{t=1}=3/2$。"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c2-s5.json",
+    "id": "uni-calc-up-c2-s5",
+    "hits": [
+      {
+        "field": "concepts[0].definition",
+        "type": "dollar_differential",
+        "sample": "若 $\\Delta y=A\\Delta x+o(\\Delta x)$，则 $dy=A\\Delta x$为微分；可微 $\\Leftrightarrow$可导，$dy=f'(x)dx$。"
+      },
+      {
+        "field": "concepts[0].formula",
+        "type": "dollar_differential",
+        "sample": "$dy=f'(x)dx$"
+      },
+      {
+        "field": "concepts[1].definition",
+        "type": "dollar_differential",
+        "sample": "无论 u 是自变量还是中间变量，$dy=f'(u)du$ 形式相同。"
+      },
+      {
+        "field": "keyPoints[2]",
+        "type": "dollar_differential",
+        "sample": "$dx=\\Delta x$当 x 为自变量"
+      },
+      {
+        "field": "formulas[0]",
+        "type": "dollar_differential",
+        "sample": "$dy=f'(x)dx$"
+      },
+      {
+        "field": "typicalProblems[0].approach",
+        "type": "dollar_differential",
+        "sample": "$dy=\\frac{dx}{2\\sqrt{1+x}}\\big|_{x=0}=0.01$。"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c4-s2.json",
+    "id": "uni-calc-up-c4-s2",
+    "hits": [
+      {
+        "field": "typicalProblems[0].approach",
+        "type": "dollar_differential",
+        "sample": "令 $u=1-x^2$，$du=-2x\\,dx$。"
+      }
+    ]
+  },
+  {
+    "path": "university/calculus/c9-s3.json",
+    "id": "uni-calc-down-c9-s3",
+    "hits": [
+      {
+        "field": "concepts[0].definition",
+        "type": "dollar_differential",
+        "sample": "若 $\\Delta z=A\\Delta x+B\\Delta y+o(\\rho)$，$\\rho=\\sqrt{\\Delta x^2+\\Delta y^2}$，则 $dz=f_x dx+f_y dy$。"
+      },
+      {
+        "field": "concepts[0].formula",
+        "type": "dollar_differential",
+        "sample": "$dz=f_x dx+f_y dy$"
+      },
+      {
+        "field": "formulas[0]",
+        "type": "dollar_differential",
+        "sample": "$dz=f_x dx+f_y dy$"
+      },
+      {
+        "field": "typicalProblems[0].solution",
+        "type": "dollar_differential",
+        "sample": "$dz=e^{xy}(y\\,dx+x\\,dy)$。"
+      }
+    ]
+  }
+]

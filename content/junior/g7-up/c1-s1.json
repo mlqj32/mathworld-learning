@@ -1,0 +1,63 @@
+{
+  "id": "junior-g7-up-c1-s1",
+  "title": "1.1 正数和负数",
+  "level": "topic",
+  "parentSection": "junior-g7-up-c1-s1",
+  "relatedTopics": [
+    "junior-g7-up-c1-s2",
+    "junior-g7-up-c2-s1",
+    "junior-g7-up-c2-s2"
+  ],
+  "difficulty": 2,
+  "summary": "理解正数、负数的意义，会用正负号表示具有相反意义的量，建立数轴上“左负右正”的直观认识。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "正数与负数",
+      "definition": "大于 0 的数叫正数，小于 0 的数叫负数；0 既不是正数也不是负数。",
+      "intuition": "温度计上零上为正、零下为负；收入为正、支出为负——正负表示相反方向的变化。",
+      "formula": "$+a \\text{ 表示正方向，} -a \\text{ 表示相反方向}$",
+      "example": "海拔 +8848 m 表示高于海平面 8848 m，-154 m 表示低于海平面 154 m。",
+      "counterexample": "“没有温度”用 0℃ 表示，不能写成 -0 表示没有。"
+    },
+    {
+      "name": "相反意义的量",
+      "definition": "用正负数表示时，要先规定其中一个方向（或状态）为正，另一个为负。",
+      "intuition": "像规定“向东为正”，则向西就是负；规定“盈利为正”，亏损就是负。",
+      "example": "若规定向东走 3 km 记为 +3 km，则向西走 5 km 记为 -5 km。",
+      "counterexample": "不先规定正方向就写 +5、-3，无法判断实际含义。"
+    }
+  ],
+  "keyPoints": [
+    "0 是正负数的分界，不是正数也不是负数",
+    "表示相反意义的量须先规定正方向",
+    "正号“+”通常可省略，负号“-”不能省略"
+  ],
+  "formulas": [
+    "+a",
+    "-a",
+    "0"
+  ],
+  "typicalProblems": [
+    {
+      "question": "若规定盈利 200 元记为 +200，亏损 150 元应如何表示？",
+      "approach": "亏损与盈利相反，用负数表示。",
+      "solution": "记为 -150 元。"
+    },
+    {
+      "question": "在数轴上，-3 与 +2 哪个数离原点更远？",
+      "approach": "比较绝对值，即到原点距离。",
+      "solution": "|-$3|=3$，|+$2|=2$，-3 离原点更远。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为 0 是正数",
+      "reason": "0 是正负数的分界点，不属于正数集合。"
+    },
+    {
+      "mistake": "未说明正方向就写正负",
+      "reason": "相反意义的量必须约定哪一类记为正。"
+    }
+  ]
+}

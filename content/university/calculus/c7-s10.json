@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-up-c7-s10",
+  "title": "第十节 常系数线性微分方程组解法举例",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c7-s10",
+  "relatedTopics": [
+    "uni-calc-up-c7-s9",
+    "uni-calc-up-c7-s8",
+    "uni-calc-up-c7-s7"
+  ],
+  "difficulty": 4,
+  "summary": "了解常系数线性微分方程组的矩阵指数法或消元法求解。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "一阶方程组",
+      "definition": "$\\mathbf y'=A\\mathbf y+\\mathbf f$，$\\mathbf y=(y_1,\\ldots,y_n)^T$，A 常系数矩阵。",
+      "intuition": "多个未知函数联立。",
+      "example": "$y_1'=y_2, \\\\ y_2'=-y_1$即$y''+y=0$ 化为一阶组。",
+      "counterexample": "变系数组需其他方法。"
+    },
+    {
+      "name": "特征值法",
+      "definition": "齐次 $\\mathbf y'=A\\mathbf y$：求 A 特征值$\\lambda$、特征向量$\\mathbf v$，得解$e^{\\lambda t}\\mathbf v$；实部虚部分离。",
+      "intuition": "矩阵对角化求基解。",
+      "example": "$A=\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix}$特征值$\\pm i$。",
+      "counterexample": "不可对角化需 Jordan 型。"
+    }
+  ],
+  "keyPoints": [
+    "化为标准一阶组",
+    "特征值实/复/重根分别处理",
+    "非齐次：待定或变易"
+  ],
+  "formulas": [
+    "$\\mathbf y'=A\\mathbf y$",
+    "$\\mathbf y=\\sum C_i e^{\\lambda_i t}\\mathbf v_i$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "解 $\\begin{cases}y_1'=y_2 \\\\ y_2'=y_1\\end{cases}$。",
+      "approach": "$A=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}$，特征值$\\pm1$。",
+      "solution": "$y_1=C_1 e^t+C_2 e^{-t}$，y_2=C_1 e^t-C_2 e^{-t}$。"
+    },
+    {
+      "question": "将 $y''+2y'+y=0$ 化为一阶组。",
+      "approach": "令 $y_1=y, \\\\ y_2=y'$。",
+      "solution": "$y_1'=y_2, \\\\ y_2'=-2y_2-y_1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "复特征值未取实解",
+      "reason": "应组合成实函数"
+    },
+    {
+      "mistake": "特征向量计算错误",
+      "reason": "验证 $A\\mathbf v=\\lambda\\mathbf v$"
+    }
+  ]
+}

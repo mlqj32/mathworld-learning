@@ -1,0 +1,56 @@
+{
+  "id": "primary-g2-down-c4-s2",
+  "title": "用9的乘法口诀求商",
+  "level": "topic",
+  "parentSection": "primary-g2-down-c4-s2",
+  "relatedTopics": [
+    "primary-g2-down-c4-s1",
+    "primary-g2-down-c4-s3"
+  ],
+  "difficulty": 1,
+  "summary": "掌握「用9的乘法口诀求商」的核心方法：利用9的乘法口诀求商。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "9的口诀求商",
+      "definition": "81÷$9=9$，54÷$9=6$。想\"几九得几\"确定商。除数9想9的口诀。45÷$9=5$，五九四十五。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "除数9想9的口诀。",
+      "example": "45÷$9=5$，五九四十五。"
+    },
+    {
+      "name": "被除数与除数相同",
+      "definition": "如9÷$9=1$，任何非0数除以自身得1。自己除以自己得1。7÷$7=1$。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "自己除以自己得1。",
+      "example": "7÷$7=1$。",
+      "counterexample": "六九五十四用于63÷9"
+    }
+  ],
+  "keyPoints": [
+    "9的口诀求商",
+    "几九得几",
+    "$n÷n=1$",
+    "$0÷n=0$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$63÷9=?$",
+      "approach": "七九六十三。",
+      "solution": "7。"
+    },
+    {
+      "question": "$36÷9=?$",
+      "approach": "四九三十六。",
+      "solution": "4。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "六九五十四用于63÷9",
+      "reason": "选正确口诀。"
+    },
+    {
+      "mistake": "$9÷0=9$",
+      "reason": "0不能作除数。"
+    }
+  ]
+}

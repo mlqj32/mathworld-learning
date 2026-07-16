@@ -1,0 +1,57 @@
+{
+  "id": "primary-g2-down-c3-s1",
+  "title": "轴对称图形",
+  "level": "topic",
+  "parentSection": "primary-g2-down-c3-s1",
+  "relatedTopics": [
+    "primary-g2-down-c3-s2",
+    "primary-g2-down-c2-s1",
+    "primary-g2-down-c2-s2"
+  ],
+  "difficulty": 1,
+  "summary": "掌握「轴对称图形」的核心方法：认识常见轴对称图形，会画轴对称图形的另一半。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "常见轴对称图形",
+      "definition": "等腰三角形、长方形、正方形、圆等都是轴对称图形。各自对称轴条数不同。规则图形常对称。正方形4条对称轴。规则图形常对称。正方形4条对称轴。",
+      "intuition": "规则图形常对称。",
+      "example": "正方形4条对称轴。"
+    },
+    {
+      "name": "补画对称图形",
+      "definition": "在方格纸上找对称点的对应点：到对称轴距离相等，再连线。对应点到对称轴等距。补画另一半蝴蝶。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "对应点到对称轴等距。",
+      "example": "补画另一半蝴蝶。",
+      "counterexample": "对应点不等距"
+    }
+  ],
+  "keyPoints": [
+    "识别轴对称图形",
+    "数对称轴",
+    "方格纸补画",
+    "对应点等距"
+  ],
+  "typicalProblems": [
+    {
+      "question": "等边三角形几条对称轴？",
+      "approach": "三条高。",
+      "solution": "3条。"
+    },
+    {
+      "question": "补画时关键点？",
+      "approach": "找对应点。",
+      "solution": "到对称轴距离相等。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "对应点不等距",
+      "reason": "必须等距。"
+    },
+    {
+      "mistake": "混淆轴对称与旋转对称",
+      "reason": "轴对称是对折。"
+    }
+  ]
+}

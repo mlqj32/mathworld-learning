@@ -1,0 +1,57 @@
+{
+  "id": "primary-g4-down-c5-s1",
+  "title": "三角形的特性",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c5-s1",
+  "relatedTopics": [
+    "primary-g4-down-c5-s2",
+    "primary-g4-down-c5-s3",
+    "primary-g4-down-c5-s4"
+  ],
+  "difficulty": 2,
+  "summary": "认识三角形的边、角、顶点，理解稳定性与三边关系。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "三角形的组成",
+      "definition": "三角形由三条线段围成，有三个顶点、三条边、三个角。任意两边之和大于第三边，这是能否构成三角形的条件。",
+      "intuition": "最短路径是直线，所以两边之和大于第三边。",
+      "example": "3、4、5能组成三角形；1、2、4不能。",
+      "formula": "$a+b>c，b+c>a，c+a>b$"
+    },
+    {
+      "name": "稳定性",
+      "definition": "三角形三边长度固定时形状唯一，不易变形，具有稳定性。四边形易变形。建筑中常用三角形结构。拉三角形框架形状不变。自行车架、埃菲尔铁塔用三角形结构。",
+      "intuition": "拉三角形框架形状不变。",
+      "example": "自行车架、埃菲尔铁塔用三角形结构。"
+    }
+  ],
+  "keyPoints": [
+    "认识边、角、顶点",
+    "三边关系判断能否组成三角形",
+    "理解三角形稳定性",
+    "区分三角形与四边形特性"
+  ],
+  "typicalProblems": [
+    {
+      "question": "2cm、3cm、6cm能组成三角形吗？",
+      "approach": "$2+3=5<6$。",
+      "solution": "不能。"
+    },
+    {
+      "question": "为什么建筑用三角架？",
+      "approach": "联系稳定性。",
+      "solution": "三角形结构稳定不易变形。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只比较两边之和等于第三边",
+      "reason": "必须大于，等于不能组成。"
+    },
+    {
+      "mistake": "认为四边形更稳定",
+      "reason": "四边形易变形，三角形稳定。"
+    }
+  ]
+}

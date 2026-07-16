@@ -1,0 +1,61 @@
+{
+  "id": "senior-xx2-c5-s2",
+  "title": "5.2 导数的运算（困难）",
+  "level": "topic",
+  "parentSection": "senior-xx2-c5-s2",
+  "relatedTopics": [
+    "senior-xx2-c5-s1",
+    "senior-xx2-c5-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握基本初等函数的导数公式与四则运算法则、复合函数链式法则，会求常见函数的导数。",
+  "readingTimeMinutes": 18,
+  "concepts": [
+    {
+      "name": "基本求导公式",
+      "definition": "$(x^n)'=nx^{n-1}$；$(\\sin x)'=\\cos x$；$(\\cos x)'=-\\sin x$；$(e^x)'=e^x$；$(\\ln x)'=\\dfrac1x$。",
+      "intuition": "背公式+运算法则。",
+      "formula": "$(x^n)'=nx^{n-1}$",
+      "example": "$(x^3)'=3x^2$。"
+    },
+    {
+      "name": "链式法则",
+      "definition": "若 $y=f(u),u=g(x)$，则$\\dfrac{dy}{dx}=\\dfrac{dy}{du}\\cdot\\dfrac{du}{dx}$，即 [f(g(x))]'=f'(g(x))g'(x)。",
+      "intuition": "复合函数求导“由外到内”。",
+      "formula": "$[f(g(x))]'=f'(g(x))\\cdot g'(x)$"
+    }
+  ],
+  "keyPoints": [
+    "积法则 $(uv)'=u'v+uv'$",
+    "商法则 $(\\dfrac uv)'=\\dfrac{u'v-uv'}{v^2}$",
+    "复合函数先外后内"
+  ],
+  "formulas": [
+    "$(x^n)'=nx^{n-1}$",
+    "$(e^x)'=e^x$",
+    "$[f(g(x))]'=f'(g(x))g'(x)$",
+    "$(uv)'=u'v+uv'$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $y=(2x+1)^3$ 的导数。",
+      "approach": "链式法则。",
+      "solution": "$y'=3(2x+1)^2\\cdot2=6(2x+1)^2$。"
+    },
+    {
+      "question": "求 $y=x^2\\sin x$的导数。",
+      "approach": "积法则。",
+      "solution": "$y'=2x\\sin x+x^2\\cos x$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "链式法则漏乘内层导数",
+      "reason": "需乘 g'(x)。"
+    },
+    {
+      "mistake": "$(\\sin 2x)'=\\cos 2x$",
+      "reason": "应为 $2\\cos2x$。"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c2-s1",
+  "title": "§1 随机变量",
+  "level": "topic",
+  "parentSection": "uni-prob-c2-s1",
+  "relatedTopics": [
+    "uni-prob-c2-s2",
+    "uni-prob-c2-s3",
+    "uni-prob-c2-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握随机变量概念：将样本点映射到实数的函数 $X(\\omega)$。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "随机变量",
+      "definition": "定义在样本空间 $\\Omega$上的单值实函数$X(\\omega)$；使随机试验结果数量化。",
+      "intuition": "便于用数学分析处理概率。",
+      "example": "掷骰子点数 $X=1,\\ldots,6$。",
+      "counterexample": "必须是单值函数。"
+    },
+    {
+      "name": "分布函数",
+      "definition": "$F(x)=P(X\\leq x)$；单调不减、右连续，F(-$\\infty)=0,F(+\\infty)=1$。",
+      "intuition": "完整描述随机变量概率性质。",
+      "example": "离散型阶梯函数。",
+      "counterexample": "左连续版本教材可能不同，同济取右连续。",
+      "formula": "$F(x)=P(X\\leq x)$"
+    }
+  ],
+  "keyPoints": [
+    "随机变量取值随机，分布函数确定",
+    "同一分布不同随机变量",
+    "离散与连续分类"
+  ],
+  "formulas": [
+    "$F(x)=P(X\\leq x)$",
+    "$P(a<X\\leq b)=F(b)-F(a)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "掷骰子 X 为点数，求 F(3.5)。",
+      "approach": "$P(X\\leq 3.5)=P(X\\leq 3)$。",
+      "solution": "$3/6=1/2$。"
+    },
+    {
+      "question": "说明 $F(x)$ 右连续。",
+      "approach": "从定义 $P(X\\leq x)$。",
+      "solution": "右极限等于函数值。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$F(x)$ 左连续与右连续混用",
+      "reason": "同济教材右连续"
+    },
+    {
+      "mistake": "随机变量=随机数",
+      "reason": "是函数"
+    }
+  ]
+}

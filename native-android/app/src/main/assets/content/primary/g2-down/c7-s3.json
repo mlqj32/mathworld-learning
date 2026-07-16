@@ -1,0 +1,57 @@
+{
+  "id": "primary-g2-down-c7-s3",
+  "title": "整百整千数加减法",
+  "level": "topic",
+  "parentSection": "primary-g2-down-c7-s3",
+  "relatedTopics": [
+    "primary-g2-down-c7-s2",
+    "primary-g2-down-c7-s4",
+    "primary-g2-down-c7-s1"
+  ],
+  "difficulty": 1,
+  "summary": "掌握「整百整千数加减法」的核心方法：掌握整百、整千数的口算加减。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "整百整千口算",
+      "definition": "整百数相加减，把\"几个百\"直接相加减；整千同理。$300+500$想成3个百加5个百得8个百，即800。看成有几个百/千。$700-400=300$；$2000+3000=5000$。",
+      "intuition": "看成有几个百/千。",
+      "example": "$700-400=300$；$2000+3000=5000$。"
+    },
+    {
+      "name": "拆数与凑整",
+      "definition": "接近整百整千的数可先凑整再调整。$1600+500=2100$。大数加减可拆分。$4500-2000=2500$。",
+      "intuition": "大数加减可拆分。",
+      "example": "$4500-2000=2500$。",
+      "counterexample": "漏写末尾0"
+    }
+  ],
+  "keyPoints": [
+    "整百整千直接相加减",
+    "口算混合题",
+    "理解计数单位",
+    "联系生活情境"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$600+900=?$",
+      "approach": "6个百+9个百。",
+      "solution": "1500。"
+    },
+    {
+      "question": "$5000-2000=?$",
+      "approach": "5个千-2个千。",
+      "solution": "3000。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "漏写末尾0",
+      "reason": "$600+900=1500$。"
+    },
+    {
+      "mistake": "误用个位进退位",
+      "reason": "按百、千单位算。"
+    }
+  ]
+}

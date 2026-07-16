@@ -1,0 +1,60 @@
+{
+  "id": "senior-bx1-c5-s4",
+  "title": "5.4 三角函数的图象与性质",
+  "level": "topic",
+  "parentSection": "senior-bx1-c5-s4",
+  "relatedTopics": [
+    "senior-bx1-c5-s3",
+    "senior-bx1-c5-s5",
+    "senior-bx1-c5-s2"
+  ],
+  "difficulty": 3,
+  "summary": "掌握正弦、余弦、正切函数的图象与周期性、单调性、奇偶性、最值，理解 $y=A\\sin(\\omega x+\\varphi)$中参数的几何意义。",
+  "readingTimeMinutes": 17,
+  "concepts": [
+    {
+      "name": "正弦与余弦图象",
+      "definition": "$y=\\sin x$周期$2\\pi$，值域 [-1,1]，奇函数；$y=\\cos x$周期$2\\pi$，值域 [-1,1]，偶函数。",
+      "intuition": "正弦从原点起波，余弦从最高点起波；都是波浪形重复。",
+      "formula": "$T=\\dfrac{2\\pi}{|\\omega|}\\text{（对 }\\sin(\\omega x+\\varphi)\\text{）}$",
+      "example": "$y=\\sin x$在 [-$\\frac\\pi2,\\frac\\pi2$] 上增。"
+    },
+    {
+      "name": "正切函数",
+      "definition": "$y=\\tan x$定义域$\\{x\\mid x\\neq\\dfrac\\pi2+k\\pi\\}$，周期$\\pi$，奇函数，在每个$(-\\dfrac\\pi2+k\\pi,\\dfrac\\pi2+k\\pi)$上单调增。",
+      "intuition": "正切图象有多条渐近线，周期比正弦短一半。"
+    }
+  ],
+  "keyPoints": [
+    "五点法画 $y=A\\sin(\\omega x+\\varphi)$：看周期、振幅、相位",
+    "求单调区间在一个周期内解不等式再平移",
+    "对称轴/对称中心从图象读"
+  ],
+  "formulas": [
+    "$y=A\\sin(\\omega x+\\varphi)，|A|\\text{ 为振幅}$",
+    "$T=\\dfrac{2\\pi}{\\omega}$",
+    "$y=\\tan x，T=\\pi$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $y=2\\sin(3x+\\dfrac\\pi4)$的周期与振幅。",
+      "approach": "对照标准形。",
+      "solution": "振幅 2，周期 $T=\\dfrac{2\\pi}{3}$。"
+    },
+    {
+      "question": "求 $y=\\cos x$在 [0,\\pi] 上的单调减区间。",
+      "approach": "看余弦图象。",
+      "solution": "[0,\\pi] 上单调递减。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "正切周期写成 $2\\pi$",
+      "reason": "$\\tan x$周期为$\\pi$。"
+    },
+    {
+      "mistake": "振幅写成 |$A|/2$",
+      "reason": "振幅就是 |A|。"
+    }
+  ]
+}

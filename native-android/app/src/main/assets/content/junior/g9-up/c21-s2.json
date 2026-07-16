@@ -1,0 +1,64 @@
+{
+  "id": "junior-g9-up-c21-s2",
+  "title": "21.2 解一元二次方程（困难）",
+  "level": "topic",
+  "parentSection": "junior-g9-up-c21-s2",
+  "relatedTopics": [
+    "junior-g9-up-c21-s1",
+    "junior-g9-up-c21-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握直接开平方法、配方法、公式法和因式分解法解一元二次方程，能根据方程特点选择合适解法并检验根。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "求根公式与判别式",
+      "definition": "方程 $ax^2+bx+c=0$（$a\\neq0$）的求根公式为$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$；$\\Delta=b^2-4ac$叫判别式。",
+      "intuition": "判别式像“体检报告”：$\\Delta>0$有两个不等实根，$\\Delta=0$有两个相等实根，$\\Delta<0$无实根。",
+      "formula": "$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a},\\quad \\Delta=b^2-4ac$",
+      "example": "解 $x^2-5x+6=0$：$\\Delta=1$，$x=\\dfrac{5\\pm1}{2}$，得$x_1=3,x_2=2$。",
+      "counterexample": "$\\Delta<0$时不能写$x=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$为实数解，应说明无实数根。"
+    },
+    {
+      "name": "配方法与因式分解法",
+      "definition": "配方法通过配方把方程化为 $(x+m)^2=n$ 再开方；因式分解法将左边分解为两个一次因式乘积等于 0。",
+      "intuition": "配方像“凑完全平方”；因式分解利用“$AB=0$则$A=0$或$B=0$”。",
+      "formula": "$x^2+2mx+m^2=(x+m)^2;\\quad (x-x_1)(x-x_2)=0$",
+      "example": "解 $x^2-6x+5=0$：$(x-1)(x-5)=0$，得$x=1$或$x=5$。",
+      "counterexample": "左边不能因式分解时强行分解会漏解或出错，应改用公式法或配方法。"
+    }
+  ],
+  "keyPoints": [
+    "无一次项优先考虑直接开平方法",
+    "左边易分解优先因式分解法",
+    "配方和公式法适用面广",
+    "解后应代入原方程检验"
+  ],
+  "formulas": [
+    "$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$",
+    "$\\Delta=b^2-4ac$",
+    "$(x+m)^2=n\\ (n\\geq0)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用配方法解 $x^2-4x-5=0$。",
+      "approach": "移常数项，配方加一次项系数一半的平方。",
+      "solution": "$(x-2)^2=9，x-2=\\pm3$，得$x_1=5,x_2=-1$。"
+    },
+    {
+      "question": "解 $2x^2-3x-2=0$ 并判断根的情况。",
+      "approach": "先算 $\\Delta$，再用求根公式。",
+      "solution": "$\\Delta=25$，$x=\\dfrac{3\\pm5}{4}$，得$x_1=2,x_2=-\\dfrac{1}{2}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "开平方只写正根",
+      "reason": "$(x+m)^2=n$应得$x+m=\\pm\\sqrt{n}$，不能漏负号。"
+    },
+    {
+      "mistake": "配方时一次项系数处理错误",
+      "reason": "应加 $(\\dfrac{b}{2a})^2$再减同样数值，保持方程等价。"
+    }
+  ]
+}

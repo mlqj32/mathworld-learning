@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c8-s3",
+  "title": "第三节 平面及其方程",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c8-s3",
+  "relatedTopics": [
+    "uni-calc-down-c8-s2",
+    "uni-calc-down-c8-s4",
+    "uni-calc-down-c8-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握平面的点法式、一般方程及两平面夹角、距离公式。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "平面方程",
+      "definition": "点法式 $\\vec n\\cdot(\\vec r-\\vec r_0)=0$；一般式$Ax+By+Cz+D=0$，法向量$\\vec n=(A,B,C)$。",
+      "intuition": "法向量垂直于平面内任一向量。",
+      "example": "过 (1,0,0) 法向 (1,1,1)：$x+y+z=1$。",
+      "counterexample": "法向量不唯一（可乘非零常数）。",
+      "formula": "$Ax+By+Cz+D=0$"
+    },
+    {
+      "name": "平面夹角",
+      "definition": "两平面法向 $\\vec n_1,\\vec n_2$，夹角$\\cos\\theta=\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}$。",
+      "intuition": "取法向夹角或其补角较小者。",
+      "example": "$x+y+z=1$与$x-y=0$ 夹角。",
+      "counterexample": "平行 $\\Leftrightarrow$法向平行。"
+    }
+  ],
+  "keyPoints": [
+    "三点定平面：两向量叉积得法向",
+    "点面距离 $d=\\frac{|Ax_0+By_0+Cz_0+D|}{\\sqrt{A^2+B^2+C^2}}$",
+    "截距式 $\\frac xa+\\frac yb+\\frac zc=1$"
+  ],
+  "formulas": [
+    "$\\vec n\\cdot(\\vec r-\\vec r_0)=0$",
+    "$d=\\frac{|Ax_0+By_0+Cz_0+D|}{\\sqrt{A^2+B^2+C^2}}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求过 (1,2,3),(2,0,1),(0,1,2) 的平面方程。",
+      "approach": "两向量叉积得 $\\vec n$。",
+      "solution": "法向 (-1,-3,1)，方程 $x+3y-z-4=0$。"
+    },
+    {
+      "question": "点 (1,1,1) 到平面 $x+y+z=1$ 的距离。",
+      "approach": "点面距离公式。",
+      "solution": "$d=\\frac{|1+1+1-1|}{\\sqrt{3}}=\\frac{2\\sqrt{3}}{3}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "法向量与平面内向量混淆",
+      "reason": "法向垂直平面"
+    },
+    {
+      "mistake": "点面距离公式忘记绝对值",
+      "reason": "分子取绝对值"
+    }
+  ]
+}

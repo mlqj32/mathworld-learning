@@ -1,0 +1,58 @@
+{
+  "id": "primary-g3-up-c9-s1",
+  "title": "数与运算",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c9-s1",
+  "relatedTopics": [
+    "primary-g3-up-c9-s2",
+    "primary-g3-up-c9-s3"
+  ],
+  "difficulty": 2,
+  "summary": "三年级上册总复习：万以内加减、乘法、混合运算等数与运算技能。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "运算体系",
+      "definition": "加减乘、混合运算、口算笔算、进退位和进位，构成完整计算能力。",
+      "intuition": "不同运算有不同规则和竖式。",
+      "example": "$36\\times 7$竖式进位，(20-8)$\\times 2$先括号。"
+    },
+    {
+      "name": "计算策略",
+      "definition": "先观察能否口算，需要时用竖式；混合运算看有无括号。",
+      "intuition": "选对方法又快又准。",
+      "example": "$30\\times 4$口算，156$\\times 3$竖式。"
+    }
+  ],
+  "keyPoints": [
+    "口算笔算熟练",
+    "混合运算顺序",
+    "乘法进位细心"
+  ],
+  "formulas": [
+    "$25\\times 4=100$",
+    "$(15-3)\\times 2=24$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "综合：$48\\times 2=$?",
+      "approach": "竖式进位。",
+      "solution": "96。"
+    },
+    {
+      "question": "综合：$72\\div 8\\times 3=$?",
+      "approach": "从左到右$9\\times 3=27$。",
+      "solution": "27。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "运算顺序错",
+      "reason": "括号优先，无括号从左到右。"
+    },
+    {
+      "mistake": "乘进位遗漏",
+      "reason": "竖式标记进位。"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "junior-g7-down-c3-s1",
+  "title": "9.1 平面直角坐标系",
+  "level": "topic",
+  "parentSection": "junior-g7-down-c3-s1",
+  "relatedTopics": [
+    "junior-g7-down-c3-s2",
+    "junior-g7-down-c2-s1",
+    "junior-g7-down-c2-s2"
+  ],
+  "difficulty": 2,
+  "summary": "建立平面直角坐标系，理解点的坐标表示，会在坐标系中描点、读点，掌握各象限点的符号特征。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "平面直角坐标系",
+      "definition": "两条互相垂直且有公共原点的数轴组成平面直角坐标系；水平的是 x 轴，竖直的是 y 轴，交点是原点 $O(0,0)$。",
+      "intuition": "像地图上的经纬度，需要两个数才能确定平面上一个点的位置。",
+      "formula": "$P(x,，y)$",
+      "example": "点 $A(3,2)$ 表示向右 3、向上 2；B(-2,-1) 表示向左 2、向下 1。",
+      "counterexample": "只给一个数无法确定平面上点的位置，必须有序数对。"
+    },
+    {
+      "name": "象限与坐标符号",
+      "definition": "坐标轴把平面分成四个象限；第一象限 (+,+)，第二 (-,+)，第三 (-,-)，第四 (+,-)；点在轴上不属于任何象限。",
+      "intuition": "象限像坐标平面被分成四块“房间”，每块房间 x、y 的正负组合不同。",
+      "formula": "$\\text{I}: (+,+),\\; \\text{II}: (-,+),\\; \\text{III}: (-,-),\\; \\text{IV}: (+,-)$",
+      "example": "(-3,4) 在第二象限；(-3,-4) 在第三象限。",
+      "counterexample": "(0,3) 在 y 轴上，不属于任何象限，不能说“在第二象限”。"
+    }
+  ],
+  "keyPoints": [
+    "坐标是有序数对，顺序不能颠倒",
+    "原点坐标为 (0,0)",
+    "轴上的点至少有一个坐标为 0",
+    "描点：先横后纵，对应找位置"
+  ],
+  "formulas": [
+    "$P(x,y)$",
+    "$x=0 \\text{ 在 y 轴上}$",
+    "$y=0 \\text{ 在 x 轴上}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "点 P(-4,3) 在第几象限？",
+      "approach": "x 负 y 正，查符号表。",
+      "solution": "第二象限。"
+    },
+    {
+      "question": "描出 $A(2,0)$、B(0,-3) 并说明位置。",
+      "approach": "看哪个坐标为 0。",
+      "solution": "A 在 x 轴正半轴；B 在 y 轴负半轴。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把 (3,2) 与 (2,3) 当作同一点",
+      "reason": "坐标是有序数对，顺序不同对应不同点。"
+    },
+    {
+      "mistake": "轴上的点误判象限",
+      "reason": "坐标轴不属于任何象限。"
+    }
+  ]
+}

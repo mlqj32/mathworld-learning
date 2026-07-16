@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-down-c3-s3",
+  "title": "圆柱的体积",
+  "level": "topic",
+  "parentSection": "primary-g6-down-c3-s3",
+  "relatedTopics": [
+    "primary-g6-down-c3-s2",
+    "primary-g6-down-c3-s4",
+    "primary-g6-down-c3-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握圆柱体积公式$V=Sh=$πr²h。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "体积公式",
+      "definition": "圆柱体积等于底面积乘高。$V=Sh$，底面是圆则$V=$πr²h。与长方体$V=Sh$形式统一。圆柱像圆盘叠起来。$r=3cm,h=10cm,V=$π×9×10≈282.6cm³。相关公式：$V=\\pi r^2 h$",
+      "intuition": "圆柱像圆盘叠起来。",
+      "example": "$r=3cm,h=10cm,V=$π×9×10≈282.6cm³。",
+      "formula": "$V=\\pi r^2 h$"
+    },
+    {
+      "name": "应用",
+      "definition": "已知体积求r或h需逆运算。单位是立方厘米等。注意与高对应的底面。先算底面积再乘高。$V=157cm$³,$h=4cm,r$²=157÷(π×4)。",
+      "intuition": "先算底面积再乘高。",
+      "example": "$V=157cm$³,$h=4cm,r$²=157÷(π×4)。"
+    }
+  ],
+  "keyPoints": [
+    "$V=Sh=πr²h$",
+    "单位是立方单位",
+    "先统一单位",
+    "会逆求r或h"
+  ],
+  "typicalProblems": [
+    {
+      "question": "底面$r=2dm,h=5dm,$体积？",
+      "approach": "π×4×5。",
+      "solution": "20π≈62.8dm³。"
+    },
+    {
+      "question": "体积100π,$h=4,r=$?",
+      "approach": "πr²×$4=100$π。",
+      "solution": "$r=5$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "用侧面积公式",
+      "reason": "体积是底面积×高。"
+    },
+    {
+      "mistake": "半径当直径",
+      "reason": "公式用r不是d。"
+    }
+  ],
+  "formulas": [
+    "$V=\\pi r^2 h$"
+  ]
+}

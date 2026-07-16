@@ -1,0 +1,65 @@
+{
+  "id": "primary-g1-up-c2-s7",
+  "title": "8和9的加、减法",
+  "level": "topic",
+  "parentSection": "primary-g1-up-c2-s7",
+  "relatedTopics": [
+    "primary-g1-up-c2-s6",
+    "primary-g1-up-c2-s8",
+    "primary-g1-up-c2-s5"
+  ],
+  "difficulty": 1,
+  "summary": "利用8、9的组成熟练计算8和9的加减法，掌握全部9以内口算。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "8的加减法",
+      "definition": "8的加法求合成，8的减法想8分成几和几，去掉一部分求剩余。算$8-5$时，想8分成5和3，答案是3。$3+5=8$，想3和5合成8。相关公式：$8-5=3,\\quad 4+4=8$",
+      "intuition": "算8-5时，想8分成5和3，答案是3。",
+      "example": "$3+5=8$，想3和5合成8。",
+      "formula": "$8-5=3,\\quad 4+4=8$"
+    },
+    {
+      "name": "9的加减法",
+      "definition": "9的加减法同样利用组成，9是9以内最大的数。算$9-6$时，想9分成6和3。$9-2=7$，想9分成2和7。相关公式：$9-6=3,\\quad 5+4=9$",
+      "intuition": "算9-6时，想9分成6和3。",
+      "example": "$9-2=7$，想9分成2和7。",
+      "formula": "$9-6=3,\\quad 5+4=9$",
+      "counterexample": "8和9的组成不熟导致算错"
+    }
+  ],
+  "keyPoints": [
+    "8、9的加减法想组成",
+    "9以内加减法要熟练",
+    "减法被减数不能小于减数",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$9-5=?$",
+      "approach": "想9分成5和4。",
+      "solution": "$9-5=4$。"
+    },
+    {
+      "question": "$6+2=?$",
+      "approach": "想6和2合成8。",
+      "solution": "$6+2=8$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "8和9的组成不熟导致算错",
+      "reason": "先背熟组成再练口算。"
+    },
+    {
+      "mistake": "加减法混淆",
+      "reason": "加法合并变多，减法去掉变少。"
+    }
+  ],
+  "formulas": [
+    "$8-3=5$",
+    "$9-4=5$",
+    "$6+3=9$",
+    "$2+7=9$"
+  ]
+}

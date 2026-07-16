@@ -1,0 +1,57 @@
+{
+  "id": "primary-g1-down-c3-s4",
+  "title": "摆一摆，想一想",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c3-s4",
+  "relatedTopics": [
+    "primary-g1-down-c3-s3",
+    "primary-g1-down-c3-s5",
+    "primary-g1-down-c3-s2"
+  ],
+  "difficulty": 1,
+  "summary": "通过摆小棒、拨珠子等动手操作，直观理解100以内数的组成和简单运算。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "动手操作",
+      "definition": "用小棒、计数器等摆一摆，直观感受几个十和几个一。摆出来比光看数字更清楚。摆42：4捆小棒加2根散的。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "摆出来比光看数字更清楚。",
+      "example": "摆42：4捆小棒加2根散的。"
+    },
+    {
+      "name": "思考与验证",
+      "definition": "摆完后想组成，再算一算验证，如摆35加3得38。动手加动脑，理解更深刻。摆23+4，先摆23再摆4根，合起来38。",
+      "intuition": "动手加动脑，理解更深刻。",
+      "example": "摆23+4，先摆23再摆4根，合起来38。",
+      "counterexample": "小棒捆数搞错"
+    }
+  ],
+  "keyPoints": [
+    "动手摆一摆",
+    "操作与算式对应",
+    "验证计算结果",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用小棒表示56。",
+      "approach": "5捆6根。",
+      "solution": "5捆加6根小棒。"
+    },
+    {
+      "question": "摆一摆：$41+6=$?",
+      "approach": "41加6根。",
+      "solution": "$41+6=47$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "小棒捆数搞错",
+      "reason": "1捆=10根，4捆是40不是4。"
+    },
+    {
+      "mistake": "操作与算式不对应",
+      "reason": "摆的要和算式一致。"
+    }
+  ]
+}

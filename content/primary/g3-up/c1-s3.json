@@ -1,0 +1,54 @@
+{
+  "id": "primary-g3-up-c1-s3",
+  "title": "长方体纸盒的展开",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c1-s3",
+  "relatedTopics": [
+    "primary-g3-up-c1-s2",
+    "primary-g3-up-c1-s1"
+  ],
+  "difficulty": 2,
+  "summary": "认识长方体纸盒的展开图，理解展开后平面图形与立体之间的关系。",
+  "readingTimeMinutes": 9,
+  "concepts": [
+    {
+      "name": "展开图",
+      "definition": "把立体图形沿棱剪开展平，得到的平面图形叫展开图。",
+      "intuition": "像拆快递盒，摊平在桌上就是展开图。",
+      "example": "长方体纸盒展开后是6个长方形（或正方形）相连。"
+    },
+    {
+      "name": "展开与还原",
+      "definition": "展开图折回去能还原成立体，相对的面在展开图中不相邻。",
+      "intuition": "折盒子时，相对的面要面对面。",
+      "example": "展开图中最远的两个面可能是相对的底面和顶面。"
+    }
+  ],
+  "keyPoints": [
+    "展开图是立体摊平",
+    "长方体展开图有6个面",
+    "相对的面在展开图中不邻"
+  ],
+  "typicalProblems": [
+    {
+      "question": "长方体有几个面？展开图有几个面？",
+      "approach": "都是6个面。",
+      "solution": "6个面。"
+    },
+    {
+      "question": "下列哪个能折成长方体？",
+      "approach": "看6个面能否围成。",
+      "solution": "选能围成长方体的那个。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为展开图只有一种",
+      "reason": "同一立体可以有不同剪法。"
+    },
+    {
+      "mistake": "相对面判断错",
+      "reason": "展开图中隔一个面的可能是相对面。"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "junior-g9-down-c26-s1",
+  "title": "26.1 反比例函数（困难）",
+  "level": "topic",
+  "parentSection": "junior-g9-down-c26-s1",
+  "relatedTopics": [
+    "junior-g9-down-c26-s2",
+    "junior-g9-down-c27-s1",
+    "junior-g9-down-c27-s2"
+  ],
+  "difficulty": 3,
+  "summary": "理解反比例函数 $y=\\dfrac{k}{x}$的定义与性质，掌握 k 的符号对图象位置及增减性的影响，会在坐标系中画反比例函数图象。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "反比例函数",
+      "definition": "形如 $y=\\dfrac{k}{x}$（$k\\neq0$，$x\\neq0$）的函数叫反比例函数；k 叫比例系数。",
+      "intuition": "两个量的乘积恒定，如一定体积的气体，压强与体积成反比。",
+      "formula": "$y=\\dfrac{k}{x}\\quad (k\\neq0)$",
+      "example": "$y=\\dfrac{6}{x}$中，x=2 时 y=3$；$x=-3 时 y=-2$。",
+      "counterexample": "$y=\\dfrac{2}{x+1}$不是反比例函数，分母不是单独的 x。"
+    },
+    {
+      "name": "图象与性质",
+      "definition": "$k>0$ 时图象在一、三象限；$k<0$ 时图象在二、四象限；图象是双曲线，关于原点成中心对称。",
+      "intuition": "双曲线两支“远离”坐标轴，无限接近但不相交（渐近）。",
+      "formula": "$xy=k$",
+      "example": "$y=-\\dfrac{4}{x}$在二、四象限，在每个象限内 y 随 x 增大而增大。",
+      "counterexample": "增减性必须限定“在同一象限内”，不能跨象限比较。"
+    }
+  ],
+  "keyPoints": [
+    "$k\\neq0$，定义域$x\\neq0$",
+    "k 决定象限",
+    "图象是双曲线",
+    "同一象限内讨论增减性"
+  ],
+  "formulas": [
+    "$y=\\dfrac{k}{x}$",
+    "$xy=k$",
+    "$S=|k|\\text{（矩形面积）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "反比例函数过点 (2,-3)，求解析式。",
+      "approach": "代入 $y=\\dfrac{k}{x}$求 k。",
+      "solution": "-$3=\\dfrac{k}{2}，k=-6$，故$y=-\\dfrac{6}{x}$。"
+    },
+    {
+      "question": "比较 $y=\\dfrac{3}{x}$上$x_1=-1$与$x_2=-3$ 对应函数值大小。",
+      "approach": "同在第三象限，x 越大 y 越大（绝对值越小）。",
+      "solution": "$x_1=-1>x_2=-3$，故$y_1=-3>y_2=-1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "说反比例函数在整个定义域单调",
+      "reason": "增减性只在同一象限内成立，跨象限不能比。"
+    },
+    {
+      "mistake": "把 $y=\\dfrac{k}{x-1}$当反比例函数",
+      "reason": "标准形式分母必须是 x，不能含 x 的平移。"
+    }
+  ]
+}

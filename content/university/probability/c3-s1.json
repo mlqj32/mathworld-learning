@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c3-s1",
+  "title": "§1 二维随机变量",
+  "level": "topic",
+  "parentSection": "uni-prob-c3-s1",
+  "relatedTopics": [
+    "uni-prob-c3-s2",
+    "uni-prob-c3-s3",
+    "uni-prob-c3-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握二维随机变量联合分布函数 $F(x,y)=P(X\\leq x,Y\\leq y)$及性质。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "联合分布函数",
+      "definition": "$F(x,y)=P(X\\leq x,Y\\leq y)$；边缘$F_X(x)=F(x,+\\infty)$。",
+      "intuition": "二元随机向量的概率描述。",
+      "example": "矩形区域概率 $P(x_1<X\\leq x_2,y_1<Y\\leq y_2)$用 F 差分。",
+      "counterexample": "需右连续等性质。",
+      "formula": "$F(x,y)=P(X\\leq x,Y\\leq y)$"
+    },
+    {
+      "name": "离散联合分布律",
+      "definition": "$p_{ij}=P(X=x_i,Y=y_j)，p_{ij}\\geq 0, \\\\ \\sum\\sum p_{ij}=1$。",
+      "intuition": "表格表示。",
+      "example": "两骰子点数联合分布。",
+      "counterexample": "边缘由行和列求。"
+    }
+  ],
+  "keyPoints": [
+    "联合确定边缘",
+    "独立时 $F(x,y)=F_X(x)F_Y(y)$",
+    "连续型用联合密度"
+  ],
+  "formulas": [
+    "$F_X(x)=F(x,+\\infty)$",
+    "$P(x_1<X\\leq x_2,y_1<Y\\leq y_2)=F(x_2,y_2)-\\cdots$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 (X,Y) 等概率取 (0,0),(0,1),(1,0),(1,1)，求 $P(X+Y\\leq 1)$。",
+      "approach": "数满足条件的点。",
+      "solution": "$3/4$。"
+    },
+    {
+      "question": "由 $F(x,y)$求$P(X>1,Y\\leq 2)$。",
+      "approach": "用 F 与补事件。",
+      "solution": "差分公式计算。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "边缘概率直接等于联合某值",
+      "reason": "需求和/积分"
+    },
+    {
+      "mistake": "联合分布函数性质不全",
+      "reason": "对 x,y 单调"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "primary-g4-up-c1-s3",
+  "title": "亿以上数的认识",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c1-s3",
+  "relatedTopics": [
+    "primary-g4-up-c1-s2",
+    "primary-g4-up-c1-s4",
+    "primary-g4-up-c1-s1"
+  ],
+  "difficulty": 2,
+  "summary": "认识亿位，掌握亿以上数的读写与大小比较。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "亿位与数级",
+      "definition": "在千万位左边是亿位。1亿=10个千万=100000000。数级按四位分级：亿级、万级、个级。亿是比万更大的计数单位，进率仍是10。1亿+2亿=3亿；地球到太阳约1.5亿千米。",
+      "intuition": "亿是比万更大的计数单位，进率仍是10。",
+      "example": "1亿+2亿=3亿；地球到太阳约1.5亿千米。"
+    },
+    {
+      "name": "亿以上数的读写",
+      "definition": "读数先读亿级，再读万级，最后读个级，每级末尾0不读，中间0读一个零。写数从高位到低位逐位填写。三级一起用，每级内部四位。300000000读三亿；五亿零八十万写作500800000。",
+      "intuition": "三级一起用，每级内部四位。",
+      "example": "300000000读三亿；五亿零八十万写作500800000。",
+      "counterexample": "300050000000读法错误。"
+    }
+  ],
+  "keyPoints": [
+    "理解1亿的大小",
+    "会读写含亿位的数",
+    "掌握三级数位顺序",
+    "能比较大数"
+  ],
+  "typicalProblems": [
+    {
+      "question": "10个一亿是多少？",
+      "approach": "向十亿进一。",
+      "solution": "十亿。"
+    },
+    {
+      "question": "比较2亿与199999999。",
+      "approach": "比最高位。",
+      "solution": "2亿更大。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "亿级与万级分界错",
+      "reason": "每四位一级。"
+    },
+    {
+      "mistake": "写数0个数错",
+      "reason": "对照数位顺序表。"
+    }
+  ],
+  "formulas": [
+    "$1\\text{亿}=10^8$"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "junior-g7-up-c2-s3",
+  "title": "2.3 有理数的乘方",
+  "level": "topic",
+  "parentSection": "junior-g7-up-c2-s3",
+  "relatedTopics": [
+    "junior-g7-up-c2-s2",
+    "junior-g7-up-c2-s1"
+  ],
+  "difficulty": 2,
+  "summary": "理解乘方的意义，掌握有理数乘方运算及科学记数法，注意符号与括号的处理。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "乘方",
+      "definition": "求 n 个相同因数 a 的积的运算叫乘方，记作 $a^n$；a 是底数，n 是指数。",
+      "intuition": "2³ 就是三个 2 相乘，像面积、体积的维度扩展。",
+      "formula": "$a^n = \\underbrace{a\\times a\\times\\cdots\\times a}_{n个}$",
+      "example": "(-2)⁴=16；(-2)³=-8。",
+      "counterexample": "(-2)²=4，而 -2²=-4；括号位置决定底数是否含负号。"
+    },
+    {
+      "name": "科学记数法",
+      "definition": "把一个大于 10 的数表示成 $a\\times10^n$的形式，其中$1\\leq|a|<10$，n 为正整数。",
+      "intuition": "把大数“拆”成一位整数与 10 的幂，便于读写和比较。",
+      "formula": "$N = a\\times10^n\\ (1\\leq a<10)$",
+      "example": "$300000000=3$×10⁸；$0.000006=6$×10⁻⁶。"
+    }
+  ],
+  "keyPoints": [
+    "负数的偶次幂为正，奇次幂为负",
+    "底数含负号必须加括号",
+    "科学记数法中 a 是一位整数"
+  ],
+  "formulas": [
+    "$(-a)^{2n}=a^{2n}$",
+    "$(-a)^{2n+1}=-a^{2n+1}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 $(-1)^{2024} + (-2)^3$。",
+      "approach": "偶次幂 (-1) 为 1，(-2)³=-8。",
+      "solution": "$1+(-8)=-7$。"
+    },
+    {
+      "question": "用科学记数法表示 0.000000045。",
+      "approach": "小数点右移确定 n 为负。",
+      "solution": "4.5×10⁻⁸。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "-3² 与 (-3)² 混淆",
+      "reason": "-3²=-9（先平方再取负），(-3)²=9（底数为 -3）。"
+    },
+    {
+      "mistake": "科学记数法中 a 写成两位数",
+      "reason": "a 必须满足 $1≤|a|<10$，如 45×10⁵ 应写成 4.5×10⁶。"
+    }
+  ]
+}

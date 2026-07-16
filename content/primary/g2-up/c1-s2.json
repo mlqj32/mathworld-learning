@@ -1,0 +1,60 @@
+{
+  "id": "primary-g2-up-c1-s2",
+  "title": "认识厘米和米",
+  "level": "topic",
+  "parentSection": "primary-g2-up-c1-s2",
+  "relatedTopics": [
+    "primary-g2-up-c1-s1",
+    "primary-g2-up-c1-s3"
+  ],
+  "difficulty": 1,
+  "summary": "认识厘米（cm）和米（m）两个常用长度单位，建立1厘米、1米的长度观念，掌握1米=100厘米。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "厘米",
+      "definition": "厘米是较小的长度单位，符号cm；1厘米大约是成人指甲盖的宽度。量较短的东西用厘米，如铅笔、橡皮。一支新铅笔长约18厘米。",
+      "intuition": "量较短的东西用厘米，如铅笔、橡皮。",
+      "example": "一支新铅笔长约18厘米。"
+    },
+    {
+      "name": "米",
+      "definition": "米是较大的长度单位，符号m；1米大约是从地面到成人腰的高度；1米=100厘米。量较长的距离用米，如教室长、跳绳长。教室门高约2米，即200厘米。相关公式：$1\\text{m}=100\\text{cm}$",
+      "intuition": "量较长的距离用米，如教室长、跳绳长。",
+      "example": "教室门高约2米，即200厘米。",
+      "formula": "$1\\text{m}=100\\text{cm}$",
+      "counterexample": "单位选错"
+    }
+  ],
+  "keyPoints": [
+    "1米=100厘米",
+    "较短物体用厘米，较长用米",
+    "会估测和用尺测量",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "3米=（ ）厘米",
+      "approach": "1米100厘米，3米300厘米。",
+      "solution": "300厘米。"
+    },
+    {
+      "question": "量黑板的长应选厘米还是米？",
+      "approach": "黑板较长，选较大单位。",
+      "solution": "选米。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "单位选错",
+      "reason": "太长的数说明单位太小，应换大单位。"
+    },
+    {
+      "mistake": "1米=10厘米",
+      "reason": "正确进率是100，不是10。"
+    }
+  ],
+  "formulas": [
+    "$1\\text{m}=100\\text{cm}$"
+  ]
+}

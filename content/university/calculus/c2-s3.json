@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-up-c2-s3",
+  "title": "第三节 高阶导数",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c2-s3",
+  "relatedTopics": [
+    "uni-calc-up-c2-s2",
+    "uni-calc-up-c2-s4",
+    "uni-calc-up-c2-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握高阶导数的定义、莱布尼茨公式及常见函数的高阶导数规律。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "高阶导数",
+      "definition": "$f''(x)=(f'(x)'$为二阶导数，依此类推$f^{(n)}(x)$；表示变化率的变化率。",
+      "intuition": "二阶导数反映凹凸与加速度。",
+      "example": "$f(x)=x^4$则$f^{(4)}(x)=24$，f^{(5)}(x)=0$。",
+      "counterexample": "并非所有函数有任意阶导数。"
+    },
+    {
+      "name": "莱布尼茨公式",
+      "definition": "$(uv)^{(n)}=\\sum_{k=0}^n C_n^k u^{(k)}v^{(n-k)}$，类似二项式展开。",
+      "intuition": "两个函数乘积的 n 阶导数展开。",
+      "example": "$(x e^x)^{(n)}=n e^x+x e^x$（$u=x$ 高阶导数从某阶起为 0）。",
+      "counterexample": "需 u,v 均有 n 阶导数。",
+      "formula": "$(uv)^{(n)}=\\sum_{k=0}^n\\binom nk u^{(k)}v^{(n-k)}$"
+    }
+  ],
+  "keyPoints": [
+    "$(\\sin x)^{(n)}=\\sin(x+\\frac{n\\pi}2)$",
+    "$(\\ln x)^{(n)}=(-1)^{n-1}(n-1)!/x^n$",
+    "参数方程二阶导数需链式法则"
+  ],
+  "formulas": [
+    "$(\\sin x)^{(n)}=\\sin(x+\\frac{n\\pi}2)$",
+    "$(uv)^{(n)}=\\sum_{k=0}^n\\binom nk u^{(k)}v^{(n-k)}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $y=\\sin 2x$的 n 阶导数。",
+      "approach": "逐次求导找规律。",
+      "solution": "$y^{(n)}=2^n\\sin(2x+\\frac{n\\pi}2)$。"
+    },
+    {
+      "question": "求 $y=x^2 e^x$ 的三阶导数。",
+      "approach": "可用莱布尼茨公式。",
+      "solution": "$y'''=e^x(x^2+6x+6)$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "参数方程二阶导数直接对 t 再求导",
+      "reason": "需 $\\frac{d^2y}{dx^2}=\\frac{d}{dt}(\\frac{dy}{dx})/\\frac{dx}{dt}$"
+    },
+    {
+      "mistake": "莱布尼茨公式组合数算错",
+      "reason": "注意 $C_n^k$ 与求导阶对应"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "primary-g3-up-c9-s2",
+  "title": "数量关系",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c9-s2",
+  "relatedTopics": [
+    "primary-g3-up-c9-s1",
+    "primary-g3-up-c9-s3"
+  ],
+  "difficulty": 2,
+  "summary": "总复习数量关系：倍数、总价、剩余、相差等问题及乘法除法的应用。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "倍数关系",
+      "definition": "一个数是另一个数的几倍，用除法：A是B的几倍即A÷B。",
+      "intuition": "12是3的4倍，因为12÷$3=4$。",
+      "example": "每份4元，3份12元，12是4的3倍。"
+    },
+    {
+      "name": "乘除应用",
+      "definition": "几个相同加数用乘法；平均分用除法；总价=单价×数量。",
+      "intuition": "买3个5元的，$5\\times 3=15$元。",
+      "example": "24本书放4个书架，每架6本，24÷$4=6$。"
+    }
+  ],
+  "keyPoints": [
+    "相同加数→乘法",
+    "平均分→除法",
+    "总价=单价×数量"
+  ],
+  "typicalProblems": [
+    {
+      "question": "综合：每支3元，买7支多少元？",
+      "approach": "$3\\times 7=21$。",
+      "solution": "21元。"
+    },
+    {
+      "question": "综合：20是5的几倍？",
+      "approach": "$20\\div 5=4$。",
+      "solution": "4倍。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "倍数关系列错式",
+      "reason": "A是B的几倍用A÷B。"
+    },
+    {
+      "mistake": "总价用加法",
+      "reason": "单价相同多份用乘法。"
+    }
+  ]
+}

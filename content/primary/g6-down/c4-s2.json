@@ -1,0 +1,58 @@
+{
+  "id": "primary-g6-down-c4-s2",
+  "title": "正比例和反比例（极难）",
+  "level": "topic",
+  "parentSection": "primary-g6-down-c4-s2",
+  "relatedTopics": [
+    "primary-g6-down-c4-s1",
+    "primary-g6-down-c4-s3",
+    "primary-g6-down-c4-s4"
+  ],
+  "difficulty": 2,
+  "summary": "理解正比例、反比例意义，判断两种量的关系。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "正比例",
+      "definition": "两种相关联的量，对应值的商一定，成正比例。如路程÷时间=速度（一定），路程与时间成正比例。$y/x=k$。",
+      "intuition": "一个变几倍，另一个也变几倍。",
+      "example": "速度一定，路程与时间成正比例。",
+      "formula": "$\\frac{y}{x}=k$"
+    },
+    {
+      "name": "反比例",
+      "definition": "两种相关联的量，对应值的积一定，成反比例。如速度×时间=路程（一定），速度与时间成反比例。$xy=k$。",
+      "intuition": "一个变大，另一个变小。",
+      "example": "路程一定，速度越快时间越短。",
+      "formula": "$xy=k$"
+    }
+  ],
+  "keyPoints": [
+    "商一定成正比例",
+    "积一定成反比例",
+    "会判断关系",
+    "会解简单比例问题"
+  ],
+  "typicalProblems": [
+    {
+      "question": "单价一定，总价与数量？",
+      "approach": "总价÷数量=单价。",
+      "solution": "正比例。"
+    },
+    {
+      "question": "积一定，两因数？",
+      "approach": "$xy=k$。",
+      "solution": "反比例。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "相关联忽略",
+      "reason": "必须有关联。"
+    },
+    {
+      "mistake": "和一定成正比例",
+      "reason": "商或积一定。"
+    }
+  ]
+}

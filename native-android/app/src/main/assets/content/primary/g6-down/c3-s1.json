@@ -1,0 +1,57 @@
+{
+  "id": "primary-g6-down-c3-s1",
+  "title": "圆柱的认识",
+  "level": "topic",
+  "parentSection": "primary-g6-down-c3-s1",
+  "relatedTopics": [
+    "primary-g6-down-c3-s2",
+    "primary-g6-down-c3-s3",
+    "primary-g6-down-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "认识圆柱的底面、侧面、高，展开图特征。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "圆柱的组成",
+      "definition": "圆柱由两个完全相同的圆形底面和一个曲面侧面围成。高是两底面圆心间的垂直距离，有无数条且都相等。侧面像弯曲的长方形。易拉罐是圆柱形。",
+      "intuition": "侧面像弯曲的长方形。",
+      "example": "易拉罐是圆柱形。"
+    },
+    {
+      "name": "展开图",
+      "definition": "侧面沿高剪开展成矩形，长=底面周长2πr，宽=高h。两个底面是圆。展开后侧面是长方形。$r=3,h=5,$展开长6π宽5。相关公式：$C=2\\pi r$",
+      "intuition": "展开后侧面是长方形。",
+      "example": "$r=3,h=5,$展开长6π宽5。",
+      "formula": "$C=2\\pi r$"
+    }
+  ],
+  "keyPoints": [
+    "认识底面侧面高",
+    "高垂直两底面",
+    "侧面展开是长方形",
+    "长等于底面周长"
+  ],
+  "typicalProblems": [
+    {
+      "question": "圆柱有几条高？",
+      "approach": "两底面间垂直距离。",
+      "solution": "无数条，长度相等。"
+    },
+    {
+      "question": "侧面展开长方形宽是什么？",
+      "approach": "沿高剪开。",
+      "solution": "圆柱的高。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "高是斜边",
+      "reason": "高垂直底面。"
+    },
+    {
+      "mistake": "侧面展开是圆",
+      "reason": "是长方形。"
+    }
+  ]
+}

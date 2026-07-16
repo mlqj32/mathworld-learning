@@ -1,0 +1,60 @@
+{
+  "id": "uni-prob-c9-s2",
+  "title": "§2 双因素试验的方差分析",
+  "level": "topic",
+  "parentSection": "uni-prob-c9-s2",
+  "relatedTopics": [
+    "uni-prob-c9-s1",
+    "uni-prob-c9-s3",
+    "uni-prob-c9-s4"
+  ],
+  "difficulty": 4,
+  "summary": "了解双因素方差分析（无交互/有交互）模型。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "双因素",
+      "definition": "因子 A（a 水平）、B（b 水平）；$X_{ijk}=\\mu+\\alpha_i+\\beta_j+(\\alpha\\beta)_{ij}+\\varepsilon_{ijk}$。",
+      "intuition": "两因子影响。",
+      "example": "温度×湿度试验。",
+      "counterexample": "每组合至少一观测（有交互需重复）。"
+    },
+    {
+      "name": "交互作用",
+      "definition": "$(\\alpha\\beta)_{ij}$显著表示 A 效应依赖 B 水平；无重复数据无法检验交互。",
+      "intuition": "因子效应不可加。",
+      "example": "交互图交叉。",
+      "counterexample": "主效应解释需看交互。"
+    }
+  ],
+  "keyPoints": [
+    "平方和 $SS_A,SS_B,SS_{AB},SS_E$",
+    "分别 F 检验",
+    "平衡设计简化"
+  ],
+  "formulas": [
+    "$X_{ijk}=\\mu+\\alpha_i+\\beta_j+(\\alpha\\beta)_{ij}+\\varepsilon_{ijk}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "说明主效应与交互效应区别。",
+      "approach": "主效应：边际平均；交互：组合效应。",
+      "solution": "交互显著时主效应解释需谨慎。"
+    },
+    {
+      "question": "无重复双因素能否检验交互？",
+      "approach": "误差自由度不足。",
+      "solution": "一般不能，需重复试验。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忽略交互直接看主效应",
+      "reason": "先看交互显著性"
+    },
+    {
+      "mistake": "非平衡设计用标准公式",
+      "reason": "需一般线性模型"
+    }
+  ]
+}

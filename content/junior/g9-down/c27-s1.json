@@ -1,0 +1,64 @@
+{
+  "id": "junior-g9-down-c27-s1",
+  "title": "27.1 图形的相似（困难）",
+  "level": "topic",
+  "parentSection": "junior-g9-down-c27-s1",
+  "relatedTopics": [
+    "junior-g9-down-c27-s2",
+    "junior-g9-down-c27-s3"
+  ],
+  "difficulty": 3,
+  "summary": "理解相似图形的概念与性质，掌握相似比与周长比、面积比的关系，会判定两个多边形是否相似。",
+  "readingTimeMinutes": 13,
+  "concepts": [
+    {
+      "name": "相似图形",
+      "definition": "两个图形对应角相等、对应边成比例，则它们相似；对应边的比叫相似比 k。",
+      "intuition": "相似像“放大或缩小的照片”，形状相同，大小可以不同。",
+      "formula": "$\\dfrac{a'}{a}=\\dfrac{b'}{b}=k$",
+      "example": "两个正方形必相似；两个矩形长宽比相同才相似。",
+      "counterexample": "两个菱形对应角不一定相等，一般不一定相似。"
+    },
+    {
+      "name": "相似比与周长、面积",
+      "definition": "相似比为 k 时，周长比为 k，面积比为 $k^2$。",
+      "intuition": "边长放大 k 倍，周长也放大 k 倍，但面积是二维量，放大 $k^2$ 倍。",
+      "formula": "$\\dfrac{C'}{C}=k,\\quad \\dfrac{S'}{S}=k^2$",
+      "example": "相似比 2:3 的两个三角形，面积比 4:9。",
+      "counterexample": "体积比是 $k^3$，但本章平面图形不涉及体积。"
+    }
+  ],
+  "keyPoints": [
+    "对应角相等、对应边成比例",
+    "相似比 $k=$对应边之比",
+    "周长比 =k，面积比 =$k^2$",
+    "全等是相似比为 1 的特殊情况"
+  ],
+  "formulas": [
+    "$\\dfrac{a'}{a}=k$",
+    "$\\dfrac{C'}{C}=k$",
+    "$\\dfrac{S'}{S}=k^2$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "两相似五边形相似比 2:5，小五边形周长 16，求大五边形周长。",
+      "approach": "周长比等于相似比。",
+      "solution": "$\\dfrac{C}{16}=\\dfrac{5}{2}，C=40$。"
+    },
+    {
+      "question": "相似比 3:4 的两三角形，小三角形面积 27，求大三角形面积。",
+      "approach": "面积比为相似比平方。",
+      "solution": "$\\dfrac{S}{27}=(\\dfrac{4}{3})^2，S=48$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "面积比也等于相似比",
+      "reason": "面积比是相似比的平方，不是一次方。"
+    },
+    {
+      "mistake": "对应边匹配错误",
+      "reason": "相似比必须是同名对应边之比。"
+    }
+  ]
+}

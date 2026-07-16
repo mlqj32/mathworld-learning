@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-down-c3-s1",
+  "title": "复式统计表",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c3-s1",
+  "relatedTopics": [
+    "primary-g3-down-c2-s1",
+    "primary-g3-down-c2-s2",
+    "primary-g3-down-c2-s3"
+  ],
+  "difficulty": 2,
+  "summary": "认识复式统计表，整理两组相关数据。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "复式表结构",
+      "definition": "复式统计表在一个表中同时呈现两类或多类相关数据，用分行分列组织。如男生女生各项目成绩表。一张表装多组数据。行是项目，列是性别。",
+      "intuition": "一张表装多组数据。",
+      "example": "行是项目，列是性别。"
+    },
+    {
+      "name": "读表与整理",
+      "definition": "按行或列读取数据，计算合计、比较差异。设计表头要清楚标明类别。表头说明每行每列含义。合计行=各列之和。",
+      "intuition": "表头说明每行每列含义。",
+      "example": "合计行=各列之和。"
+    }
+  ],
+  "keyPoints": [
+    "认识复式表结构",
+    "会读表获取信息",
+    "能填复式表",
+    "会简单分析比较"
+  ],
+  "typicalProblems": [
+    {
+      "question": "复式表与单式表区别？",
+      "approach": "数据组数。",
+      "solution": "复式含两组及以上。"
+    },
+    {
+      "question": "如何求总计？",
+      "approach": "同行或同列相加。",
+      "solution": "对应行列求和。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "行列对应错",
+      "reason": "看清表头。"
+    },
+    {
+      "mistake": "漏填表头",
+      "reason": "表头要完整。"
+    }
+  ]
+}

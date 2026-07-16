@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-up-c3-s2",
+  "title": "一个数除以小数",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c3-s2",
+  "relatedTopics": [
+    "primary-g5-up-c3-s1",
+    "primary-g5-up-c3-s3",
+    "primary-g5-up-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握除数是小数的除法：把除数化为整数再除。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "商不变性质",
+      "definition": "被除数和除数同时乘或除以相同的数（0除外），商不变。利用此性质把除数的小数点向右移动几位，被除数也移动相同位数，使除数变成整数。",
+      "intuition": "同时扩大相同倍数，商不变。",
+      "example": "7.5÷$0.25=750$÷$25=30$。"
+    },
+    {
+      "name": "竖式计算",
+      "definition": "除数是一位小数，除数和被除数的小数点都向右移1位；除数是两位小数移2位。若被除数位数不够末尾补0。再按除数是整数的除法计算。",
+      "intuition": "把\"除小数\"转化为\"除整数\"。",
+      "example": "6.3÷$0.7=63$÷$7=9$；0.56÷$0.02=56$÷$2=28$。",
+      "formula": "$a\\div b=a\\times\\frac{1}{b}\\ (b\\neq0)$"
+    }
+  ],
+  "keyPoints": [
+    "利用商不变性质移小数点",
+    "除数几位小数就移几位",
+    "被除数位数不够补0",
+    "商的小数点位置正确"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算4.2÷0.6。",
+      "approach": "移一位变42÷6。",
+      "solution": "7。"
+    },
+    {
+      "question": "$0.675÷0.45=?$",
+      "approach": "移两位变67.5÷45。",
+      "solution": "1.5。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只移除数小数点",
+      "reason": "被除数必须移相同位数。"
+    },
+    {
+      "mistake": "商的小数点忘点",
+      "reason": "对齐被除数新的小数点。"
+    }
+  ]
+}

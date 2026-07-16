@@ -1,0 +1,60 @@
+{
+  "id": "primary-g4-down-c5-s3",
+  "title": "三角形的内角和",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c5-s3",
+  "relatedTopics": [
+    "primary-g4-down-c5-s2",
+    "primary-g4-down-c5-s4",
+    "primary-g4-down-c5-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握三角形内角和等于180°，并能求未知角。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "内角和定理",
+      "definition": "任意三角形的三个内角之和等于180°。可通过剪拼、平行线证明。知道两个角可求第三个角：第三个角=180°-已知两角之和。",
+      "intuition": "三角形内角\"拼\"起来是一条直线。",
+      "example": "60°+70°+50°=180°；已知40°和60°，第三角80°。",
+      "formula": "$\\angle A+\\angle B+\\angle C=180°$"
+    },
+    {
+      "name": "应用",
+      "definition": "等腰三角形两底角相等；直角三角形两锐角互余。利用内角和与特殊三角形性质可快速求角。特殊三角形有额外角度关系。直角三角形35°+55°=90°。",
+      "intuition": "特殊三角形有额外角度关系。",
+      "example": "直角三角形35°+55°=90°。"
+    }
+  ],
+  "keyPoints": [
+    "记住内角和180°",
+    "已知两角求第三角",
+    "直角三角形两锐角互余",
+    "等腰三角形两底角相等"
+  ],
+  "typicalProblems": [
+    {
+      "question": "三角形两角45°和65°，第三角？",
+      "approach": "180-45-65。",
+      "solution": "70°。"
+    },
+    {
+      "question": "直角三角形一个锐角30°，另一个？",
+      "approach": "90-30。",
+      "solution": "60°。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "内角和用360°",
+      "reason": "三角形内角和是180°不是360°。"
+    },
+    {
+      "mistake": "外角当内角",
+      "reason": "要用三角形内部的角。"
+    }
+  ],
+  "formulas": [
+    "$\\angle A+\\angle B+\\angle C=180°$"
+  ]
+}

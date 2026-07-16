@@ -1,0 +1,65 @@
+{
+  "id": "junior-g9-down-c28-s2",
+  "title": "28.2 解直角三角形及其应用（极难）",
+  "level": "topic",
+  "parentSection": "junior-g9-down-c28-s2",
+  "relatedTopics": [
+    "junior-g9-down-c28-s1",
+    "junior-g9-down-c27-s1",
+    "junior-g9-down-c27-s2"
+  ],
+  "difficulty": 3,
+  "summary": "掌握解直角三角形的方法，运用锐角三角函数解决仰角、俯角、坡度等实际测量问题。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "解直角三角形",
+      "definition": "在直角三角形中，除直角外，已知任意两元素（至少一边），可求其余边和角，这叫解直角三角形。",
+      "intuition": "知道一个角和一条边，或两条边，就能“还原”整个三角形。",
+      "formula": "$a=c\\sin A，b=c\\cos A，a=b\\tan A$",
+      "example": "已知 $c=10$，$\\angle A=30°$，则$a=5$，b=5$\\sqrt{3}$。",
+      "counterexample": "只知两个角（无边）无法确定三角形大小，不能解。"
+    },
+    {
+      "name": "仰角、俯角与坡度",
+      "definition": "仰角是从水平线向上到视线的角；俯角是向下；坡度 i=$\\dfrac{\\text{铅直高度}}{\\text{水平宽度}}$，常写 1:m。",
+      "intuition": "看楼仰角、看地面俯角；坡度像“每前进 m 米升高 1 米”。",
+      "formula": "$i=\\dfrac{h}{l}=\\tan\\alpha$",
+      "example": "坡度 1:2 表示每水平 2 m 升高 1 m，坡角 $\\alpha=\\arctan\\dfrac{1}{2}$。",
+      "counterexample": "坡度 1:2 不是坡角 1:2 度，而是高度与水平距离之比。"
+    }
+  ],
+  "keyPoints": [
+    "先画示意图标已知量",
+    "选合适的三角函数关系",
+    "仰角俯角均相对水平线",
+    "坡度 $i=\\tan\\alpha$（坡角）"
+  ],
+  "formulas": [
+    "$\\sin A=\\dfrac{a}{c}$",
+    "$\\tan\\alpha=\\dfrac{h}{l}$",
+    "$i=1:m$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "小明测得大厦顶部仰角 30°，后退 20 m 后仰角 15°，求大厦高（同一测点高度忽略）。",
+      "approach": "设高 h，列两个 $\\tan$关系含未知距离。",
+      "solution": "设第一次距离 x，h=x$\\tan30°$，$h=(x+20)\\tan15°$，解得$h=10(\\sqrt{3}+1) m$（近似计算可保留根式）。"
+    },
+    {
+      "question": "斜坡坡度 1:√3，求坡角。",
+      "approach": "$\\tan\\alpha=\\dfrac{1}{\\sqrt{3}}$。",
+      "solution": "$\\alpha=30°$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "仰角俯角基准线画错",
+      "reason": "仰角、俯角都是与水平线的夹角，不是与铅垂线。"
+    },
+    {
+      "mistake": "坡度分子分母颠倒",
+      "reason": "坡度是铅直高度比水平宽度，不是水平比铅直。"
+    }
+  ]
+}

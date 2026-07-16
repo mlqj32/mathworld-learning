@@ -1,0 +1,58 @@
+{
+  "id": "primary-g3-up-c9-s3",
+  "title": "图形的认识",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c9-s3",
+  "relatedTopics": [
+    "primary-g3-up-c9-s2",
+    "primary-g3-up-c9-s1"
+  ],
+  "difficulty": 2,
+  "summary": "总复习图形与测量：观察物体、线段射线、角、长度单位及分数初步。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "图形与空间",
+      "definition": "观察方向、展开图、线型、角、长度单位构成空间观念。",
+      "intuition": "从看到、量到算，全方位理解。",
+      "example": "从上面看积木、量线段几厘米、认识直角。"
+    },
+    {
+      "name": "测量与分数",
+      "definition": "长度用合适单位；分数描述部分与整体。",
+      "intuition": "毫米量厚度，分数说占几分之几。",
+      "example": "$1km=1000m$，阴影占$3/8$。"
+    }
+  ],
+  "keyPoints": [
+    "线型按端点区分",
+    "长度单位换算",
+    "分数要平均分"
+  ],
+  "formulas": [
+    "$1\\text{km}=1000\\text{m}$",
+    "$1\\text{cm}=10\\text{mm}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "综合：线段和射线区别？",
+      "approach": "端点数。",
+      "solution": "线段2端点，射线1端点。"
+    },
+    {
+      "question": "综合：$2dm=$?cm",
+      "approach": "20cm。",
+      "solution": "20厘米。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "单位换算进率错",
+      "reason": "整理进率表复习。"
+    },
+    {
+      "mistake": "观察方向混淆",
+      "reason": "明确从哪面看。"
+    }
+  ]
+}

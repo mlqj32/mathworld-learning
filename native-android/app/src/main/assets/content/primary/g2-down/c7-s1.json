@@ -1,0 +1,62 @@
+{
+  "id": "primary-g2-down-c7-s1",
+  "title": "1000以内数的认识",
+  "level": "topic",
+  "parentSection": "primary-g2-down-c7-s1",
+  "relatedTopics": [
+    "primary-g2-down-c7-s2",
+    "primary-g2-down-c7-s3",
+    "primary-g2-down-c7-s4"
+  ],
+  "difficulty": 1,
+  "summary": "掌握1000以内数的读写、组成与大小比较，理解十位、百位、千位的位值含义。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "位值与数位",
+      "definition": "1000以内数按\"个、十、百、千\"排列，每一位上的数字表示有几个相应的计数单位。356表示3个百、5个十、6个一，各数位互不干扰。",
+      "intuition": "数字站的位置决定它代表多大，就像钱币中100元与1元面值不同。",
+      "example": "$356=300+50+6$；读作三百五十六，写作356。",
+      "counterexample": "把356读成\"三五十六\"或漏读中间的零。"
+    },
+    {
+      "name": "数的组成与比较",
+      "definition": "比较1000以内数的大小：先比位数，位数相同从最高位比起。数的组成可用加法形式表示，如$789=700+80+9$，便于理解位值。",
+      "intuition": "位数多的数更大；最高位相同就比下一位。",
+      "example": "比较508与580：百位都是5，十位$0<8$，所以$508<580$。",
+      "formula": "$\\text{位数多} \\Rightarrow \\text{数更大}$",
+      "counterexample": "中间有0读错"
+    }
+  ],
+  "keyPoints": [
+    "会读写1000以内数",
+    "会用数位表分析组成",
+    "掌握从高位到低位比较大小",
+    "能找接近整百、整千的数"
+  ],
+  "typicalProblems": [
+    {
+      "question": "写出由5个百、3个十、2个一组成的数。",
+      "approach": "看各数位有几个计数单位。",
+      "solution": "532，读作五百三十二。"
+    },
+    {
+      "question": "在□里填>、<或=：699□701。",
+      "approach": "比百位，$6<7$。",
+      "solution": "$699<701$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "中间有0读错",
+      "reason": "406读作四百零六，不能读成四百六。"
+    },
+    {
+      "mistake": "比较时从个位比起",
+      "reason": "应从最高位（左端）开始逐位比较。"
+    }
+  ],
+  "formulas": [
+    "$356=3\\times100+5\\times10+6$"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "primary-g4-down-c3-s2",
+  "title": "乘法运算定律",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c3-s2",
+  "relatedTopics": [
+    "primary-g4-down-c3-s1",
+    "primary-g4-down-c3-s3"
+  ],
+  "difficulty": 2,
+  "summary": "掌握乘法交换律、结合律、分配律，简便计算。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "交换律与结合律",
+      "definition": "交换律：a×$b=b$×a；结合律：(a×b)×$c=a$×(b×c)。可改变因数顺序和结合方式使计算简便，如25×37×$4=25$×4×$37=100$×37。",
+      "intuition": "好算的先结合。",
+      "example": "25×$4=100$常用来凑整。",
+      "formula": "$a\\times b=b\\times a$"
+    },
+    {
+      "name": "分配律",
+      "definition": "两个数的和（或差）乘一个数，等于分别乘这个数再相加（减）。(a+b)×$c=a$×c+b×c。如($20+3)×5=20$×$5+3$×5。",
+      "intuition": "分别乘再相加。",
+      "example": "36×$25=$（$30+6$）×$25=900$。",
+      "formula": "$(a+b)\\times c=a\\times c+b\\times c$"
+    }
+  ],
+  "keyPoints": [
+    "运用交换律、结合律凑整",
+    "用分配律拆分计算",
+    "乘法定律只适用于乘法",
+    "能识别可用定律的算式"
+  ],
+  "typicalProblems": [
+    {
+      "question": "25×13×4",
+      "approach": "25×4先算。",
+      "solution": "1300。"
+    },
+    {
+      "question": "103×12",
+      "approach": "（100+3）×12。",
+      "solution": "1236。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "分配律用于除法",
+      "reason": "分配律是乘法对加减的。"
+    },
+    {
+      "mistake": "结合律改变加减",
+      "reason": "结合律针对乘法。"
+    }
+  ],
+  "formulas": [
+    "$a\\times b=b\\times a$",
+    "$(a+b)\\times c=a\\times c+b\\times c$"
+  ]
+}

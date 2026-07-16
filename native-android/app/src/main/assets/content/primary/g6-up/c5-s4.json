@@ -1,0 +1,64 @@
+{
+  "id": "primary-g6-up-c5-s4",
+  "title": "整理和复习",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c5-s4",
+  "relatedTopics": [
+    "primary-g6-up-c5-s3",
+    "primary-g6-up-c5-s2",
+    "primary-g6-up-c5-s1"
+  ],
+  "difficulty": 2,
+  "summary": "回顾「圆」：圆的认识、圆的周长、圆的面积。整合圆的特征、周长 $C=2$πr 与面积$S=$πr² 的计算与应用。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "「圆」知识串讲",
+      "definition": "本单元共 3 节：1. 圆的认识；2. 圆的周长；3. 圆的面积。复习时按顺序回忆每节的核心概念、公式与典型题型，再画思维导图串联。",
+      "intuition": "图形计算先认图形、记公式，再练代入计算；周长是“围一圈的长度”，面积是“铺满的大小”，二者不可混。",
+      "example": "以「圆」为中心画思维导图，每个分支写一节标题、核心公式或方法，并各举一个数字例子。",
+      "counterexample": "只翻课本不做题，无法发现哪一节还薄弱。"
+    },
+    {
+      "name": "圆的周长与面积",
+      "definition": "周长是围一圈的长度 $C=2$π$r=$πd；面积是圆面的大小$S=$πr²。$d=2r$。",
+      "intuition": "沿圆边走一圈是周长；给圆“铺地毯”是面积。",
+      "example": "$r=7cm$：$C=14$π cm，S=49$π cm²。",
+      "counterexample": "d与r混淆会导致两个公式都错；π 取 3.14 时计算要一致。"
+    }
+  ],
+  "keyPoints": [
+    "「圆的认识」：能说出核心方法并各做1题",
+    "「圆的周长」：能说出核心方法并各做1题",
+    "「圆的面积」：能说出核心方法并各做1题",
+    "已知 d 先算 $r=d$÷2",
+    "半圆周长=πr+2r",
+    "环面积=大圆减小圆"
+  ],
+  "typicalProblems": [
+    {
+      "question": "综合：圆形花坛直径10m，围篱笆需多长？",
+      "approach": "求周长 $C=$πd。",
+      "solution": "$C=10$π≈31.4（m）。"
+    },
+    {
+      "question": "综合：$r=5cm$ 的圆，面积是多少？",
+      "approach": "$S=$πr²。",
+      "solution": "$S=25$π≈78.5（cm²）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "用直径直接代入 $S=$πr²",
+      "reason": "面积公式用半径 r。"
+    },
+    {
+      "mistake": "半圆面积忘除以2",
+      "reason": "半圆面积是整圆的一半。"
+    }
+  ],
+  "formulas": [
+    "$C=2\\pi r=\\pi d$",
+    "$S=\\pi r^2$"
+  ]
+}

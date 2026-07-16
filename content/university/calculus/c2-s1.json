@@ -1,0 +1,63 @@
+{
+  "id": "uni-calc-up-c2-s1",
+  "title": "第一节 导数概念",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c2-s1",
+  "relatedTopics": [
+    "uni-calc-up-c2-s2",
+    "uni-calc-up-c2-s3",
+    "uni-calc-up-c2-s4"
+  ],
+  "difficulty": 4,
+  "summary": "从变化率引入导数定义，理解可导与连续的关系，掌握导数的几何意义。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "导数定义",
+      "definition": "若极限 $\\displaystyle f'(x_0)=\\lim_{\\Delta x\\to 0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$存在，则 f 在$x_0$ 可导，f'(x_0)$ 为导数。",
+      "intuition": "瞬时变化率：平均变化率在 $\\Delta x\\to 0$时的极限。",
+      "example": "$f(x)=x^2$ 在任意点可导，f'(x)=2x$。",
+      "counterexample": "$f(x)=|x|$在$x=0$ 不可导（左右导数不等）。",
+      "formula": "$f'(x_0)=\\lim_{h\\to 0}\\frac{f(x_0+h)-f(x_0)}h$"
+    },
+    {
+      "name": "可导与连续",
+      "definition": "可导 $\\Rightarrow$连续；连续$\\nRightarrow$可导。",
+      "intuition": "可导意味着没有\"尖角\"或\"竖切\"；连续只要求不断裂。",
+      "example": "$f(x)=x^2$ 可导故连续。",
+      "counterexample": "$f(x)=\\sqrt{|x|}$在 0 连续但不可导。",
+      "formula": "$f'(x_0)\\text{ 存在 }\\Rightarrow\\lim_{x\\to x_0}f(x)=f(x_0)$"
+    }
+  ],
+  "keyPoints": [
+    "导数=切线斜率",
+    "用定义求导适用于分段点或抽象证明",
+    "左导数 $f'_-(x_0)$与右导数$f'_+(x_0)$ 均存在且相等才可导"
+  ],
+  "formulas": [
+    "$f'(x_0)=\\lim_{\\Delta x\\to 0}\\frac{\\Delta y}{\\Delta x}$",
+    "$f'(x_0)=\\tan\\alpha\\text{（切线倾角）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用定义求 $f(x)=x^2$在$x=1$ 的导数。",
+      "approach": "写差商 $\\frac{(1+h)^2-1}{h}=2+h\\to 2$。",
+      "solution": "$f'(1)=2$。"
+    },
+    {
+      "question": "讨论 $f(x)=|x-1|$在$x=1$ 的可导性。",
+      "approach": "分别求左右导数。",
+      "solution": "左导 -1，右导 1，不可导。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为连续必可导",
+      "reason": "尖点、竖切线处连续不可导"
+    },
+    {
+      "mistake": "求导时忽略定义域",
+      "reason": "如 $\\ln x$只在$x>0$ 可导"
+    }
+  ]
+}

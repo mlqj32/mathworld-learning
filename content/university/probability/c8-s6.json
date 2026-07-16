@@ -1,0 +1,60 @@
+{
+  "id": "uni-prob-c8-s6",
+  "title": "§6 假设检验问题的p值法",
+  "level": "topic",
+  "parentSection": "uni-prob-c8-s6",
+  "relatedTopics": [
+    "uni-prob-c8-s5",
+    "uni-prob-c8-s4",
+    "uni-prob-c8-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握假设检验 p 值法的定义、计算与解释。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "p 值",
+      "definition": "在 $H_0$ 成立下，检验统计量至少达到观测值极端程度的概率；$p\\leq\\alpha$拒绝$H_0$。",
+      "intuition": "证据强度度量。",
+      "example": "双尾 $p=2P(T>|t_{\\text{obs}}|)$。",
+      "counterexample": "p 值不是 $H_0$ 成立概率。"
+    },
+    {
+      "name": "解释",
+      "definition": "p 小→数据与 $H_0$不一致；p 大→不足以拒绝$H_0$；与效应大小无关。",
+      "intuition": "统计显著≠实际显著。",
+      "example": "$p=0.03$在$\\alpha=0.05$拒绝。",
+      "counterexample": "多重比较需校正。"
+    }
+  ],
+  "keyPoints": [
+    "报告 p 值优于仅说显著/不显著",
+    "与 CI 互补",
+    "模拟可算精确 p"
+  ],
+  "formulas": [
+    "$p=P(T\\geq t_{\\text{obs}}|H_0)\\text{（单尾）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$t=2.5, \\\\ df=20$ 双尾，p 值范围？",
+      "approach": "查表 $t_{0.025}(20)\\approx 2.086$。",
+      "solution": "$p<0.05$（约 0.02）。"
+    },
+    {
+      "question": "$p=0.5$能否拒绝$H_0$（$\\alpha=0.05$）？",
+      "approach": "比较 $\\alpha$。",
+      "solution": "不能拒绝。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "p 值是 $P(H_0|$数据)",
+      "reason": "是 P(数据|$H_0)$"
+    },
+    {
+      "mistake": "p 越小效应越大",
+      "reason": "还取决于样本量"
+    }
+  ]
+}

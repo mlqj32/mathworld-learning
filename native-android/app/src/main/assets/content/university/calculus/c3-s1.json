@@ -1,0 +1,63 @@
+{
+  "id": "uni-calc-up-c3-s1",
+  "title": "第一节 微分中值定理（困难）",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c3-s1",
+  "relatedTopics": [
+    "uni-calc-up-c3-s2",
+    "uni-calc-up-c3-s3",
+    "uni-calc-up-c3-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握罗尔、拉格朗日、柯西中值定理的条件与结论，理解证明中辅助函数的构造思想。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "罗尔定理",
+      "definition": "若 $f\\in C$[a,b]、(a,b) 内可导且$f(a)=f(b)$，则$\\exists\\,\\xi\\in(a,b)$使$f'(\\xi)=0$。",
+      "intuition": "光滑曲线两端同高，必有水平切线。",
+      "example": "$f(x)=x^2-1$ 在 [-1,1]，f'(0)=0$。",
+      "counterexample": "缺少 $f(a)=f(b)$ 则结论不一定成立。",
+      "formula": "$f(a)=f(b)\\Rightarrow\\exists\\xi，f'(\\xi)=0$"
+    },
+    {
+      "name": "拉格朗日中值定理",
+      "definition": "若 $f\\in C$[a,b]、(a,b) 内可导，则$\\exists\\,\\xi\\in(a,b)$使$\\displaystyle f'(\\xi)=\\frac{f(b)-f(a)}{b-a}$。",
+      "intuition": "存在一点切线平行于割线。",
+      "example": "估计 |$\\sin 1-\\sin 0|\\leq |\\cos\\xi|\\cdot 1\\leq 1$。",
+      "counterexample": "端点不可导（如 |x|）时定理不适用。",
+      "formula": "$f(b)-f(a)=f'(\\xi)(b-a)$"
+    }
+  ],
+  "keyPoints": [
+    "柯西中值：$\\frac{f(b)-f(a)}{g(b)-g(a)}=\\frac{f'(\\xi)}{g'(\\xi)}$",
+    "证明常构造 $\\varphi(x)=f(x)-kx$",
+    "中值定理是单调性、不等式证明的核心工具"
+  ],
+  "formulas": [
+    "$f(b)-f(a)=f'(\\xi)(b-a)$",
+    "$\\frac{f(b)-f(a)}{g(b)-g(a)}=\\frac{f'(\\xi)}{g'(\\xi)}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "证明 |$\\sin a-\\sin b|\\leq |a-b|$。",
+      "approach": "对 $f(x)=\\sin x$用拉格朗日。",
+      "solution": "|$\\cos\\xi|\\leq 1$即得。"
+    },
+    {
+      "question": "设 $f(0)=0, \\\\ f(1)=1，f'\\geq 1$，证$\\exists\\,x\\in(0,1)$使$f(x)=x$。",
+      "approach": "令 $g(x)=f(x)-x，g(0)=0, \\\\ g(1)=0$，罗尔定理。",
+      "solution": "$\\exists\\,\\xi$使$g'(\\xi)=0$即$f'(\\xi)=1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "未验证闭区间连续、开区间可导",
+      "reason": "条件缺一不可"
+    },
+    {
+      "mistake": "罗尔定理中 $\\xi$不必唯一",
+      "reason": "勿误认为只有一个"
+    }
+  ]
+}

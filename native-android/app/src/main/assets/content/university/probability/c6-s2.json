@@ -1,0 +1,61 @@
+{
+  "id": "uni-prob-c6-s2",
+  "title": "§2 抽样分布",
+  "level": "topic",
+  "parentSection": "uni-prob-c6-s2",
+  "relatedTopics": [
+    "uni-prob-c6-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握样本均值、样本方差的分布；$\\chi^2$、t、F 分布及分位点。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "$\\chi^2$分布",
+      "definition": "若 $Z_i\\sim N(0,1) i.i.d.$，$\\chi^2(n)=\\sum Z_i^2$；$E=n,D=2n$。",
+      "intuition": "正态样本方差的基础。",
+      "example": "$(n-1)S^2/\\sigma^2\\sim\\chi^2(n-1)$（正态总体）。",
+      "counterexample": "可加性。",
+      "formula": "$\\chi^2(n)$"
+    },
+    {
+      "name": "t 与 F",
+      "definition": "$t(n)=Z/\\sqrt{\\chi^2(n)/n}$；$F(n_1,n_2)=\\frac{\\chi^2(n_1)/n_1}{\\chi^2(n_2)/n_2}$；用于均值、方差检验。",
+      "intuition": "小样本推断。",
+      "example": "$\\frac{\\bar X-\\mu}{S/\\sqrt n}\\sim t(n-1)$。",
+      "counterexample": "分位点查表。",
+      "formula": "$t(n)，F(n_1,n_2)$"
+    }
+  ],
+  "keyPoints": [
+    "正态总体下精确分布",
+    "大样本用正态近似",
+    "分位点 $t_\\alpha(n)$定义"
+  ],
+  "formulas": [
+    "$\\frac{(n-1)S^2}{\\sigma^2}\\sim\\chi^2(n-1)$",
+    "$\\frac{\\bar X-\\mu}{S/\\sqrt n}\\sim t(n-1)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 $X\\sim N(0,1)$，$Y\\sim\\chi^2(5)$独立，求$\\frac{X}{\\sqrt{Y/5}}$的分布。",
+      "approach": "$t(5)$。",
+      "solution": "$t(5)$。"
+    },
+    {
+      "question": "$(n-1)S^2/\\sigma^2$的自由度？",
+      "approach": "正态总体。",
+      "solution": "n-1。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$S^2$ 用 n 除而非 n-1",
+      "reason": "无偏用 n-1"
+    },
+    {
+      "mistake": "t 与正态混淆",
+      "reason": "小样本用 t"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c3-s3",
+  "title": "§3 条件分布（困难）",
+  "level": "topic",
+  "parentSection": "uni-prob-c3-s3",
+  "relatedTopics": [
+    "uni-prob-c3-s2",
+    "uni-prob-c3-s4",
+    "uni-prob-c3-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握条件分布律、条件密度及条件期望（离散/连续）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "条件分布",
+      "definition": "离散：$P(X=x_i|Y=y_j)=p_{ij}/p_{\\cdot j}$（$p_{\\cdot j}>0$）；连续：$f_{X|Y}(x|y)=f(x,y)/f_Y(y)$。",
+      "intuition": "已知 $Y=y$ 时 X 的分布。",
+      "example": "贝叶斯与条件密度联系。",
+      "counterexample": "$P(Y=y)=0$ 时用密度条件。",
+      "formula": "$f_{X|Y}(x|y)=\\frac{f(x,y)}{f_Y(y)}$"
+    },
+    {
+      "name": "条件期望",
+      "definition": "$E(X|Y=y)=\\sum x_i p_{X|Y}(x_i|y)$或$\\int x f_{X|Y}(x|y)dx$。",
+      "intuition": "已知 Y 时对 X 的平均。",
+      "example": "回归函数 $E(Y|X=x)$。",
+      "counterexample": "全期望公式 $E(X)=E(E(X|Y))$。"
+    }
+  ],
+  "keyPoints": [
+    "条件分布是分布",
+    "独立时条件=边缘",
+    "全方差公式"
+  ],
+  "formulas": [
+    "$f_{X|Y}(x|y)=\\frac{f(x,y)}{f_Y(y)}$",
+    "$E(X)=E(E(X|Y))$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$f(x,y)=1$在$0<x<y<1$，求$f_{X|Y}(x|y)$。",
+      "approach": "先 $f_Y=2y$。",
+      "solution": "$f_{X|Y}=1/(2y)$（$0<x<y$）。"
+    },
+    {
+      "question": "掷骰子 (X,Y) 独立同均匀，求 $P(X=3|X+Y=8)$。",
+      "approach": "条件计数。",
+      "solution": "满足 $X+Y=8$的 (2,6),(3,5),(4,4),(5,3),(6,2) 中$X=3$ 一个，P=1/5$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "条件密度未归一化",
+      "reason": "对 x 积分应为 1"
+    },
+    {
+      "mistake": "离散条件概率分母错",
+      "reason": "$p_{\\cdot j}$"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "uni-prob-c5-s1",
+  "title": "§1 大数定律",
+  "level": "topic",
+  "parentSection": "uni-prob-c5-s1",
+  "relatedTopics": [
+    "uni-prob-c5-s2"
+  ],
+  "difficulty": 5,
+  "summary": "掌握切比雪夫大数定律与伯努利大数定律及其意义。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "依概率收敛",
+      "definition": "$X_n\\xrightarrow{P}a$：$\\forall\\varepsilon>0, \\\\ P(|X_n-a|<\\varepsilon)\\to 1$。",
+      "intuition": "大数定律的收敛模式。",
+      "example": "样本均值收敛总体均值。",
+      "counterexample": "与几乎必然收敛不同。"
+    },
+    {
+      "name": "切比雪夫大数定律",
+      "definition": "设 $X_i$ 两两不相关，D(X_i)$\\leq C$，则$\\bar X_n=\\frac1n\\sum X_i\\xrightarrow{P}\\frac1n\\sum E(X_i)$。",
+      "intuition": "平均稳定于期望平均。",
+      "example": "伯努利：频率→概率。",
+      "counterexample": "条件可减弱（如 i.i.d. 弱大数）。",
+      "formula": "$\\bar X_n\\xrightarrow{P}\\mu$"
+    }
+  ],
+  "keyPoints": [
+    "大数定律解释频率稳定性",
+    "蒙特卡洛估计期望",
+    "样本量增大精度提高"
+  ],
+  "formulas": [
+    "$\\bar X_n\\xrightarrow{P}\\mu$",
+    "$P(|\\bar X_n-\\mu|\\geq\\varepsilon)\\leq\\frac{\\sigma^2}{n\\varepsilon^2}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "说明伯努利大数定律与古典概率定义的联系。",
+      "approach": "$n_A/n\\xrightarrow{P}p$。",
+      "solution": "频率稳定于 p。"
+    },
+    {
+      "question": "若 $D(X_i)=\\sigma^2$有限 i.i.d.，$\\bar X_n$收敛什么？",
+      "approach": "切比雪夫或辛钦。",
+      "solution": "$E(X_i)=\\mu$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "大数定律说有限样本等于均值",
+      "reason": "是极限/概率意义"
+    },
+    {
+      "mistake": "不相关条件忽略",
+      "reason": "需方差一致有界等"
+    }
+  ]
+}

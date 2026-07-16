@@ -1,0 +1,61 @@
+{
+  "id": "primary-g3-down-c5-s2",
+  "title": "长方形、正方形面积的计算",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c5-s2",
+  "relatedTopics": [
+    "primary-g3-down-c5-s1",
+    "primary-g3-down-c5-s3",
+    "primary-g3-down-c5-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握$S=ab$和$S=a$²。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "面积公式",
+      "definition": "长方形面积=长×宽，S=ab$。正方形面积=边长×边长，S=a$²。面积单位用平方厘米、平方米等。行数×列数或边长平方。长6宽4，S=24cm$²。相关公式：S_{长}=ab,\\ S_{正}=$a^2$",
+      "intuition": "行数×列数或边长平方。",
+      "example": "长6宽4，$S=24cm$²。",
+      "formula": "$S_{长}=ab，S_{\\text{正}}=a^2$"
+    },
+    {
+      "name": "应用",
+      "definition": "已知面积求边长：正方形$a=$√S，长方形已知一边用S÷边长得另一边。这是面积的逆运算。$S=49cm$²正方形，边长7cm。",
+      "intuition": "逆运算。",
+      "example": "$S=49cm$²正方形，边长7cm。"
+    }
+  ],
+  "keyPoints": [
+    "$S=$长×宽",
+    "$S=$边长²",
+    "平方单位",
+    "会逆求"
+  ],
+  "typicalProblems": [
+    {
+      "question": "长8m宽5m面积？",
+      "approach": "8×5。",
+      "solution": "40m²。"
+    },
+    {
+      "question": "正方形边长9cm面积？",
+      "approach": "9×9。",
+      "solution": "81cm²。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "用周长公式",
+      "reason": "面积是乘不是加。"
+    },
+    {
+      "mistake": "单位写cm",
+      "reason": "面积用cm²。"
+    }
+  ],
+  "formulas": [
+    "$S=ab$",
+    "$S=a^2$"
+  ]
+}

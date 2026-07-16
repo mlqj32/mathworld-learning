@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-down-c6-s2",
+  "title": "异分母分数加、减法（困难）",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c6-s2",
+  "relatedTopics": [
+    "primary-g5-down-c6-s1",
+    "primary-g5-down-c6-s3",
+    "primary-g5-down-c6-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握异分母分数加减：先通分再计算。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "通分加减",
+      "definition": "异分母分数相加（减），先通分成同分母，再按同分母法则计算。$\\frac{1}{2}+\\frac{1}{3}=\\frac{3}{6}+\\frac{2}{6}=\\frac{5}{6}$。",
+      "intuition": "分母不同先变相同。",
+      "example": "$\\frac{2}{5}+\\frac{1}{10}=\\frac{4}{10}+\\frac{1}{10}=\\frac{1}{2}$。",
+      "formula": "$\\frac{a}{b}\\pm\\frac{c}{d}=\\frac{ad\\pm bc}{bd}$"
+    },
+    {
+      "name": "最简公倍数",
+      "definition": "通分用分母的最小公倍数作公分母最简便。公分母越小计算越简。6和8通分用24。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "公分母越小计算越简。",
+      "example": "6和8通分用24。"
+    }
+  ],
+  "keyPoints": [
+    "先通分再加减",
+    "用最小公倍数",
+    "结果化最简",
+    "带分数先化假分数或分段"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$\\frac{1}{4}+\\frac{1}{6}=?$",
+      "approach": "通分12。",
+      "solution": "$\\frac{5}{12}$。"
+    },
+    {
+      "question": "$\\frac{3}{5}-\\frac{1}{2}=?$",
+      "approach": "通分10。",
+      "solution": "$\\frac{1}{10}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "直接分子分母加减",
+      "reason": "必须先通分。"
+    },
+    {
+      "mistake": "通分分母随便选",
+      "reason": "用公倍数。"
+    }
+  ]
+}

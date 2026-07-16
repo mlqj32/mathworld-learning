@@ -1,0 +1,61 @@
+{
+  "id": "senior-bx1-c5-s1",
+  "title": "5.1 任意角和弧度制",
+  "level": "topic",
+  "parentSection": "senior-bx1-c5-s1",
+  "relatedTopics": [
+    "senior-bx1-c5-s2",
+    "senior-bx1-c5-s3",
+    "senior-bx1-c5-s4"
+  ],
+  "difficulty": 3,
+  "summary": "理解任意角、象限角与终边相同的角，掌握弧度制与角度制互化及弧长、扇形面积公式。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "任意角与弧度制",
+      "definition": "角可由终边旋转形成；$180^\\circ=\\pi rad$；|$\\alpha|=\\dfrac{l}{r}$（l 为弧长，r 为半径）。",
+      "intuition": "弧度是“弧长等于半径时的圆心角”，约 57°。",
+      "formula": "$|\\alpha|=\\dfrac{l}{r},\\quad S=\\dfrac12 r^2|\\alpha|$",
+      "example": "$60^\\circ=\\dfrac{\\pi}{3} rad$。"
+    },
+    {
+      "name": "终边相同的角",
+      "definition": "与角 $\\alpha$终边相同的角可记为$\\beta=\\alpha+k\\cdot360^\\circ$或$\\alpha+2k\\pi$（$k\\in\\mathbb{Z}$）。",
+      "intuition": "多转几圈终边位置不变。",
+      "example": "$390^\\circ$与$30^\\circ$终边相同。"
+    }
+  ],
+  "keyPoints": [
+    "弧度制公式中角必须用弧度",
+    "终边相同角用 +$2k\\pi$表示",
+    "象限角看终边位置，与旋转方向有关"
+  ],
+  "formulas": [
+    "$180^\\circ=\\pi\\text{ rad}$",
+    "$l=r|\\alpha|$",
+    "$S=\\dfrac12 r^2|\\alpha|$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "把 $\\dfrac{5\\pi}{6}$化为角度。",
+      "approach": "$\\times\\dfrac{180^\\circ}{\\pi}$。",
+      "solution": "$150^\\circ$。"
+    },
+    {
+      "question": "半径 2 的圆中，圆心角 $\\dfrac{\\pi}{3}$所对弧长？",
+      "approach": "$l=r|\\alpha|$。",
+      "solution": "$l=2\\cdot\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "弧长公式用角度制代入",
+      "reason": "必须用弧度：$l=r|\\alpha|$。"
+    },
+    {
+      "mistake": "终边相同角写成一个值",
+      "reason": "应加 $2k\\pi$或$k\\cdot360^\\circ$。"
+    }
+  ]
+}

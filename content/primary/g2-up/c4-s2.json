@@ -1,0 +1,57 @@
+{
+  "id": "primary-g2-up-c4-s2",
+  "title": "2～6的乘法口诀",
+  "level": "topic",
+  "parentSection": "primary-g2-up-c4-s2",
+  "relatedTopics": [
+    "primary-g2-up-c4-s1",
+    "primary-g2-up-c4-s3"
+  ],
+  "difficulty": 1,
+  "summary": "熟记2～6的乘法口诀，理解乘法是相同加数的简便运算。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "乘法口诀结构",
+      "definition": "2～6的乘法口诀共25句（含1的乘法），如\"二三得六\"表示2×$3=6$。口诀前半部分较小因数，后半得积。熟练口诀可快速口算乘法。",
+      "intuition": "口诀是相同加数求和的压缩记忆。",
+      "example": "4×$5=20$对应\"四五二十\"；3×$6=18$对应\"三六十八\"。"
+    },
+    {
+      "name": "乘法的意义",
+      "definition": "求几个相同加数的和的简便运算。3×4既表示3个4相加$4+4+4=12$，也表示4个3相加。交换因数位置积不变。乘法比重复加法更快。5×$6=30$表示5个6或6个5。相关公式：$a\\times b=b\\times a$",
+      "intuition": "乘法比重复加法更快。",
+      "example": "5×$6=30$表示5个6或6个5。",
+      "formula": "$a\\times b=b\\times a$",
+      "counterexample": "口诀顺序记混"
+    }
+  ],
+  "keyPoints": [
+    "熟练背诵2～6的口诀",
+    "理解口诀对应的加法",
+    "会用口诀求积",
+    "知道交换因数积不变"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$6×4=?$",
+      "approach": "想\"四六二十四\"。",
+      "solution": "24。"
+    },
+    {
+      "question": "3个5是多少？",
+      "approach": "列式3×5。",
+      "solution": "15。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "口诀顺序记混",
+      "reason": "如把\"五六三十\"记成\"五六三十五\"。"
+    },
+    {
+      "mistake": "把因数顺序当不同题",
+      "reason": "3×7与7×3积相同。"
+    }
+  ]
+}

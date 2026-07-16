@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c9-s5",
+  "title": "第五节 隐函数的求导公式",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c9-s5",
+  "relatedTopics": [
+    "uni-calc-down-c9-s4",
+    "uni-calc-down-c9-s6",
+    "uni-calc-down-c9-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握单方程与方程组确定的隐函数求导公式。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "单隐函数",
+      "definition": "$F(x,y,z)=0$确定$z=z(x,y)，F_z\\neq 0$时$\\frac{\\partial z}{\\partial x}=-\\frac{F_x}{F_z}$，$\\frac{\\partial z}{\\partial y}=-\\frac{F_y}{F_z}$。",
+      "intuition": "不必解出 z，直接公式。",
+      "example": "$x^2+y^2+z^2=1$，z_x=-x/z$。",
+      "counterexample": "需 $F_z\\neq 0$。",
+      "formula": "$z_x=-F_x/F_z$"
+    },
+    {
+      "name": "方程组",
+      "definition": "$\\begin{cases}F(x,y,u,v)=0\\\\G(x,y,u,v)=0\\end{cases}$确定 u,v 对 x,y 的偏导，用雅可比行列式。",
+      "intuition": "多元隐函数组。",
+      "example": "参数曲面法向由偏导叉积得。",
+      "counterexample": "雅可比非零保证局部可解。"
+    }
+  ],
+  "keyPoints": [
+    "也可两边对 x 求导再解",
+    "二阶隐函数导数需一阶结果",
+    "验证 $F_z\\neq 0$"
+  ],
+  "formulas": [
+    "$z_x=-F_x/F_z$",
+    "$z_y=-F_y/F_z$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 $e^z-xyz=0$，求$\\partial z/\\partial x$。",
+      "approach": "公式或两边求导。",
+      "solution": "$z_x=\\frac{yz}{1-xy}$（由$e^z z_x-yz-xyz_x=0$）。"
+    },
+    {
+      "question": "$F(x,y,z)=0$在 (1,1,1) 且$F_z\\neq 0，F_x=2,F_y=3,F_z=4$，求$z_x$。",
+      "approach": "公式。",
+      "solution": "$z_x=-2/4=-1/2$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$F_z=0$ 仍用公式",
+      "reason": "隐函数可能不存在"
+    },
+    {
+      "mistake": "求导时忘记 z 是 x 的函数",
+      "reason": "链式法则"
+    }
+  ]
+}

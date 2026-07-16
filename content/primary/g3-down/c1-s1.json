@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-down-c1-s1",
+  "title": "认识东、南、西、北",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c1-s1",
+  "relatedTopics": [
+    "primary-g3-down-c1-s2",
+    "primary-g3-down-c2-s1",
+    "primary-g3-down-c2-s2"
+  ],
+  "difficulty": 2,
+  "summary": "认识东、南、西、北四个方向，会在实际中辨认。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "四个方向",
+      "definition": "东、南、西、北是四个基本方向。面向北时，左西右东，背后是南。地图通常上北下南左西右东。上北下南是惯例。太阳从东方升起。",
+      "intuition": "上北下南是惯例。",
+      "example": "太阳从东方升起。"
+    },
+    {
+      "name": "相对方向",
+      "definition": "东与西相对，南与北相对。知道一个方向可推其他方向。相反方向成对。面向东，左北右南。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "相反方向成对。",
+      "example": "面向东，左北右南。"
+    }
+  ],
+  "keyPoints": [
+    "会辨认东南西北",
+    "上北下南左西右东",
+    "知道相对方向",
+    "面向决定左右"
+  ],
+  "typicalProblems": [
+    {
+      "question": "面向北，右是什么方向？",
+      "approach": "上北下南。",
+      "solution": "东。"
+    },
+    {
+      "question": "西的相对方向？",
+      "approach": "相对。",
+      "solution": "东。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "不面向北判断左右",
+      "reason": "先确定面向。"
+    },
+    {
+      "mistake": "地图方向记反",
+      "reason": "上北下南。"
+    }
+  ]
+}

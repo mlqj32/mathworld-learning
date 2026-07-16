@@ -1,0 +1,37 @@
+{
+  "name": "mathworld",
+  "version": "0.1.0",
+  "private": true,
+  "description": "数学世界 · 从小学到大学高数的完整复习资料",
+  "workspaces": [
+    "web",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=web",
+    "build": "npm run content:index && npm run build --workspace=web",
+    "typecheck": "npm run typecheck --workspace=web",
+    "test": "npm run test --workspace=web",
+    "preview": "npm run preview --workspace=web",
+    "toc": "node scripts/generate-toc.js",
+    "validate": "node scripts/validate-content.js",
+    "batch1": "node scripts/generate-batch1-content.js",
+    "batch:primary-rest": "node scripts/generate-batch-primary-rest.js",
+    "batch:junior": "node scripts/generate-batch-junior.js",
+    "batch:senior": "node scripts/generate-batch-senior.js",
+    "batch:university": "node scripts/generate-batch-university.js",
+    "content:remaining": "node scripts/generate-remaining-content.js",
+    "content:index": "node scripts/build-search-index.js",
+    "content:all": "node scripts/generate-batch1-content.js && node scripts/generate-batch-primary-rest.js && node scripts/generate-batch-junior.js && node scripts/generate-batch-senior.js && node scripts/generate-batch-university.js && node scripts/build-search-index.js && node scripts/apply-difficulty-labels.js",
+    "content:labels": "node scripts/apply-difficulty-labels.js",
+    "content:reviews": "node scripts/regenerate-review-sections.js",
+    "content:weak": "node scripts/regenerate-weak-content.js",
+    "content:g12": "node scripts/expand-g12-content.js",
+    "content:latex-audit": "node scripts/audit-latex-format.js",
+    "content:latex-fix": "node scripts/fix-latex-content.js",
+    "content:audit": "node scripts/audit-content-quality.js",
+    "native:sync": "node scripts/sync-native-content.js && node scripts/repair-latex-delimiters.js && node scripts/repair-broken-math.js && node scripts/sync-native-html.js",
+    "native:audit": "node scripts/audit-native-prerender.js",
+    "native:apk": "node scripts/sync-katex-assets.js && node scripts/sync-native-content.js && node scripts/repair-latex-delimiters.js && node scripts/repair-broken-math.js && node scripts/sync-native-html.js && node scripts/audit-native-prerender.js && cd native-android && gradlew.bat assembleDebug"
+  }
+}

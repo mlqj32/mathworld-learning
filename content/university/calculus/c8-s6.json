@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c8-s6",
+  "title": "第六节 空间曲线及其方程",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c8-s6",
+  "relatedTopics": [
+    "uni-calc-down-c8-s5",
+    "uni-calc-down-c8-s4",
+    "uni-calc-down-c8-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握空间曲线的一般方程、参数方程及投影曲线。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "空间曲线",
+      "definition": "两曲面交线 $\\begin{cases}F(x,y,z)=0\\\\G(x,y,z)=0\\end{cases}$；或参数式$x=x(t),y=y(t),z=z(t)$。",
+      "intuition": "曲线是曲面交线或点的轨迹。",
+      "example": "圆 $\\begin{cases}x^2+y^2=1\\\\z=0\\end{cases}$。",
+      "counterexample": "参数式需 t 范围。"
+    },
+    {
+      "name": "投影曲线",
+      "definition": "曲线向坐标面投影：消去相应变量得投影柱面，再与坐标面交。",
+      "intuition": "空间曲线在平面上的影子。",
+      "example": "螺旋线投影到 xy 平面为圆。",
+      "counterexample": "投影可能重叠需参数限制。"
+    }
+  ],
+  "keyPoints": [
+    "参数式求切向量 (x',y',z')",
+    "消元得一般方程",
+    "柱面投影：平行于轴的柱面"
+  ],
+  "formulas": [
+    "$\\vec T=(x',y',z')$",
+    "$\\text{投影：消去垂直于坐标面的变量}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求曲线 $\\begin{cases}x^2+y^2=1\\\\x+y+z=1\\end{cases}$在 xy 平面的投影。",
+      "approach": "第一式即投影柱面，$z=0$。",
+      "solution": "单位圆 $x^2+y^2=1$（$z=0$）。"
+    },
+    {
+      "question": "螺旋线 $x=\\cos t, \\\\ y=\\sin t, \\\\ z=t$的切向量在$t=0$。",
+      "approach": "求导。",
+      "solution": "$(- \\sin t,\\cos t,1)|_{t=0}=(0,1,1)$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "投影只写柱面不写曲线",
+      "reason": "投影是曲线"
+    },
+    {
+      "mistake": "参数曲线消元丢解",
+      "reason": "注意 t 范围"
+    }
+  ]
+}

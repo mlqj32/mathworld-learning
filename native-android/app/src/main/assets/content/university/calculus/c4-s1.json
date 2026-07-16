@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-up-c4-s1",
+  "title": "第一节 不定积分的概念与性质",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c4-s1",
+  "relatedTopics": [
+    "uni-calc-up-c4-s2",
+    "uni-calc-up-c4-s3",
+    "uni-calc-up-c4-s4"
+  ],
+  "difficulty": 4,
+  "summary": "理解原函数与不定积分的概念，掌握基本积分公式与线性性质。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "原函数与不定积分",
+      "definition": "若 $F'(x)=f(x)$，则 F 为 f 的原函数；全体原函数 F(x)+C 记为$\\int f(x)\\,dx$。",
+      "intuition": "积分是微分的逆运算。",
+      "example": "$\\int 2x\\,dx=x^2+C$。",
+      "counterexample": "连续函数必有原函数，但原函数未必初等。",
+      "formula": "$\\int f(x)\\,dx=F(x)+C\\Leftrightarrow F'=f$"
+    },
+    {
+      "name": "基本积分表",
+      "definition": "$\\int x^n dx=\\frac{x^{n+1}}{n+1}+C$（$n\\neq -1$）；$\\int\\frac{dx}{x}=\\ln|x|+C$；$\\int e^x dx=e^x+C$；$\\int\\sin x\\,dx=-\\cos x+C$等。",
+      "intuition": "由求导公式反推。",
+      "example": "$\\int\\cos x\\,dx=\\sin x+C$。",
+      "counterexample": "注意绝对值：$\\ln|x|$。"
+    }
+  ],
+  "keyPoints": [
+    "$\\int kf\\,dx=k\\int f\\,dx$",
+    "逐项积分：和的可积性",
+    "检验：对结果求导应得被积函数"
+  ],
+  "formulas": [
+    "$\\int x^n dx=\\frac{x^{n+1}}{n+1}+C$",
+    "$\\int f'(x)dx=f(x)+C$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\int(3x^2-2/x+\\cos x)\\,dx$。",
+      "approach": "逐项用基本公式。",
+      "solution": "$x^3-2\\ln|x|+\\sin x+C$。"
+    },
+    {
+      "question": "求 $\\int\\frac{1+x^2}{x}\\,dx$。",
+      "approach": "拆成 $1/x+x$。",
+      "solution": "$\\ln|x|+\\frac{x^2}{2}+C$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忘记积分常数 C",
+      "reason": "不定积分是函数族"
+    },
+    {
+      "mistake": "$\\int\\frac{dx}{x}=\\ln x+C$",
+      "reason": "应为 $\\ln|x|+C$"
+    }
+  ]
+}

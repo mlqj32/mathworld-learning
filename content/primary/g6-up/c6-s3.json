@@ -1,0 +1,57 @@
+{
+  "id": "primary-g6-up-c6-s3",
+  "title": "用百分数解决问题（极难）",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c6-s3",
+  "relatedTopics": [
+    "primary-g6-up-c6-s2",
+    "primary-g6-up-c6-s4",
+    "primary-g6-up-c6-s1"
+  ],
+  "difficulty": 2,
+  "summary": "用百分数解决增长率、命中率等实际问题。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "百分数应用",
+      "definition": "求一个数的百分之几用乘法。如200的15%=200×15%=30。百分数表示部分与整体的比率。百分之几就是乘百分率。命中率$\\frac{命中}{总投}$×100%。相关公式：$\\text{部分}=\\text{整体}\\times\\text{百分率}$",
+      "intuition": "百分之几就是乘百分率。",
+      "example": "命中率$\\frac{命中}{总投}$×100%。",
+      "formula": "$\\text{部分}=\\text{整体}\\times\\text{百分率}$"
+    },
+    {
+      "name": "增减问题",
+      "definition": "增加百分之几=$\\frac{增加量}{原量}$×100%。现价=原价×($1+$增加百分率)。增加率相对原量。100元涨20%→120元。",
+      "intuition": "增加率相对原量。",
+      "example": "100元涨20%→120元。"
+    }
+  ],
+  "keyPoints": [
+    "求一个数的百分之几",
+    "百分率=部分÷整体",
+    "增减问题",
+    "单位\"1\"找准"
+  ],
+  "typicalProblems": [
+    {
+      "question": "80的25%？",
+      "approach": "80×0.25。",
+      "solution": "20。"
+    },
+    {
+      "question": "50是200的百分之几？",
+      "approach": "50÷200。",
+      "solution": "25%。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "百分数直接相加",
+      "reason": "要看单位1。"
+    },
+    {
+      "mistake": "增加20%当加20",
+      "reason": "是乘1.2。"
+    }
+  ]
+}

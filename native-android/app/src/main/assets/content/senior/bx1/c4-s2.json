@@ -1,0 +1,61 @@
+{
+  "id": "senior-bx1-c4-s2",
+  "title": "4.2 指数函数",
+  "level": "topic",
+  "parentSection": "senior-bx1-c4-s2",
+  "relatedTopics": [
+    "senior-bx1-c4-s1",
+    "senior-bx1-c4-s3",
+    "senior-bx1-c4-s4"
+  ],
+  "difficulty": 3,
+  "summary": "理解指数函数 $y=a^x$（$a>0, \\\\ a\\neq1$）的定义、图象与性质，会解简单指数方程与不等式。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "指数函数",
+      "definition": "形如 $y=a^x$（$a>0, \\\\ a\\neq1$）的函数，定义域$\\mathbb{R}$，值域$(0,+\\infty)$。",
+      "intuition": "$a>1$ 时爆炸式增长；$0<a<1$ 时衰减趋零。",
+      "formula": "$y=a^x$",
+      "example": "$y=2^x$ 过 (0,1)，单调递增。",
+      "counterexample": "$y=(-2)^x$ 不是指数函数，底数须为正。"
+    },
+    {
+      "name": "单调性与应用",
+      "definition": "$a>1$ 时单调增；$0<a<1$时单调减。解$a^{f(x)}>a^{g(x)}$可化为比较$f(x)$与$g(x)$（注意底数方向）。",
+      "intuition": "底数大于 1 时不等号同向；底数小于 1 时不等号反向。"
+    }
+  ],
+  "keyPoints": [
+    "指数函数恒过 (0,1)",
+    "底数 a 决定增减，与幂函数相反",
+    "指数方程常取对数或化为同底"
+  ],
+  "formulas": [
+    "$y=a^x，a>0,a\\neq1$",
+    "$a>1 \\Rightarrow \\text{增};\\ 0<a<1 \\Rightarrow \\text{减}$",
+    "$a^0=1$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "比较 $2^{0.3}$与$2^{0.4}$ 的大小。",
+      "approach": "$a=2>1$，指数大则值大。",
+      "solution": "$2^{0.3}<2^{0.4}$。"
+    },
+    {
+      "question": "解 $4^x=8$。",
+      "approach": "化为同底 2。",
+      "solution": "$2^{2x}=2^3，x=\\dfrac32$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "解指数不等式时不看底数是否小于 1",
+      "reason": "$0<a<1$ 时不等号反向。"
+    },
+    {
+      "mistake": "认为指数函数值域为 $\\mathbb{R}$",
+      "reason": "$a^x>0$ 恒成立。"
+    }
+  ]
+}

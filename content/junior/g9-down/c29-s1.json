@@ -1,0 +1,60 @@
+{
+  "id": "junior-g9-down-c29-s1",
+  "title": "29.1 投影",
+  "level": "topic",
+  "parentSection": "junior-g9-down-c29-s1",
+  "relatedTopics": [
+    "junior-g9-down-c29-s2",
+    "junior-g9-down-c29-s3"
+  ],
+  "difficulty": 3,
+  "summary": "理解平行投影与中心投影的概念，区分物体的投影与视图，能根据投影关系判断物体与影子的对应关系。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "平行投影",
+      "definition": "由平行光线形成的投影叫平行投影；在太阳光（近似平行光）下，物体与影子的对应点是沿同一方向投射的。",
+      "intuition": "太阳很远，光线近似平行，影子方向在同一时刻基本一致。",
+      "example": "同一时刻，不同物体的太阳影方向相同，影长与物体高度和太阳高度角有关。",
+      "counterexample": "路灯下的影子方向各不同，不是平行投影，是中心投影。"
+    },
+    {
+      "name": "中心投影",
+      "definition": "由同一点（点光源）发出的光线形成的投影叫中心投影；光线从光源呈放射状。",
+      "intuition": "台灯、路灯像“一点发光”，离光源越远影子越长，方向也随位置变。",
+      "example": "人靠近路灯，影子短；远离路灯，影子长且方向改变。",
+      "counterexample": "中心投影中，平行线投影后一般不再平行（除非特殊方向）。"
+    }
+  ],
+  "keyPoints": [
+    "太阳光→平行投影",
+    "灯光→中心投影",
+    "同一时刻太阳影方向相同",
+    "投影面可以是地面、墙面等"
+  ],
+  "formulas": [
+    "$\\dfrac{h_1}{h_2}=\\dfrac{l_1}{l_2}\\text{（平行投影相似）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "同一时刻，1.8 m 高的竹竿影长 1.2 m，10 m 高的树影长多少？",
+      "approach": "平行投影下对应线段成比例。",
+      "solution": "$\\dfrac{1.8}{1.2}=\\dfrac{10}{l}$，$l=\\dfrac{20}{3} m$。"
+    },
+    {
+      "question": "判断：路灯下两人影子的方向一定相同。",
+      "approach": "中心投影光线从光源发散。",
+      "solution": "不一定，两人位置不同，影子方向一般不同。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把路灯影当作平行投影",
+      "reason": "路灯是点光源，属于中心投影。"
+    },
+    {
+      "mistake": "忽略“同一时刻”条件",
+      "reason": "太阳高度角随时间变，影长比例需同一时刻测量。"
+    }
+  ]
+}

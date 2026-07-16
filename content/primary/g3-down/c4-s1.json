@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-down-c4-s1",
+  "title": "口算乘法",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c4-s1",
+  "relatedTopics": [
+    "primary-g3-down-c4-s2",
+    "primary-g3-down-c4-s3",
+    "primary-g3-down-c4-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握整十、整百数乘一位数及两位数乘整十数的口算。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "整十整百乘一位数",
+      "definition": "先算几个十、几个百乘一位数，再在末尾添0。如20×3想2×$3=6$，得60；300×4想3×$4=12$，得1200。",
+      "intuition": "先算有效数字再补0。",
+      "example": "40×$5=200$；600×$3=1800$。"
+    },
+    {
+      "name": "两位数乘整十数",
+      "definition": "用十位上的数乘整十数，或先算两位数乘一位数再乘10。如23×$20=23$×2×$10=460$。整十数末尾0先\"藏起来\"。15×$30=450$。",
+      "intuition": "整十数末尾0先\"藏起来\"。",
+      "example": "15×$30=450$。"
+    }
+  ],
+  "keyPoints": [
+    "整十整百口算方法",
+    "先算有效数字再添0",
+    "两位数乘整十",
+    "能估算验证"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$70×8=?$",
+      "approach": "7×$8=56$，添0。",
+      "solution": "560。"
+    },
+    {
+      "question": "$24×20=?$",
+      "approach": "24×2×10。",
+      "solution": "480。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "末尾0添少",
+      "reason": "20×3得60不是6。"
+    },
+    {
+      "mistake": "中间0当末尾",
+      "reason": "204×5不是2045。"
+    }
+  ]
+}

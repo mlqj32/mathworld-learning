@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c4-s2",
+  "title": "§2 方差",
+  "level": "topic",
+  "parentSection": "uni-prob-c4-s2",
+  "relatedTopics": [
+    "uni-prob-c4-s1",
+    "uni-prob-c4-s3",
+    "uni-prob-c4-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握方差、标准差、切比雪夫不等式及常见分布方差。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "方差",
+      "definition": "$D(X)=E[(X-E(X))^2]=E(X^2)-[E(X)]^2$；$\\sigma(X)=\\sqrt{D(X)}$。",
+      "intuition": "离散程度。",
+      "example": "$D(X)=np(1-p)$（二项），D(X)=$\\lambda$（泊松），D(X)=$\\sigma^2$（正态）。",
+      "counterexample": "方差非负。",
+      "formula": "$D(X)=E(X^2)-[E(X)]^2$"
+    },
+    {
+      "name": "切比雪夫",
+      "definition": "$P(|X-E(X)|\\geq\\varepsilon)\\leq D(X)/\\varepsilon^2$。",
+      "intuition": "大偏差概率上界。",
+      "example": "弱大数定律证明工具。",
+      "counterexample": "需 $D(X)<\\infty$。"
+    }
+  ],
+  "keyPoints": [
+    "$D(aX+b)=a^2D(X)$",
+    "独立时 $D(X\\pm Y)=D(X)+D(Y)$",
+    "协方差引入下节"
+  ],
+  "formulas": [
+    "$D(X)=E(X^2)-[E(X)]^2$",
+    "$P(|X-\\mu|\\geq k\\sigma)\\leq 1/k^2$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$X\\sim B(n,p)$，求$D(X)$。",
+      "approach": "公式或定义。",
+      "solution": "np(1-p)。"
+    },
+    {
+      "question": "用切比雪夫估计 $P(|X-\\mu|\\geq 3\\sigma)$上界。",
+      "approach": "$\\leq 1/9$。",
+      "solution": "$\\leq 1/9$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$D(X+Y)=D(X)+D(Y)$ 无独立条件",
+      "reason": "一般需协方差项"
+    },
+    {
+      "mistake": "标准差 $D(X)$ 开方忘",
+      "reason": "$\\sigma=\\sqrt D$"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "primary-g3-up-c3-s1",
+  "title": "毫米的认识",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c3-s1",
+  "relatedTopics": [
+    "primary-g3-up-c3-s2",
+    "primary-g3-up-c3-s3",
+    "primary-g3-up-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "认识毫米（mm）这一长度单位，理解1厘米=10毫米，会用毫米测量和描述。",
+  "readingTimeMinutes": 8,
+  "concepts": [
+    {
+      "name": "毫米",
+      "definition": "毫米是较小的长度单位，符号mm，1厘米=10毫米。",
+      "intuition": "尺子上一小格往往是1毫米，10小格是1厘米。",
+      "formula": "$1\\text{cm}=10\\text{mm}$",
+      "example": "身份证厚度约1毫米，数学书厚约6毫米。"
+    },
+    {
+      "name": "何时用毫米",
+      "definition": "测量很薄、很短的物体时用毫米更精确，如厚度、细线。",
+      "intuition": "用厘米量太粗，用毫米更准。",
+      "example": "量一支铅笔的直径、一张卡的厚度用毫米。",
+      "counterexample": "教室长度用毫米数太大，应该用米。"
+    }
+  ],
+  "keyPoints": [
+    "1厘米=10毫米",
+    "毫米用于精确测量",
+    "会读尺子上的毫米"
+  ],
+  "formulas": [
+    "$1\\text{cm}=10\\text{mm}$",
+    "$10\\text{mm}=1\\text{cm}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "3厘米等于多少毫米？",
+      "approach": "$1cm=10mm$，3cm=30mm$。",
+      "solution": "3厘米=30毫米。"
+    },
+    {
+      "question": "25毫米等于几厘米几毫米？",
+      "approach": "$25mm=2cm5mm$。",
+      "solution": "2厘米5毫米。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "1厘米=10毫米记成100",
+      "reason": "10毫米是1厘米，不是100。"
+    },
+    {
+      "mistake": "单位写错",
+      "reason": "毫米符号mm，厘米cm。"
+    }
+  ]
+}

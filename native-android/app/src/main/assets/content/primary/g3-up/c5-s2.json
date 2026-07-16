@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-up-c5-s2",
+  "title": "笔算乘法（不进位）",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c5-s2",
+  "relatedTopics": [
+    "primary-g3-up-c5-s1",
+    "primary-g3-up-c5-s3",
+    "primary-g3-up-c5-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握两位数乘一位数（不进位）的竖式。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "不进位乘法",
+      "definition": "用一位数乘两位数的个位、十位，都不进位或进位后仍简单。如23×2：3×$2=6$，2×$2=4$，得46。逐位相乘写积。12×$3=36$。",
+      "intuition": "逐位相乘写积。",
+      "example": "12×$3=36$。"
+    },
+    {
+      "name": "竖式写法",
+      "definition": "一位数写在下面，先乘个位再乘十位，积写在与乘数对齐的位置。从个位乘起。21×$4=84$。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "从个位乘起。",
+      "example": "21×$4=84$。"
+    }
+  ],
+  "keyPoints": [
+    "从个位乘起",
+    "积的位置对齐",
+    "不进位直接写",
+    "验算用除法"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$32×3=?$",
+      "approach": "2×$3=6$，3×$3=9$。",
+      "solution": "96。"
+    },
+    {
+      "question": "$11×5=?$",
+      "approach": "竖式。",
+      "solution": "55。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "十位积位置错",
+      "reason": "写在十位下。"
+    },
+    {
+      "mistake": "从十位乘起",
+      "reason": "从个位开始。"
+    }
+  ]
+}

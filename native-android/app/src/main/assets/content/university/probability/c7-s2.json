@@ -1,0 +1,57 @@
+{
+  "id": "uni-prob-c7-s2",
+  "title": "§2 基于截尾样本的最大似然估计（困难）",
+  "level": "topic",
+  "parentSection": "uni-prob-c7-s2",
+  "relatedTopics": [
+    "uni-prob-c7-s1",
+    "uni-prob-c7-s3",
+    "uni-prob-c7-s4"
+  ],
+  "difficulty": 4,
+  "summary": "了解截尾样本的最大似然估计（指数、正态等）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "截尾数据",
+      "definition": "仅观测到部分寿命/数据：固定时刻截尾或固定个数截尾；似然需按观测形式写。",
+      "intuition": "可靠性试验常见。",
+      "example": "n 个产品试验到 r 个失效。",
+      "counterexample": "删失数据 MLE 不同完整数据。"
+    },
+    {
+      "name": "指数截尾 MLE",
+      "definition": "完整样本 $\\hat\\lambda=1/\\bar X$；I 型截尾（时间 T）似然含存活因子$e^{-\\lambda T}$。",
+      "intuition": "右删失处理。",
+      "example": "寿命分析。",
+      "counterexample": "需指定截尾机制。"
+    }
+  ],
+  "keyPoints": [
+    "似然=密度乘积×生存函数",
+    "截尾减少信息",
+    "渐近性质类似"
+  ],
+  "typicalProblems": [
+    {
+      "question": "指数分布 n 个样本 r 个在时间 T 前失效，写出似然概要。",
+      "approach": "失效用密度，存活用 $S(T)$。",
+      "solution": "$L\\propto\\lambda^r e^{-\\lambda(\\sum t_i+(n-r)T)}$。"
+    },
+    {
+      "question": "说明截尾为何 MLE 不同于完整样本。",
+      "approach": "似然函数不同。",
+      "solution": "未观测到完整数据。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "截尾数据当完整数据求 MLE",
+      "reason": "似然错误"
+    },
+    {
+      "mistake": "忽略删失机制",
+      "reason": "I 型 vs II 型"
+    }
+  ]
+}

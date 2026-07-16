@@ -1,0 +1,64 @@
+{
+  "id": "junior-g7-up-c1-s2",
+  "title": "1.2 有理数及其大小比较",
+  "level": "topic",
+  "parentSection": "junior-g7-up-c1-s2",
+  "relatedTopics": [
+    "junior-g7-up-c1-s1",
+    "junior-g7-up-c2-s1",
+    "junior-g7-up-c2-s2"
+  ],
+  "difficulty": 2,
+  "summary": "掌握有理数的分类、数轴表示及大小比较，理解绝对值的几何意义。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "有理数",
+      "definition": "整数和分数统称有理数，可写成分数 $\\dfrac{p}{q}$（$q\\neq0$，p,q 为整数）的形式。",
+      "intuition": "数轴上每一个点都对应一个有理数（或实数），有理数填满数轴上的“格点”部分。",
+      "formula": "$\\text{有理数} = \\dfrac{p}{q}\\ (p,\\,q\\text{ 为整数，}q\\neq 0)$",
+      "example": "3、-2、0、$\\dfrac{3}{4}$、-0.5 都是有理数。",
+      "counterexample": "$\\pi$、$\\sqrt{2}$不是有理数，不能写成分数形式。"
+    },
+    {
+      "name": "绝对值",
+      "definition": "数轴上表示数 a 的点到原点的距离，记作 |a|；|$a|\\geq0$。",
+      "intuition": "绝对值只看“有多远”，不看“往哪边”；-5 和 +5 到原点距离都是 5。",
+      "formula": "$|a| = \\begin{cases} a& (a\\geq0)\\\\ -a & (a<0) \\end{cases}$",
+      "example": "|-$7|=7$，|$3.2|=3.2$，|$0|=0$。",
+      "counterexample": "|$a|=-3$ 无解，距离不能为负。"
+    }
+  ],
+  "keyPoints": [
+    "有理数包括整数、分数、有限小数和循环小数",
+    "比较负数大小：绝对值大的反而小",
+    "数轴上右边的数总比左边的大"
+  ],
+  "formulas": [
+    "$|a|\\geq0$",
+    "$a>0 \\Leftrightarrow |a|=a$",
+    "$a<0 \\Leftrightarrow |a|=-a$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "比较 -2.5 与 -$\\dfrac{7}{3}$的大小。",
+      "approach": "同为负，比较绝对值，绝对值大的数反而小。",
+      "solution": "|-$2.5|=2.5$，|-$7/3|$≈2.33，因$2.5>2.33$，故 -$2.5<-7/3$。"
+    },
+    {
+      "question": "求 | -$\\dfrac{4}{5} | + | 0 | - | 1.2 |$的值。",
+      "approach": "分别求绝对值再运算。",
+      "solution": "$4/5 + 0 - 1.2 = 0.8 - 1.2 = -0.4$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为两个负数中绝对值大的更大",
+      "reason": "负数比较时符号相反：|-$5|>|$−2|，但 -$5<-2$。"
+    },
+    {
+      "mistake": "把 -|3| 与 |-3| 混淆",
+      "reason": "-|$3|=-3$，而 |-$3|=3$，符号位置不同结果不同。"
+    }
+  ]
+}

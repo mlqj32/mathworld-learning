@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c9-s1",
+  "title": "第一节 多元函数的基本概念",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c9-s1",
+  "relatedTopics": [
+    "uni-calc-down-c9-s2",
+    "uni-calc-down-c9-s3",
+    "uni-calc-down-c9-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握多元函数概念、定义域、极限与连续（二元为主）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "二元函数",
+      "definition": "$z=f(x,y)$，定义域$D\\subset\\mathbb{R}^2$；极限$\\lim_{(x,y)\\to(x_0,y_0)}f(x,y)=A$沿任意路径趋近相同。",
+      "intuition": "两个自变量确定一个因变量。",
+      "example": "$f(x,y)=\\sqrt{1-x^2-y^2}$定义域$x^2+y^2\\leq 1$。",
+      "counterexample": "沿不同路径极限不同则极限不存在。"
+    },
+    {
+      "name": "连续",
+      "definition": "$\\lim_{(x,y)\\to(x_0,y_0)}f(x,y)=f(x_0,y_0)$。",
+      "intuition": "极限值等于函数值。",
+      "example": "多项式、有理函数在定义域内连续。",
+      "counterexample": "间断点分类类似一元。"
+    }
+  ],
+  "keyPoints": [
+    "求定义域：分母非零、根号内非负、对数真数正",
+    "极坐标换元讨论极限",
+    "有界闭区域上连续函数有最值"
+  ],
+  "formulas": [
+    "$\\lim_{(x,y)\\to(x_0,y_0)}f(x,y)=A$",
+    "$f\\text{ 连续}\\Leftrightarrow\\lim f=f(x_0,y_0)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $f(x,y)=\\ln(1-x^2-y^2)$的定义域。",
+      "approach": "$1-x^2-y^2>0$。",
+      "solution": "开单位圆盘 $x^2+y^2<1$。"
+    },
+    {
+      "question": "证明 $\\lim_{(x,y)\\to(0,0)}\\frac{xy}{x^2+y^2}$不存在。",
+      "approach": "沿 $y=kx$ 路径。",
+      "solution": "极限 $k/(1+k^2)$ 随 k 变，不存在。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只沿坐标轴求极限",
+      "reason": "需任意路径"
+    },
+    {
+      "mistake": "定义域边界未讨论",
+      "reason": "开闭集影响最值"
+    }
+  ]
+}

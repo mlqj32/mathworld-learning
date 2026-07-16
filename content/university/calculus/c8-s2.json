@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c8-s2",
+  "title": "第二节 数量积 向量积 混合积",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c8-s2",
+  "relatedTopics": [
+    "uni-calc-down-c8-s1",
+    "uni-calc-down-c8-s3",
+    "uni-calc-down-c8-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握数量积、向量积、混合积的定义、坐标公式及几何应用。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "数量积",
+      "definition": "$\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta=x_1x_2+y_1y_2+z_1z_2$；$\\vec a\\perp\\vec b\\Leftrightarrow\\vec a\\cdot\\vec b=0$。",
+      "intuition": "结果是标量；可求夹角、投影。",
+      "example": "功 $W=\\vec F\\cdot\\vec s$。",
+      "counterexample": "数量积无结合律 $(\\vec a\\cdot\\vec b)\\vec c\\neq\\vec a\\cdot(\\vec b\\cdot\\vec c)$。"
+    },
+    {
+      "name": "向量积",
+      "definition": "$\\vec a\\times\\vec b$模 |$\\vec a||\\vec b|\\sin\\theta$，方向右手法则；$\\vec a\\parallel\\vec b\\Leftrightarrow\\vec a\\times\\vec b=\\vec 0$。",
+      "intuition": "结果是向量，垂直于 $\\vec a,\\vec b$张成平面。",
+      "example": "面积 $S=\\frac12|\\vec a\\times\\vec b|$。",
+      "counterexample": "反交换 $\\vec a\\times\\vec b=-\\vec b\\times\\vec a$。",
+      "formula": "$\\vec a\\times\\vec b=\\begin{vmatrix}\\vec i&\\vec j&\\vec k\\\\x_1&y_1&z_1\\\\x_2&y_2&z_2\\end{vmatrix}$"
+    }
+  ],
+  "keyPoints": [
+    "混合积 $(\\vec a\\times\\vec b)\\cdot\\vec c$为平行六面体体积",
+    "坐标公式用行列式",
+    "向量积用于法向量"
+  ],
+  "formulas": [
+    "$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2+z_1z_2$",
+    "$(\\vec a\\times\\vec b)\\cdot\\vec c=\\begin{vmatrix}x_1&y_1&z_1\\\\x_2&y_2&z_2\\\\x_3&y_3&z_3\\end{vmatrix}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 $\\vec a=(1,1,0), \\\\ \\vec b=(1,0,1)$，求$\\vec a\\cdot\\vec b$与$\\vec a\\times\\vec b$。",
+      "approach": "直接公式。",
+      "solution": "$\\vec a\\cdot\\vec b=1$；$\\vec a\\times\\vec b=(1,-1,-1)$。"
+    },
+    {
+      "question": "求以 (1,0,0),(0,1,0),(0,0,1) 为邻边的平行六面体体积。",
+      "approach": "混合积绝对值。",
+      "solution": "|$(\\vec i\\times\\vec j)\\cdot\\vec k|=1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "向量积结果当标量",
+      "reason": "是向量"
+    },
+    {
+      "mistake": "行列式展开符号错",
+      "reason": "按第一行展开注意正负"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "primary-g5-down-c3-s2",
+  "title": "长方体和正方体的表面积",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c3-s2",
+  "relatedTopics": [
+    "primary-g5-down-c3-s1",
+    "primary-g5-down-c3-s3",
+    "primary-g5-down-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握表面积计算：六个面面积之和。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "表面积",
+      "definition": "长方体表面积=$2(ab+ah+bh)$，正方体表面积=6a²。表面积是所有面的面积总和。六个面加起来。正方体棱长3，S=6×9=54cm$²。相关公式：S_{正方}=$6a^2$",
+      "intuition": "六个面加起来。",
+      "example": "正方体棱长3，$S=6×9=54cm$²。",
+      "formula": "$S_{\\text{正方}}=6a^2$"
+    },
+    {
+      "name": "实际应用",
+      "definition": "无盖盒子少算一个面。贴标签只算一个面。看实际有几个面。无盖长方体盒5个面。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "看实际有几个面。",
+      "example": "无盖长方体盒5个面。"
+    }
+  ],
+  "keyPoints": [
+    "长方体$2(ab+ah+bh)$",
+    "正方体6a²",
+    "无盖减面",
+    "平方单位"
+  ],
+  "typicalProblems": [
+    {
+      "question": "正方体棱长4表面积？",
+      "approach": "6×16。",
+      "solution": "96。"
+    },
+    {
+      "question": "只刷外面，算几个面？",
+      "approach": "看要求。",
+      "solution": "通常5或6个。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忘乘2",
+      "reason": "长方体相对两面。"
+    },
+    {
+      "mistake": "正方体乘3",
+      "reason": "6个面。"
+    }
+  ],
+  "formulas": [
+    "$S_{\\text{长方}}=2(ab+ah+bh)$",
+    "$S_{\\text{正方}}=6a^2$"
+  ]
+}

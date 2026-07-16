@@ -1,0 +1,56 @@
+{
+  "id": "primary-g2-down-c4-s1",
+  "title": "用7、8的乘法口诀求商",
+  "level": "topic",
+  "parentSection": "primary-g2-down-c4-s1",
+  "relatedTopics": [
+    "primary-g2-down-c4-s2",
+    "primary-g2-down-c4-s3"
+  ],
+  "difficulty": 1,
+  "summary": "掌握「用7、8的乘法口诀求商」的核心方法：利用7、8的乘法口诀求商。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "7的口诀求商",
+      "definition": "42÷7想\"六七四十二\"，商6。56÷7想\"七八五十六\"，商8。除数7想7的口诀。63÷$7=9$。除数7想7的口诀。63÷$7=9$。",
+      "intuition": "除数7想7的口诀。",
+      "example": "63÷$7=9$。"
+    },
+    {
+      "name": "8的口诀求商",
+      "definition": "32÷$8=4$，64÷$8=8$。被除数较大时更需熟练口诀。除数8想8的口诀。48÷$8=6$。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "除数8想8的口诀。",
+      "example": "48÷$8=6$。",
+      "counterexample": "7×8与8×7商不同"
+    }
+  ],
+  "keyPoints": [
+    "7、8口诀求商",
+    "想乘法算除法",
+    "熟练背诵",
+    "验算用乘法"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$49÷7=?$",
+      "approach": "七七四十九。",
+      "solution": "7。"
+    },
+    {
+      "question": "$72÷8=?$",
+      "approach": "八九七十二。",
+      "solution": "9。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "7×8与8×7商不同",
+      "reason": "商相同。"
+    },
+    {
+      "mistake": "56÷7算成7",
+      "reason": "七八五十六。"
+    }
+  ]
+}

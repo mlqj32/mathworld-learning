@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-down-c2-s1",
+  "title": "口算除法",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c2-s1",
+  "relatedTopics": [
+    "primary-g3-down-c2-s2",
+    "primary-g3-down-c2-s3",
+    "primary-g3-down-c2-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握整十、整百数除以一位数及两位数除以整十数的口算。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "整十整百除以一位数",
+      "definition": "把被除数看作几个十、几个百除以一位数。如60÷3想6÷$3=2$，得20；800÷4想8÷$4=2$，得200。",
+      "intuition": "先去掉末尾0算，再补0。",
+      "example": "90÷$3=30$；600÷$2=300$。"
+    },
+    {
+      "name": "两位数除以整十",
+      "definition": "想几个整十在被除数里。如80÷20想8÷$2=4$；150÷$30=5$。同时去掉一个0再算。120÷$40=3$。",
+      "intuition": "同时去掉一个0再算。",
+      "example": "120÷$40=3$。"
+    }
+  ],
+  "keyPoints": [
+    "整十整百口算除法",
+    "被除数末尾0的处理",
+    "两位数除以整十",
+    "用乘法验算"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$400÷5=?$",
+      "approach": "40÷$5=8$，添0。",
+      "solution": "80。"
+    },
+    {
+      "question": "$180÷30=?$",
+      "approach": "18÷3。",
+      "solution": "6。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "商末尾丢0",
+      "reason": "60÷$3=20$不是2。"
+    },
+    {
+      "mistake": "只去掉被除数0",
+      "reason": "整十除法两边各去一个0。"
+    }
+  ]
+}

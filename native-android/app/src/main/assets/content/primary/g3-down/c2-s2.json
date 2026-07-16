@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-down-c2-s2",
+  "title": "笔算除法（一位数除两位数）",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c2-s2",
+  "relatedTopics": [
+    "primary-g3-down-c2-s1",
+    "primary-g3-down-c2-s3",
+    "primary-g3-down-c2-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握一位数除两位数的竖式除法。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "基本步骤",
+      "definition": "从十位除起，商写在十位上；余数与个位合再除。如84÷4：8÷$4=2$，4÷$4=1$，商21。十位个位分别除。96÷$3=32$。",
+      "intuition": "十位个位分别除。",
+      "example": "96÷$3=32$。"
+    },
+    {
+      "name": "有余数",
+      "definition": "除到最后有余数，余数必须小于除数。商×除数+余数=被除数。余数比除数小。47÷$5=9$…2。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "余数比除数小。",
+      "example": "47÷$5=9$…2。"
+    }
+  ],
+  "keyPoints": [
+    "从十位除起",
+    "十位余数与个位合",
+    "余数<除数",
+    "验算"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$78÷6=?$",
+      "approach": "7÷6商1余1。",
+      "solution": "13。"
+    },
+    {
+      "question": "$57÷8=?$",
+      "approach": "竖式。",
+      "solution": "7…1。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "从个位除起",
+      "reason": "从高位除。"
+    },
+    {
+      "mistake": "余数可等于除数",
+      "reason": "必须更小。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "junior-g8-up-c18-s3",
+  "title": "18.3 分式的加法与减法",
+  "level": "topic",
+  "parentSection": "junior-g8-up-c18-s3",
+  "relatedTopics": [
+    "junior-g8-up-c18-s2",
+    "junior-g8-up-c18-s4",
+    "junior-g8-up-c18-s1"
+  ],
+  "difficulty": 3,
+  "summary": "掌握异分母分式加减法，熟练通分、合并与化简，理解同分母分式加减可直接加减分子。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "同分母分式加减",
+      "definition": "同分母分式相加减，分母不变，把分子相加减：$\\dfrac{a}{c}$±$\\dfrac{b}{c}=\\dfrac{a±b}{c}$。",
+      "intuition": "分母相同就像“同单位”，只需合并分子。",
+      "formula": "$\\dfrac{a}{c}\\pm\\dfrac{b}{c}=\\dfrac{a\\pm b}{c}$",
+      "example": "$\\dfrac{3x}{x+1}$−$\\dfrac{x}{x+1}=\\dfrac{2x}{x+1}$。",
+      "counterexample": "分母不同不能直接加减分子，如 $\\dfrac{1}{x}+\\dfrac{1}{y}≠\\dfrac{2}{x+y}$。"
+    },
+    {
+      "name": "异分母分式加减",
+      "definition": "异分母分式相加减，先通分化为同分母，再加减分子；最简公分母一般是各分母所有因式的最高次幂的积。",
+      "intuition": "先统一“单位”（公分母），再合并。",
+      "formula": "$\\dfrac{a}{b}±\\dfrac{c}{d}=\\dfrac{ad±bc}{bd}$",
+      "example": "$\\dfrac{1}{x}$−$\\dfrac{1}{x−1}=\\dfrac{x−1−x}{x(x−1)}=\\dfrac{−1}{x(x−1)}$。"
+    }
+  ],
+  "keyPoints": [
+    "加减前检查能否因式分解以便通分",
+    "通分取最简公分母，分子要整体相加减",
+    "结果化为最简分式",
+    "分式混合运算顺序：先乘除后加减"
+  ],
+  "formulas": [
+    "$\\dfrac{a}{c}\\pm\\dfrac{b}{c}=\\dfrac{a\\pm b}{c}$",
+    "$\\dfrac{a}{b}\\pm\\dfrac{c}{d}=\\dfrac{ad\\pm bc}{bd}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 $\\dfrac{2}{x+2}+\\dfrac{3}{x−2}$。",
+      "approach": "通分，公分母 (x+2)(x−2)。",
+      "solution": "$\\dfrac{2(x−2)+3(x+2)}{(x+2)(x−2)}=\\dfrac{5x+2}{x^2−4}$。"
+    },
+    {
+      "question": "计算 $\\dfrac{x}{x^2−1}$−$\\dfrac{1}{x−1}$。",
+      "approach": "分母因式分解后通分。",
+      "solution": "$\\dfrac{x}{(x+1)(x−1)}$−$\\dfrac{x+1}{(x+1)(x−1)}=\\dfrac{−1}{(x+1)(x−1)}$（$x≠$±1）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "通分后分子只加部分项",
+      "reason": "分子相加减时要用括号保证整体运算，如 2(x−2) 不能写成 2x−2。"
+    },
+    {
+      "mistake": "公分母选错",
+      "reason": "应取各分母因式最高次幂的积，不能随意相乘。"
+    }
+  ]
+}

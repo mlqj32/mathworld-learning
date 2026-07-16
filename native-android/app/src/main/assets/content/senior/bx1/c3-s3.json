@@ -1,0 +1,61 @@
+{
+  "id": "senior-bx1-c3-s3",
+  "title": "3.3 幂函数",
+  "level": "topic",
+  "parentSection": "senior-bx1-c3-s3",
+  "relatedTopics": [
+    "senior-bx1-c3-s2",
+    "senior-bx1-c3-s4",
+    "senior-bx1-c3-s1"
+  ],
+  "difficulty": 3,
+  "summary": "理解幂函数 $y=x^\\alpha$的定义与图象特征，掌握常见指数$\\alpha$下的单调性与过定点 (1,1) 的性质。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "幂函数",
+      "definition": "形如 $y=x^\\alpha$（$\\alpha\\in\\mathbb{R}$）的函数称为幂函数，定义域随$\\alpha$变化。",
+      "intuition": "指数固定、底数为自变量；不同 $\\alpha$图象差异大。",
+      "formula": "$y=x^\\alpha$",
+      "example": "$y=x^2$ 为抛物线，y=x^{1/2}=$\\sqrt x$为半抛物线。"
+    },
+    {
+      "name": "图象与性质",
+      "definition": "所有幂函数过点 (1,1)；$\\alpha>0$时在$(0,+\\infty)$上增；$\\alpha<0$时在$(0,+\\infty)$上减。",
+      "intuition": "在第一象限，指数越大增长越快（$x>1$ 时）。",
+      "example": "比较 $2^{0.3}, \\\\ 0.3^{0.2}, \\\\ \\log_{0.3}2$大小需分别与 1 比较。"
+    }
+  ],
+  "keyPoints": [
+    "幂函数 $y=x^\\alpha$与指数函数$y=a^x$ 自变量位置不同",
+    "第一象限图象可记“1、增、过(1,1)”",
+    "比较幂大小常化为同底或同指数"
+  ],
+  "formulas": [
+    "$y=x^\\alpha$",
+    "$(1,1)\\text{ 在图象上}$",
+    "$\\alpha>0 \\Rightarrow \\text{在 }(0,+\\infty)\\text{ 增}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "幂函数 $y=f(x)$过点$(2,\\sqrt{2})$，求$f(x)$。",
+      "approach": "设 $f(x)=x^\\alpha$，代入求$\\alpha$。",
+      "solution": "$2^\\alpha=\\sqrt{2}=2^{1/2}$，$\\alpha=\\dfrac12$，$f(x)=\\sqrt x$。"
+    },
+    {
+      "question": "比较 $0.3^{0.2}$与$0.2^{0.3}$ 的大小。",
+      "approach": "取对数或利用单调性。",
+      "solution": "均小于 1；可证 $0.3^{0.2}>0.2^{0.3}$（取对数比较）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把 $y=2x^2$ 当作幂函数",
+      "reason": "系数必须为 1，$y=2x^2$ 是二次函数。"
+    },
+    {
+      "mistake": "认为所有幂函数定义域均为 $\\mathbb{R}$",
+      "reason": "如 $y=x^{-1/2}=1/\\sqrt x$定义域为$(0,+\\infty)$。"
+    }
+  ]
+}

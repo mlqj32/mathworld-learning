@@ -1,0 +1,56 @@
+{
+  "id": "primary-g1-up-c3-s2",
+  "title": "解决问题",
+  "level": "topic",
+  "parentSection": "primary-g1-up-c3-s2",
+  "relatedTopics": [
+    "primary-g1-up-c3-s1",
+    "primary-g1-up-c3-s3"
+  ],
+  "difficulty": 1,
+  "summary": "运用立体图形知识解决简单问题，如堆叠、辨认从不同方向看到的形状。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "图形与情境",
+      "definition": "根据物体形状选择合适的立体图形名称，解决实际中的辨认问题。看到物品先想它像哪种立体图形。要滚得远用球或圆柱，要稳当摆放用长方体或正方体。",
+      "intuition": "看到物品先想它像哪种立体图形。",
+      "example": "要滚得远用球或圆柱，要稳当摆放用长方体或正方体。"
+    },
+    {
+      "name": "简单推理",
+      "definition": "根据已知图形特征，判断能否堆叠、哪个能滚动等。球和圆柱容易滚，长方体正方体比较稳定。球放在斜面上会滚下来，长方体不会滚。",
+      "intuition": "球和圆柱容易滚，长方体正方体比较稳定。",
+      "example": "球放在斜面上会滚下来，长方体不会滚。",
+      "counterexample": "不考虑稳定性"
+    }
+  ],
+  "keyPoints": [
+    "根据特征辨认图形",
+    "联系生活解决问题",
+    "球和圆柱能滚动",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "哪个图形最容易滚动？",
+      "approach": "球最圆，最容易滚。",
+      "solution": "球最容易滚动。"
+    },
+    {
+      "question": "用正方体和球搭积木，哪个放上面合适？",
+      "approach": "正方体稳，球会滚。",
+      "solution": "正方体放下面更稳。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "不考虑稳定性",
+      "reason": "搭积木时要想到球放上面会滚下来。"
+    },
+    {
+      "mistake": "图形名称写错",
+      "reason": "要写“圆柱”不是“圆体”。"
+    }
+  ]
+}

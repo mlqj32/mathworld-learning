@@ -1,0 +1,61 @@
+{
+  "id": "senior-bx2-c6-s3",
+  "title": "6.3 平面向量基本定理及坐标表示",
+  "level": "topic",
+  "parentSection": "senior-bx2-c6-s3",
+  "relatedTopics": [
+    "senior-bx2-c6-s2",
+    "senior-bx2-c6-s4",
+    "senior-bx2-c6-s1"
+  ],
+  "difficulty": 4,
+  "summary": "理解平面向量基本定理，掌握向量的坐标表示与坐标运算，会用坐标判断共线、求模与夹角。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "基本定理",
+      "definition": "若 $\\vec e_1,\\vec e_2$不共线，则对任意$\\vec p$存在唯一实数 (x,y) 使$\\vec p=x\\vec e_1+y\\vec e_2$。",
+      "intuition": "两个不共线方向可“张成”整个平面。",
+      "formula": "$\\vec p=x\\vec e_1+y\\vec e_2$",
+      "example": "标准基 $\\vec i=(1,0), \\\\ \\vec j=(0,1)$下$\\vec p=(x,y)=x\\vec i+y\\vec j$。"
+    },
+    {
+      "name": "坐标运算",
+      "definition": "$\\vec a=(x_1,y_1), \\\\ \\vec b=(x_2,y_2)$，则$\\vec a\\pm\\vec b=(x_1\\pm x_2,y_1\\pm y_2)$，$\\lambda\\vec a=(\\lambda x_1,\\lambda y_1)$，|$\\vec a|=\\sqrt{x_1^2+y_1^2}$。",
+      "intuition": "坐标运算分量分别加减乘。",
+      "formula": "$|\\vec a|=\\sqrt{x^2+y^2}$"
+    }
+  ],
+  "keyPoints": [
+    "基底必须不共线",
+    "坐标运算转化为代数运算",
+    "共线 $\\Leftrightarrow x_1y_2-x_2y_1=0$"
+  ],
+  "formulas": [
+    "$\\vec a=(x_1,y_1)，\\vec b=(x_2,y_2)$",
+    "$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2$",
+    "$x_1y_2-x_2y_1=0 \\Leftrightarrow \\text{共线}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "已知 A(1,2),$B(4,6)$，求$\\overrightarrow{AB}$的坐标与模。",
+      "approach": "终点减起点。",
+      "solution": "$\\overrightarrow{AB}=(3,4)$，|$\\overrightarrow{AB}|=5$。"
+    },
+    {
+      "question": "若 $\\vec a=(2,1), \\\\ \\vec b=(k,3)$共线，求 k。",
+      "approach": "交叉相乘。",
+      "solution": "$2\\cdot3-1\\cdot k=0，k=6$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "向量坐标用起点减终点",
+      "reason": "$\\overrightarrow{AB}=(x_B-x_A,y_B-y_A)$。"
+    },
+    {
+      "mistake": "任意两个向量都可作基底",
+      "reason": "基底必须不共线。"
+    }
+  ]
+}

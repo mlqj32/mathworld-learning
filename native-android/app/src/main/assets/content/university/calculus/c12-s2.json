@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c12-s2",
+  "title": "第二节 常数项级数的审敛法（极难）",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c12-s2",
+  "relatedTopics": [
+    "uni-calc-down-c12-s1",
+    "uni-calc-down-c12-s3",
+    "uni-calc-down-c12-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握正项级数比较、比值、根值审敛法及交错级数莱布尼茨判别法。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "比较审敛",
+      "definition": "若 $0\\leq u_n\\leq v_n$，$\\sum v_n$收敛则$\\sum u_n$收敛；$\\sum u_n$发散则$\\sum v_n$发散。",
+      "intuition": "与大级数比收敛，小级数比发散。",
+      "example": "$\\sum 1/n^2$收敛（p 级数$p=2$）。",
+      "counterexample": "需正项。",
+      "formula": "$u_n\\leq v_n，\\sum v_n\\text{ 收敛}\\Rightarrow\\sum u_n\\text{ 收敛}$"
+    },
+    {
+      "name": "比值/根值",
+      "definition": "$\\lim\\frac{u_{n+1}}{u_n}=\\rho$：$\\rho<1$收敛，>1 发散；$\\lim\\sqrt[n]{u_n}=\\rho$同理。",
+      "intuition": "适用于含阶乘、指数。",
+      "example": "$\\sum n$!/$n^n$比值$\\to 1/e<1$收敛。",
+      "counterexample": "$\\rho=1$失效需其他法。"
+    }
+  ],
+  "keyPoints": [
+    "莱布尼茨：交错 $u_n\\downarrow 0$则收敛",
+    "绝对收敛 $\\Rightarrow$收敛",
+    "p-级数 $p>1$ 收敛"
+  ],
+  "formulas": [
+    "$\\lim\\frac{u_{n+1}}{u_n}=\\rho$",
+    "$\\sum\\frac1{n^p}\\text{ 收敛}\\Leftrightarrow p>1$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "判断 $\\sum\\frac{n^2}{2^n}$。",
+      "approach": "比值审敛。",
+      "solution": "$\\rho=\\lim\\frac{(n+1)^2/2^{n+1}}{n^2/2^n}=\\frac12<1$，收敛。"
+    },
+    {
+      "question": "判断 $\\sum(-1)^{n-1}/n$。",
+      "approach": "莱布尼茨。",
+      "solution": "收敛但非绝对收敛。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "比较级数选不当",
+      "reason": "需估计阶"
+    },
+    {
+      "mistake": "$\\rho=1$用比值法判发散或收敛",
+      "reason": "失效"
+    }
+  ]
+}

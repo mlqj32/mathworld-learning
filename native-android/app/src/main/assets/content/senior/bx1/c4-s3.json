@@ -1,0 +1,62 @@
+{
+  "id": "senior-bx1-c4-s3",
+  "title": "4.3 对数",
+  "level": "topic",
+  "parentSection": "senior-bx1-c4-s3",
+  "relatedTopics": [
+    "senior-bx1-c4-s2",
+    "senior-bx1-c4-s4",
+    "senior-bx1-c4-s1"
+  ],
+  "difficulty": 3,
+  "summary": "理解对数的定义与恒等式 $a^{\\log_a N}=N$，掌握对数运算法则及换底公式，会化简与求值。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "对数的定义",
+      "definition": "若 $a^x=N$（$a>0,a\\neq1,N>0$），则$x=\\log_a N$；常用$\\lg N=\\log_{10}N$，$\\ln N=\\log_e N$。",
+      "intuition": "对数是指数的逆运算：问“a 的几次方等于 N”。",
+      "formula": "$\\log_a N = x \\Leftrightarrow a^x = N$",
+      "example": "$\\log_2 8=3$，因$2^3=8$。",
+      "counterexample": "$\\log_{-2}4$无意义，底数须为正且不等于 1。"
+    },
+    {
+      "name": "运算法则",
+      "definition": "$\\log_a(MN)=\\log_a M+\\log_a N$；$\\log_a\\dfrac MN=\\log_a M-\\log_a N$；$\\log_a M^n=n\\log_a M$。",
+      "intuition": "乘变加，除变减，幂变乘——与指数法则对应。",
+      "formula": "$\\log_a M^n = n\\log_a M$"
+    }
+  ],
+  "keyPoints": [
+    "真数 $N>0$，底数$a>0$且$a\\neq1$",
+    "换底：$\\log_a b=\\dfrac{\\log_c b}{\\log_c a}$",
+    "恒等式 $a^{\\log_a N}=N$"
+  ],
+  "formulas": [
+    "$\\log_a(MN)=\\log_a M+\\log_a N$",
+    "$a^{\\log_a N}=N$",
+    "$\\log_a b=\\dfrac{\\ln b}{\\ln a}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 $\\log_2 16+\\log_2 4$。",
+      "approach": "同底对数相加。",
+      "solution": "$\\log_2(16\\cdot4)=\\log_2 64=6$。"
+    },
+    {
+      "question": "已知 $\\log_3 2=a$，求$\\log_9 8$。",
+      "approach": "换底或幂法则。",
+      "solution": "$\\log_9 8=\\dfrac{\\log_3 8}{\\log_3 9}=\\dfrac{3a}{2}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$\\log_a(M+N)\\neq\\log_a M+\\log_a N$",
+      "reason": "只有乘除才有加减法则。"
+    },
+    {
+      "mistake": "忘记真数必须为正",
+      "reason": "如 $\\log_2(-3)$无意义。"
+    }
+  ]
+}

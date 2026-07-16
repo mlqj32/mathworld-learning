@@ -1,0 +1,57 @@
+{
+  "id": "primary-g1-down-c1-s1",
+  "title": "认识平面图形",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c1-s1",
+  "relatedTopics": [
+    "primary-g1-down-c1-s2",
+    "primary-g1-down-c1-s3"
+  ],
+  "difficulty": 1,
+  "summary": "认识长方形、正方形、三角形、圆形等平面图形，区分平面与立体。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "平面图形",
+      "definition": "平平的、能画在纸上的图形，如长方形、正方形、三角形、圆。贴在纸上不会鼓起来，是“扁”的图形。窗户玻璃面是长方形，三角尺的面是三角形。",
+      "intuition": "贴在纸上不会鼓起来，是“扁”的图形。",
+      "example": "窗户玻璃面是长方形，三角尺的面是三角形。",
+      "counterexample": "盒子是立体的，不是平面图形。"
+    },
+    {
+      "name": "辨认特征",
+      "definition": "长方形和正方形都有四条边，三角形有三条边，圆是弯弯的没有角。看边数和角的特点来区分。交通标志里的三角形、圆形都是平面图形。",
+      "intuition": "看边数和角的特点来区分。",
+      "example": "交通标志里的三角形、圆形都是平面图形。",
+      "counterexample": "把立体图形当平面"
+    }
+  ],
+  "keyPoints": [
+    "平面图形是平平的",
+    "会辨认四种基本平面图形",
+    "与立体图形不同",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "下列哪个是圆？",
+      "approach": "圆是弯弯的，没有角。",
+      "solution": "选圆形那个。"
+    },
+    {
+      "question": "找一找生活中的长方形。",
+      "approach": "四条边，对边一样长。",
+      "solution": "如门、书本封面等。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把立体图形当平面",
+      "reason": "盒子有厚度是立体的，它的面才是平面。"
+    },
+    {
+      "mistake": "正方形和长方形混淆",
+      "reason": "正方形四条边一样长，长方形对边相等。"
+    }
+  ]
+}

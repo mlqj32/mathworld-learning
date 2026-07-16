@@ -1,0 +1,61 @@
+{
+  "id": "senior-xx2-c5-s3",
+  "title": "5.3 导数在研究函数中的应用（极难）",
+  "level": "topic",
+  "parentSection": "senior-xx2-c5-s3",
+  "relatedTopics": [
+    "senior-xx2-c5-s2",
+    "senior-xx2-c5-s1"
+  ],
+  "difficulty": 4,
+  "summary": "运用导数研究函数的单调性、极值与最值，理解导数在优化问题中的应用。",
+  "readingTimeMinutes": 18,
+  "concepts": [
+    {
+      "name": "单调性",
+      "definition": "$f'(x)>0$ 则 f 在区间上单调增；$f'(x)<0$ 则单调减。",
+      "intuition": "导数正函数升，导数负函数降。",
+      "formula": "$f'(x)>0 \\Rightarrow f\\nearrow$",
+      "example": "$f(x)=x^3$在$\\mathbb{R}$上$f'=3x^2\\geq0$。"
+    },
+    {
+      "name": "极值与最值",
+      "definition": "$f'(x_0)=0$ 或不可导点可能为极值点；比较极值与端点值求最值。",
+      "intuition": "极值是局部峰谷，最值是全局最高最低。",
+      "formula": "$f'(x_0)=0$",
+      "example": "$f(x)=x^2$在$x=0$ 取极小 0。"
+    }
+  ],
+  "keyPoints": [
+    "求单调区间：解 $f'(x)>0$ 或 <0",
+    "极值需列表或二阶导判断",
+    "实际最值问题需检验定义域"
+  ],
+  "formulas": [
+    "$f'(x)>0 \\Rightarrow \\text{增}$",
+    "$f'(x_0)=0$",
+    "$f(x)_{\\max}=\\max\\{\\text{极值,端点值}\\}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $f(x)=x^3-3x$ 的单调区间与极值。",
+      "approach": "$f'=3x^2-3=3(x-1)(x+1)$。",
+      "solution": "增：$(-\\infty,-1)\\cup(1,+\\infty)$；减：(-1,1)；极大$f(-1)=2$，极小$f(1)=-2$。"
+    },
+    {
+      "question": "矩形周长 20，求面积最大时的边长。",
+      "approach": "设边长建函数求最值。",
+      "solution": "$S=x(10-x)$，S'=10-2x=0$，x=5$，正方形时最大 25。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$f'(x_0)=0$ 就一定是极值",
+      "reason": "如 $x^3$ 在 0 处导数为 0 非极值。"
+    },
+    {
+      "mistake": "求最值只比较极值",
+      "reason": "闭区间上还需比较端点。"
+    }
+  ]
+}

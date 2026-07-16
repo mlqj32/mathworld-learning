@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-up-c5-s1",
+  "title": "用字母表示数",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c5-s1",
+  "relatedTopics": [
+    "primary-g5-up-c5-s2",
+    "primary-g5-up-c5-s3",
+    "primary-g5-up-c5-s4"
+  ],
+  "difficulty": 2,
+  "summary": "用字母表示数量关系和公式。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "字母表示数",
+      "definition": "字母可以表示数，也可以表示数量关系。如正方形周长$C=4a$，a表示边长。字母是数的占位符。小明今年a岁，5年后a+5岁。",
+      "intuition": "字母是数的占位符。",
+      "example": "小明今年a岁，5年后a+5岁。"
+    },
+    {
+      "name": "化简",
+      "definition": "$3a+2a=5a$，相同字母的项可合并。数字与字母相乘，数字写在前面，乘号可省略。3个a加2个a是5个a。$x+x=2x$；3×$n=3n$。相关公式：$ka+ma=(k+m)a$",
+      "intuition": "3个a加2个a是5个a。",
+      "example": "$x+x=2x$；3×$n=3n$。",
+      "formula": "$ka+ma=(k+m)a$"
+    }
+  ],
+  "keyPoints": [
+    "字母可表示数",
+    "写数量关系式",
+    "合并同类项",
+    "乘号省略规则"
+  ],
+  "typicalProblems": [
+    {
+      "question": "边长a的正方形周长？",
+      "approach": "4条边。",
+      "solution": "4a。"
+    },
+    {
+      "question": "化简$5x+2x$。",
+      "approach": "合并。",
+      "solution": "7x。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$2a=2+a$",
+      "reason": "2a是2乘a。"
+    },
+    {
+      "mistake": "a5写法",
+      "reason": "数字在前a5错，应5a。"
+    }
+  ]
+}

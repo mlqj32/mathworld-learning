@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-up-c3-s3",
+  "title": "一个数除以分数",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c3-s3",
+  "relatedTopics": [
+    "primary-g6-up-c3-s2",
+    "primary-g6-up-c3-s4",
+    "primary-g6-up-c3-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握分数除法的计算：除以一个分数等于乘它的倒数。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "除以分数的意义",
+      "definition": "一个数除以分数表示已知一个数的几分之几是多少，求这个数。如6÷$\\frac{2}{3}=9$，表示$\\frac{2}{3}$是6时原数是9。",
+      "intuition": "除法是乘法的逆运算。",
+      "example": "6÷$\\frac{2}{3}=9$，因为9×$\\frac{2}{3}=6$。"
+    },
+    {
+      "name": "除法法则",
+      "definition": "除以一个分数等于乘这个分数的倒数。6÷$\\frac{2}{3}=6$×$\\frac{3}{2}=9$。计算时先写乘倒数，再约分。",
+      "intuition": "\"除以\"变\"乘以\"，除数变倒数。",
+      "example": "$\\frac{5}{6}$÷$\\frac{5}{12}=\\frac{5}{6}$×$\\frac{12}{5}=2$。",
+      "formula": "$a\\div\\frac{b}{c}=a\\times\\frac{c}{b}$"
+    }
+  ],
+  "keyPoints": [
+    "理解分数除法的意义",
+    "除以一个分数等于乘倒数",
+    "先约分再计算",
+    "会解简单应用题"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算8÷$\\frac{4}{5}$。",
+      "approach": "8×$\\frac{5}{4}$。",
+      "solution": "10。"
+    },
+    {
+      "question": "$\\frac{2}{3}÷\\frac{4}{9}=?$",
+      "approach": "乘$\\frac{9}{4}$。",
+      "solution": "$\\frac{3}{2}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "倒数乘错",
+      "reason": "$\\frac{2}{3}$的倒数是$\\frac{3}{2}$。"
+    },
+    {
+      "mistake": "只乘分子不乘分母",
+      "reason": "要用整个分数的倒数。"
+    }
+  ],
+  "formulas": [
+    "$a\\div\\frac{b}{c}=a\\times\\frac{c}{b}$"
+  ]
+}

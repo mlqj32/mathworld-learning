@@ -1,0 +1,60 @@
+{
+  "id": "uni-prob-c8-s4",
+  "title": "§4 置信区间与假设检验之间的关系",
+  "level": "topic",
+  "parentSection": "uni-prob-c8-s4",
+  "relatedTopics": [
+    "uni-prob-c8-s3",
+    "uni-prob-c8-s5",
+    "uni-prob-c8-s2"
+  ],
+  "difficulty": 4,
+  "summary": "理解置信区间与假设检验的对偶关系。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "对偶性",
+      "definition": "$H_0$:$\\theta=\\theta_0$双尾检验$\\alpha$不拒绝$\\Leftrightarrow \\theta_0$在$1-\\alpha$置信区间内。",
+      "intuition": "区间与检验等价。",
+      "example": "$\\mu$的 t 检验与 t 区间。",
+      "counterexample": "单侧对应单侧。"
+    },
+    {
+      "name": "应用",
+      "definition": "区间估计可代替检验；报告 CI 比仅 p 值信息更丰富。",
+      "intuition": "推断统一视角。",
+      "example": "CI 不含 $\\mu_0$则拒绝。",
+      "counterexample": "对偶需同一模型假设。"
+    }
+  ],
+  "keyPoints": [
+    "双尾检验↔双尾 CI",
+    "拒绝域与区间补集",
+    "p 值与 CI 一致结论"
+  ],
+  "formulas": [
+    "$\\text{不拒 }H_0:\\theta=\\theta_0\\Leftrightarrow\\theta_0\\in CI_{1-\\alpha}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "95% CI 为 (9.2,10.8)，检验 $H_0$:$\\mu=10$（$\\alpha=0.05$）？",
+      "approach": "10 在区间内。",
+      "solution": "不拒绝 $H_0$。"
+    },
+    {
+      "question": "说明对偶为何成立。",
+      "approach": "枢轴量同一。",
+      "solution": "P($\\theta_0\\in\\text{区间})=1-\\alpha$等价于检验。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "CI 与检验结论矛盾",
+      "reason": "应一致"
+    },
+    {
+      "mistake": "不同 $\\alpha$混用",
+      "reason": "0.05 检验对 95% CI"
+    }
+  ]
+}

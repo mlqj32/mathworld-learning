@@ -1,0 +1,60 @@
+{
+  "id": "senior-bx2-c7-s3",
+  "title": "7.3 复数的三角表示",
+  "level": "topic",
+  "parentSection": "senior-bx2-c7-s3",
+  "relatedTopics": [
+    "senior-bx2-c7-s2",
+    "senior-bx2-c7-s1"
+  ],
+  "difficulty": 4,
+  "summary": "理解复数的模与辐角，掌握三角形式 $r(\\cos\\theta+i\\sin\\theta)$及棣莫弗定理，会进行乘除运算。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "三角形式",
+      "definition": "$z=r(\\cos\\theta+i\\sin\\theta)$，$r=|z|=\\sqrt{a^2+b^2}$，$\\theta$为辐角；$r_1(\\cos\\theta_1+i\\sin\\theta_1)\\cdot r_2(\\cos\\theta_2+i\\sin\\theta_2)=r_1r_2[\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)]$。",
+      "intuition": "模相乘，辐角相加——像旋转与伸缩。",
+      "formula": "$z=r(\\cos\\theta+i\\sin\\theta)$",
+      "example": "$1+i=\\sqrt{2}(\\cos\\dfrac\\pi4+i\\sin\\dfrac\\pi4)$。"
+    },
+    {
+      "name": "棣莫弗定理",
+      "definition": "[r($\\cos\\theta+i\\sin\\theta)]n=r^n(\\cos n\\theta+i\\sin n\\theta)$。",
+      "intuition": "乘方：模 n 次方，角 n 倍。",
+      "formula": "$(\\cos\\theta+i\\sin\\theta)^n=\\cos n\\theta+i\\sin n\\theta$"
+    }
+  ],
+  "keyPoints": [
+    "辐角 $\\theta+2k\\pi$等价",
+    "三角形式便于乘除与乘方",
+    "代数形式与三角形式可互化"
+  ],
+  "formulas": [
+    "$|z|=\\sqrt{a^2+b^2}$",
+    "$z_1z_2: r=r_1r_2，\\theta=\\theta_1+\\theta_2$",
+    "$[r(\\cos\\theta+i\\sin\\theta)]^n=r^n(\\cos n\\theta+i\\sin n\\theta)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "将 $1+\\sqrt{3}\\,i$化为三角形式。",
+      "approach": "求 $r,\\theta$。",
+      "solution": "$r=2, \\\\ \\theta=\\dfrac\\pi3$，即$2(\\cos\\dfrac\\pi3+i\\sin\\dfrac\\pi3)$。"
+    },
+    {
+      "question": "计算 $(1+i)^4$。",
+      "approach": "棣莫弗或代数。",
+      "solution": "$(\\sqrt{2}\\,\\operatorname{cis}\\dfrac\\pi4)^4=4\\operatorname{cis}\\pi=-4$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "辐角只用主值忘记讨论",
+      "reason": "乘除中辐角可相差 $2k\\pi$。"
+    },
+    {
+      "mistake": "三角形式加法直接模相加",
+      "reason": "加法需转代数形式。"
+    }
+  ]
+}

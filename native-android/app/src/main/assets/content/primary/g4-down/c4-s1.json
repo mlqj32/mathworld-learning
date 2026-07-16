@@ -1,0 +1,55 @@
+{
+  "id": "primary-g4-down-c4-s1",
+  "title": "小数的意义",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c4-s1",
+  "relatedTopics": [
+    "primary-g4-down-c4-s2",
+    "primary-g4-down-c4-s3",
+    "primary-g4-down-c4-s4"
+  ],
+  "difficulty": 2,
+  "summary": "理解小数的意义：把整数1平均分成10份、100份……其中的一份或几份可以用小数表示。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "小数的产生",
+      "definition": "测量和分物有时不能正好用整数表示，需要把1分成若干份，产生小数。",
+      "intuition": "1米分成10份，每份0.1米，3份就是0.3米。",
+      "example": "1元平均分成10份，每份0.1元，即1角=0.1元。"
+    },
+    {
+      "name": "小数的组成",
+      "definition": "小数由整数部分、小数点和小数部分组成；数位有十分位、百分位等。",
+      "intuition": "小数点左边是整数，右边是十分之一、百分之一……",
+      "example": "3.25表示3个一、2个0.1和5个0.01。"
+    }
+  ],
+  "keyPoints": [
+    "小数表示十分之几、百分之几",
+    "小数点分隔整数与小数部分",
+    "会读会写一位、两位小数"
+  ],
+  "typicalProblems": [
+    {
+      "question": "0.6表示什么？",
+      "approach": "6个0.1。",
+      "solution": "十分之六，即$6/10$。"
+    },
+    {
+      "question": "把1米平均分成100份，7份用小数表示。",
+      "approach": "$7/100$。",
+      "solution": "0.07米。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "读小数时漏读整数部分",
+      "reason": "3.5读“三点五”不是“点五”。"
+    },
+    {
+      "mistake": "数位含义混淆",
+      "reason": "0.5是5个0.1，不是5个0.01。"
+    }
+  ]
+}

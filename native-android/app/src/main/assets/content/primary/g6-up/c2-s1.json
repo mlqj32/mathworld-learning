@@ -1,0 +1,57 @@
+{
+  "id": "primary-g6-up-c2-s1",
+  "title": "位置与方向（二）",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c2-s1",
+  "relatedTopics": [
+    "primary-g6-up-c1-s1",
+    "primary-g6-up-c1-s2",
+    "primary-g6-up-c1-s3"
+  ],
+  "difficulty": 2,
+  "summary": "在方格纸上用数对表示位置，认识东、南、西、北及偏方向。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "数对表示位置",
+      "definition": "数对(a,b)表示第a列第b行的位置，先列后行。如(3,4)表示第3列第4行。同一位置数对唯一。先列后行，像\"先横后竖\"。(2,5)与(5,2)是不同位置。相关公式：(a,b)$\\rightarrow\\text{第}a\\text{列第}b\\text{行}$",
+      "intuition": "先列后行，像\"先横后竖\"。",
+      "example": "(2,5)与(5,2)是不同位置。",
+      "formula": "$(a,b)\\rightarrow\\text{第}a\\text{列第}b\\text{行}$"
+    },
+    {
+      "name": "方向与角度",
+      "definition": "地图常用上北下南左西右东。描述方向可说\"北偏东30°\"等。结合比例尺可估算距离。上北下南是地图惯例。学校在家的东北方向。",
+      "intuition": "上北下南是地图惯例。",
+      "example": "学校在家的东北方向。"
+    }
+  ],
+  "keyPoints": [
+    "会用数对表示位置",
+    "先列后行写数对",
+    "认识八个方向",
+    "结合方格图确定位置"
+  ],
+  "typicalProblems": [
+    {
+      "question": "点A在第2列第3行，数对？",
+      "approach": "先列后行。",
+      "solution": "(2,3)。"
+    },
+    {
+      "question": "(4,1)与(1,4)相同吗？",
+      "approach": "比较列和行。",
+      "solution": "不同。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "数对顺序颠倒",
+      "reason": "先列(a)后行(b)。"
+    },
+    {
+      "mistake": "行从0开始未说明",
+      "reason": "按题目规定计数。"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-down-c4-s2",
+  "title": "小数的性质和大小比较",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c4-s2",
+  "relatedTopics": [
+    "primary-g4-down-c4-s1",
+    "primary-g4-down-c4-s3",
+    "primary-g4-down-c4-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握小数的性质：末尾添0或去0大小不变；会比较小数大小。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "小数性质",
+      "definition": "在小数末尾添上0或去掉0，小数的大小不变。如$0.5=0.50=0.500$。这是化简和比较的依据。末尾0不改变值。$3.2=3.20$。",
+      "intuition": "末尾0不改变值。",
+      "example": "$3.2=3.20$。"
+    },
+    {
+      "name": "大小比较",
+      "definition": "先比整数部分，整数部分大的数大；整数部分相同再比小数部分从左到右逐位比。从左到右比，像整数。$0.305>0.298$。",
+      "intuition": "从左到右比，像整数。",
+      "example": "$0.305>0.298$。"
+    }
+  ],
+  "keyPoints": [
+    "末尾0可去可添",
+    "比较从左到右",
+    "先比整数部分",
+    "化简后再比较"
+  ],
+  "typicalProblems": [
+    {
+      "question": "0.6与0.60相等吗？",
+      "approach": "末尾0性质。",
+      "solution": "相等。"
+    },
+    {
+      "question": "比较3.05与3.5。",
+      "approach": "十分位$0<5$。",
+      "solution": "$3.05<3.5$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为$0.5>0.50$",
+      "reason": "末尾0不影响。"
+    },
+    {
+      "mistake": "位数多一定大",
+      "reason": "要看数位值。"
+    }
+  ]
+}

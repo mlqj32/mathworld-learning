@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c9-s10",
+  "title": "第十节 最小二乘法",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c9-s10",
+  "relatedTopics": [
+    "uni-calc-down-c9-s9",
+    "uni-calc-down-c9-s8",
+    "uni-calc-down-c9-s7"
+  ],
+  "difficulty": 4,
+  "summary": "了解最小二乘法：线性回归与正规方程。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "最小二乘",
+      "definition": "给定数据 $(x_i,y_i)$，求 a,b 使$S=\\sum(y_i-ax_i-b)^2$最小。",
+      "intuition": "残差平方和最小。",
+      "example": "拟合直线 $y=ax+b$。",
+      "counterexample": "非线性需线性化或迭代。"
+    },
+    {
+      "name": "正规方程",
+      "definition": "令 $\\partial S/\\partial a=\\partial S/\\partial b=0$，得$\\begin{cases}(\\sum x_i^2)a+(\\sum x_i)b=\\sum x_i y_i \\\\ (\\sum x_i)a+nb=\\sum y_i\\end{cases}$。",
+      "intuition": "线性方程组求系数。",
+      "example": "三点数据拟合。",
+      "counterexample": "病态数据需正则化。"
+    }
+  ],
+  "keyPoints": [
+    "矩阵形式 $\\mathbf X^T\\mathbf X\\boldsymbol\\beta=\\mathbf X^T\\mathbf y$",
+    "相关系数衡量拟合优度",
+    "残差分析检验模型"
+  ],
+  "formulas": [
+    "$S=\\sum(y_i-ax_i-b)^2$",
+    "$\\mathbf X^T\\mathbf X\\boldsymbol\\beta=\\mathbf X^T\\mathbf y$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "数据 (0,1),(1,2),(2,2) 求最小二乘直线。",
+      "approach": "列正规方程。",
+      "solution": "$a=1/2, \\\\ b=1$（可算得$y=x/2+1$）。"
+    },
+    {
+      "question": "说明为何最小二乘用平方而非绝对值。",
+      "approach": "平方可导，得线性方程；绝对值在零点不可导。",
+      "solution": "数学处理方便且惩罚大误差。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "正规方程矩阵写错",
+      "reason": "检查求和项"
+    },
+    {
+      "mistake": "外推超出数据范围",
+      "reason": "模型可能失效"
+    }
+  ]
+}

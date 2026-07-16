@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-up-c5-s4",
+  "title": "实际问题与方程（困难）",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c5-s4",
+  "relatedTopics": [
+    "primary-g5-up-c5-s3",
+    "primary-g5-up-c5-s5",
+    "primary-g5-up-c5-s2"
+  ],
+  "difficulty": 2,
+  "summary": "列方程解决实际问题，找等量关系。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "列方程步骤",
+      "definition": "设未知数，找等量关系，列方程，解方程，检验并写答。等量关系可从题意中找，如\"总数=已用+剩余\"。方程是等量关系的符号表达。买3支笔花15元，每支x元：$3x=15$。相关公式：$ax+b=c$",
+      "intuition": "方程是等量关系的符号表达。",
+      "example": "买3支笔花15元，每支x元：$3x=15$。",
+      "formula": "$ax+b=c$"
+    },
+    {
+      "name": "常见类型",
+      "definition": "和差倍分、行程、工程等问题都可化归为方程。关键是把文字条件转化为代数等式。同一量用两种方式表示。长方形周长40，长比宽多4，设宽x：$2(x+x+4)=40$。",
+      "intuition": "同一量用两种方式表示。",
+      "example": "长方形周长40，长比宽多4，设宽x：$2(x+x+4)=40$。"
+    }
+  ],
+  "keyPoints": [
+    "会设未知数",
+    "找等量关系",
+    "解方程并检验",
+    "写完整答语"
+  ],
+  "typicalProblems": [
+    {
+      "question": "小明有48元，买6本书，每本x元？",
+      "approach": "总价等量。",
+      "solution": "$6x=48$，x=8$。"
+    },
+    {
+      "question": "两数和48，差12，较大数？",
+      "approach": "设较小x。",
+      "solution": "$x+(x+12)=48$，x=18$，大30。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "不设未知数",
+      "reason": "列方程需设x。"
+    },
+    {
+      "mistake": "解完不检验",
+      "reason": "代入原题检验。"
+    }
+  ]
+}

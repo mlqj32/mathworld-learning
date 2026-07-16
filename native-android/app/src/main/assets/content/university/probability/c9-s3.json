@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c9-s3",
+  "title": "§3 一元线性回归",
+  "level": "topic",
+  "parentSection": "uni-prob-c9-s3",
+  "relatedTopics": [
+    "uni-prob-c9-s2",
+    "uni-prob-c9-s4",
+    "uni-prob-c9-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握一元线性回归模型、最小二乘估计及显著性检验。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "模型",
+      "definition": "$Y=\\beta_0+\\beta_1 x+\\varepsilon, \\\\ \\varepsilon\\sim N(0,\\sigma^2)$；$\\hat\\beta_1=\\frac{\\sum(x_i-\\bar x)(y_i-\\bar y)}{\\sum(x_i-\\bar x)^2}$，$\\hat\\beta_0=\\bar y-\\hat\\beta_1\\bar x$。",
+      "intuition": "线性关系建模。",
+      "example": "身高-体重回归。",
+      "counterexample": "需线性、独立、正态、同方差。"
+    },
+    {
+      "name": "检验",
+      "definition": "$H_0$:$\\beta_1=0$：$t=\\hat\\beta_1/SE(\\hat\\beta_1)\\sim t(n-2)$；$R^2$ 决定系数。",
+      "intuition": "斜率显著性。",
+      "example": "$R^2$ 解释变异比例。",
+      "counterexample": "相关 $\\neq$因果。",
+      "formula": "$\\hat Y=\\hat\\beta_0+\\hat\\beta_1 x$"
+    }
+  ],
+  "keyPoints": [
+    "残差 $e_i=y_i-\\hat y_i$诊断",
+    "预测区间 vs 置信区间",
+    "离群点影响大"
+  ],
+  "formulas": [
+    "$\\hat\\beta_1=\\frac{S_{xy}}{S_{xx}}$",
+    "$R^2=1-\\frac{SS_E}{SS_T}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "数据 (1,2),(2,4),(3,5) 求 $\\hat\\beta_1$。",
+      "approach": "公式或计算器。",
+      "solution": "约 1.4（可精确算）。"
+    },
+    {
+      "question": "$R^2=0.81$ 含义？",
+      "approach": "81% 的 y 变异由 x 线性解释。",
+      "solution": "拟合优度。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "外推超出 x 范围",
+      "reason": "模型可能失效"
+    },
+    {
+      "mistake": "相关当因果",
+      "reason": "需领域知识"
+    }
+  ]
+}

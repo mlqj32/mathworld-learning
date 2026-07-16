@@ -1,0 +1,57 @@
+{
+  "id": "uni-calc-up-c3-s6",
+  "title": "第六节 函数图形的描绘",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c3-s6",
+  "relatedTopics": [
+    "uni-calc-up-c3-s5",
+    "uni-calc-up-c3-s7",
+    "uni-calc-up-c3-s4"
+  ],
+  "difficulty": 4,
+  "summary": "综合运用单调性、极值、凹凸性、渐近线描绘函数图形。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "渐近线",
+      "definition": "铅直：$\\lim_{x\\to x_0}f(x)=\\infty$；水平：$\\lim_{x\\to\\pm\\infty}f(x)=b$；斜：$\\lim_{x\\to\\infty}$[f(x)-(kx+b)]=0。",
+      "intuition": "曲线无限接近的直线。",
+      "example": "$y=1/x$有铅直渐近$x=0$、水平$y=0$。",
+      "counterexample": "同一方向最多一条斜/水平渐近线。"
+    },
+    {
+      "name": "作图步骤",
+      "definition": "定义域→奇偶/周期→$f'=0$与$f''=0$ 点→单调与凹凸→极值与拐点→渐近线→描点。",
+      "intuition": "系统化减少遗漏。",
+      "example": "$y=\\frac{x^2}{x-1}$有斜渐近$y=x+1$。",
+      "counterexample": "忽略定义域间断会画错。"
+    }
+  ],
+  "keyPoints": [
+    "斜渐近线：$k=\\lim f/x, \\\\ b=\\lim(f-kx)$",
+    "列表分析 f'、f'' 符号",
+    "结合极值点与拐点描图"
+  ],
+  "typicalProblems": [
+    {
+      "question": "作 $f(x)=\\frac{x^2}{x-1}$的图形概要。",
+      "approach": "求定义域、渐近线、导数。",
+      "solution": "斜渐近 $y=x+1$；极值点 (0,0) 极大、(2,4) 极小。"
+    },
+    {
+      "question": "求 $y=\\ln(1+x^2)$的凹凸区间。",
+      "approach": "$y''=\\frac{2(1-x^2)}{(1+x^2)^2}$。",
+      "solution": "凹：(-1,1)；凸：$(-\\infty,-1)\\cup(1,+\\infty)$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "斜渐近线只算 k 不算 b",
+      "reason": "需验证 $\\lim(f-kx)=b$"
+    },
+    {
+      "mistake": "漏掉铅直渐近线",
+      "reason": "分母零点需检查"
+    }
+  ]
+}

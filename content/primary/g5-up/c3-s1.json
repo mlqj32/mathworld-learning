@@ -1,0 +1,56 @@
+{
+  "id": "primary-g5-up-c3-s1",
+  "title": "除数是整数的小数除法",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c3-s1",
+  "relatedTopics": [
+    "primary-g5-up-c3-s2",
+    "primary-g5-up-c3-s3",
+    "primary-g5-up-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握除数是整数的小数除法竖式。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "计算方法",
+      "definition": "按除数是整数的除法计算，商的小数点与被除数小数点对齐。整数部分不够除商0占位。商的小数点对齐被除数。5.6÷$4=1.4$。",
+      "intuition": "商的小数点对齐被除数。",
+      "example": "5.6÷$4=1.4$。"
+    },
+    {
+      "name": "有余数",
+      "definition": "除到末尾仍有余数可在被除数末尾补0继续除。补0继续除。1÷$4=0.25$。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "补0继续除。",
+      "example": "1÷$4=0.25$。"
+    }
+  ],
+  "keyPoints": [
+    "商的小数点对齐",
+    "整数部分不够商0",
+    "末尾补0继续除",
+    "验算用乘法"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$7.2÷3=?$",
+      "approach": "72÷3定点。",
+      "solution": "2.4。"
+    },
+    {
+      "question": "$0.5÷2=?$",
+      "approach": "商0占位。",
+      "solution": "0.25。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "商的小数点忘点",
+      "reason": "对齐被除数。"
+    },
+    {
+      "mistake": "整数部分不商0",
+      "reason": "不够除商0。"
+    }
+  ]
+}

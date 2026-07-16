@@ -1,0 +1,57 @@
+{
+  "id": "uni-prob-c1-s1",
+  "title": "§1 随机试验",
+  "level": "topic",
+  "parentSection": "uni-prob-c1-s1",
+  "relatedTopics": [
+    "uni-prob-c1-s2",
+    "uni-prob-c1-s3",
+    "uni-prob-c1-s4"
+  ],
+  "difficulty": 4,
+  "summary": "理解随机试验的概念：可重复、结果不确定且全体结果已知。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "随机试验",
+      "definition": "满足：(1) 在相同条件下可重复进行；(2) 每次试验结果不止一个；(3) 试验前不能确定哪一个结果出现，但所有可能结果已知。",
+      "intuition": "概率论的研究对象。",
+      "example": "抛一枚均匀硬币、掷骰子、抽检产品。",
+      "counterexample": "一次性的不可重复事件不是随机试验（如\"明天是否下雨\"有时视为单次）。"
+    },
+    {
+      "name": "样本点与样本空间",
+      "definition": "每次试验的一个可能结果 $\\omega$为样本点；全体样本点集合$\\Omega$为样本空间。",
+      "intuition": "试验的\"所有可能结局\"。",
+      "example": "掷骰子 $\\Omega={$\\{1,2,3,4,5,6\\}$}。",
+      "counterexample": "样本空间需完整列出互斥且穷尽的结果。"
+    }
+  ],
+  "keyPoints": [
+    "明确试验条件与观测方式",
+    "样本空间选择依赖问题建模",
+    "为事件与概率定义奠基"
+  ],
+  "typicalProblems": [
+    {
+      "question": "写出\"抛两枚硬币\"的样本空间（考虑顺序）。",
+      "approach": "每枚 $H/T$。",
+      "solution": "$\\Omega={$\\{HH,HT,TH,TT\\}$}，共 4 个样本点。"
+    },
+    {
+      "question": "抽检 2 件产品（正品/次品）的样本空间。",
+      "approach": "每件 $G/D$。",
+      "solution": "$\\{GG,GD,DG,DD\\}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "样本空间不完整",
+      "reason": "漏掉可能结果"
+    },
+    {
+      "mistake": "把主观未知当随机试验",
+      "reason": "需满足可重复与结果集合已知"
+    }
+  ]
+}

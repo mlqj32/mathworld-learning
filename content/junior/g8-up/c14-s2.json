@@ -1,0 +1,61 @@
+{
+  "id": "junior-g8-up-c14-s2",
+  "title": "14.2 三角形全等的判定",
+  "level": "topic",
+  "parentSection": "junior-g8-up-c14-s2",
+  "relatedTopics": [
+    "junior-g8-up-c14-s1",
+    "junior-g8-up-c14-s3"
+  ],
+  "difficulty": 3,
+  "summary": "熟练掌握 SSS、SAS、ASA、AAS、HL 五种全等判定方法，能根据已知条件选择合适判定并规范书写证明。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "边边边（SSS）与边角边（SAS）",
+      "definition": "三边对应相等的两个三角形全等（SSS）；两边和它们的夹角对应相等的两个三角形全等（SAS）。",
+      "intuition": "三条边固定了三角形“骨架”；两边夹角固定则形状唯一（与三角形稳定性一致）。",
+      "formula": "$AB=DE，BC=EF，CA=FD \\Rightarrow \\triangle ABC\\cong\\triangle DEF$",
+      "example": "$AB=DE$，BC=EF$，∠$B=$∠E（夹角），则 △ABC≌△DEF（SAS）。",
+      "counterexample": "SSA（两边一对非夹角）一般不能判定全等，存在“两解”歧义。"
+    },
+    {
+      "name": "角边角（ASA）、角角边（AAS）与 HL",
+      "definition": "两角和它们的夹边对应相等（ASA），或两角和其中一角的对边对应相等（AAS），两三角形全等；直角三角形中斜边和一条直角边对应相等（HL）也全等。",
+      "intuition": "两角确定第三个角，再固定一条边，三角形就被“锁死”了；HL 是直角三角形特有的“斜边+直角边”判定。",
+      "example": "∠$A=$∠D，∠$B=$∠E，AB=DE$ ⇒ △ABC≌△DEF（ASA）。",
+      "counterexample": "只有三个角对应相等（AAA）不能判定全等，只能判定相似。"
+    }
+  ],
+  "keyPoints": [
+    "SAS 中的角必须是两边的夹角",
+    "AAS 可由 ASA 与内角和推出，但证明中仍可直接使用",
+    "HL 仅适用于直角三角形，且必须是斜边与直角边",
+    "证明全等前先明确对应顶点，再选判定依据"
+  ],
+  "formulas": [
+    "$\\text{SSS}，\\text{SAS}，\\text{ASA}，\\text{AAS}，\\text{HL}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "如图，AB=CD$，∠$ABD=$∠CDB，求证 △ABD≌△CDB。",
+      "approach": "BD 是公共边，∠ABD 与 ∠CDB 是 AB、BD 与 CD、BD 的夹角，用 SAS。",
+      "solution": "在 △ABD 与 △CDB 中，AB=CD$，∠$ABD=$∠CDB，BD=DB$，故 △ABD≌△CDB（SAS）。"
+    },
+    {
+      "question": "Rt△ABC 与 Rt△DEF 中，∠$C=$∠$F=90$°，AB=DE$，AC=DF$，求证两三角形全等。",
+      "approach": "斜边 AB、DE，直角边 AC、DF，用 HL。",
+      "solution": "AB、DE 为斜边，AC、DF 为直角边且 $AC=DF$，故 Rt△ABC≌Rt△DEF（HL）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "用 SSA 判定全等",
+      "reason": "两边及其中一边的对角对应相等不能唯一确定三角形。"
+    },
+    {
+      "mistake": "SAS 中角不是夹角",
+      "reason": "必须是两已知边的夹角，否则不能用 SAS。"
+    }
+  ]
+}

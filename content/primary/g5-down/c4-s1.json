@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-down-c4-s1",
+  "title": "分数的意义",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c4-s1",
+  "relatedTopics": [
+    "primary-g5-down-c4-s2",
+    "primary-g5-down-c4-s3",
+    "primary-g5-down-c4-s4"
+  ],
+  "difficulty": 2,
+  "summary": "理解分数的意义，认识单位\"1\"、分数单位、真分数。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "分数的意义",
+      "definition": "把单位\"1\"平均分成若干份，表示这样的一份或几份的数叫分数。$\\frac{3}{4}$表示把单位1分成4份取3份。分母表示份数，分子表示取的份数。",
+      "intuition": "分数是\"平均分\"的结果。",
+      "example": "把8个苹果平均分成4份，每份$\\frac{1}{4}$是2个。",
+      "formula": "$\\frac{a}{b}=a\\div b$"
+    },
+    {
+      "name": "分数单位",
+      "definition": "把单位\"1\"平均分成若干份，表示其中一份的数叫分数单位。$\\frac{3}{5}$的分数单位是$\\frac{1}{5}$，有3个$\\frac{1}{5}$。",
+      "intuition": "看分母定分数单位。",
+      "example": "$\\frac{7}{8}$有7个$\\frac{1}{8}$。"
+    }
+  ],
+  "keyPoints": [
+    "理解单位\"1\"",
+    "认识分子分母含义",
+    "会找分数单位",
+    "会用分数表示部分与整体"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$\\frac{5}{6}$的分数单位？",
+      "approach": "看分母。",
+      "solution": "$\\frac{1}{6}$，5个。"
+    },
+    {
+      "question": "把5m绳子平均分成8段，每段？",
+      "approach": "1÷8。",
+      "solution": "$\\frac{5}{8}m$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "单位\"1\"不统一",
+      "reason": "必须明确整体。"
+    },
+    {
+      "mistake": "分数单位看分子",
+      "reason": "看分母。"
+    }
+  ]
+}

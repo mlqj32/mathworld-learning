@@ -1,0 +1,60 @@
+{
+  "id": "primary-g5-up-c6-s1",
+  "title": "平行四边形的面积",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c6-s1",
+  "relatedTopics": [
+    "primary-g5-up-c6-s2",
+    "primary-g5-up-c6-s3",
+    "primary-g5-up-c6-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握平行四边形面积$S=ah$。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "面积公式",
+      "definition": "平行四边形面积=底×高。高是底边对应的垂直线段。可通过剪拼转化为长方形推导。割补成长方形。底10cm高4cm，S=40cm$²。相关公式：$S=ah$",
+      "intuition": "割补成长方形。",
+      "example": "底10cm高4cm，$S=40cm$²。",
+      "formula": "$S=ah$"
+    },
+    {
+      "name": "底高对应",
+      "definition": "底和高必须垂直对应。可任意边为底，高是该边上的高。换底要换高。底5高8与底8高5面积都是40。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "换底要换高。",
+      "example": "底5高8与底8高5面积都是40。"
+    }
+  ],
+  "keyPoints": [
+    "$S=$底×高",
+    "底高垂直对应",
+    "单位平方",
+    "会逆求底或高"
+  ],
+  "typicalProblems": [
+    {
+      "question": "底6m高4m面积？",
+      "approach": "6×4。",
+      "solution": "24m²。"
+    },
+    {
+      "question": "$S=48$，高6，底？",
+      "approach": "48÷6。",
+      "solution": "8。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "用斜边当高",
+      "reason": "高必须垂直底。"
+    },
+    {
+      "mistake": "忘写平方单位",
+      "reason": "面积用cm²等。"
+    }
+  ],
+  "formulas": [
+    "$S=ah$"
+  ]
+}

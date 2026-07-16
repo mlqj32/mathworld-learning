@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c9-s6",
+  "title": "第六节 多元函数微分学的几何应用",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c9-s6",
+  "relatedTopics": [
+    "uni-calc-down-c9-s5",
+    "uni-calc-down-c9-s7",
+    "uni-calc-down-c9-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握空间曲线的切向量、法平面与曲面的切平面、法线方程。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "曲面切平面",
+      "definition": "$F(x,y,z)=0$在$(x_0,y_0,z_0)$法向$\\vec n=(F_x,F_y,F_z)$，切平面$F_x(x-x_0)+F_y(y-y_0)+F_z(z-z_0)=0$。",
+      "intuition": "法向垂直切平面。",
+      "example": "$x^2+y^2=z$在 (1,1,2) 切平面$2(x-1)+2(y-1)-(z-2)=0$。",
+      "counterexample": "需 $F_x,F_y,F_z$ 不全为零。"
+    },
+    {
+      "name": "曲线切向量",
+      "definition": "参数曲线 $\\vec r(t)$，切向量$\\vec r'(t)$；两曲面交线切向量$\\vec n_1\\times\\vec n_2$。",
+      "intuition": "切向量沿曲线方向。",
+      "example": "圆 $x=\\cos t,y=\\sin t,z=0$，切向$(-\\sin t,\\cos t,0)$。",
+      "counterexample": "奇点处切向量可能为零。"
+    }
+  ],
+  "keyPoints": [
+    "法线方程：过切点沿法向",
+    "切平面法向即梯度",
+    "可微曲面切平面存在"
+  ],
+  "formulas": [
+    "$F_x(x-x_0)+F_y(y-y_0)+F_z(z-z_0)=0$",
+    "$\\vec T=\\vec r'(t)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $z=x^2+y^2$ 在 (1,1,2) 的切平面与法线。",
+      "approach": "$F=x^2+y^2-z$，法向 (2,2,-1)。",
+      "solution": "切平面 $2x+2y-z-2=0$；法线$\\frac{x-1}{2}=\\frac{y-1}{2}=\\frac{z-2}{-1}$。"
+    },
+    {
+      "question": "求螺旋线 $x=\\cos t,y=\\sin t,z=t$在$t=\\pi/4$的法平面。",
+      "approach": "切向 $(-\\sin t,\\cos t,1)$。",
+      "solution": "法平面过点且垂直切向。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "切平面法向用 $(F_x,F_y,F_z)$ 忘记在切点取值",
+      "reason": "代入 $(x_0,y_0,z_0)$"
+    },
+    {
+      "mistake": "切向量与法向量混淆",
+      "reason": "切向沿曲面，法向垂直"
+    }
+  ]
+}

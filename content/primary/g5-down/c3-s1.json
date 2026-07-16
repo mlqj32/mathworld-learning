@@ -1,0 +1,56 @@
+{
+  "id": "primary-g5-down-c3-s1",
+  "title": "长方体和正方体的认识",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c3-s1",
+  "relatedTopics": [
+    "primary-g5-down-c3-s2",
+    "primary-g5-down-c3-s3",
+    "primary-g5-down-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "认识长方体、正方体的面、棱、顶点。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "组成要素",
+      "definition": "长方体有6个面、12条棱、8个顶点。相对的面完全相同。正方体是特殊长方体，6面都是正方形。相对面成对相等。魔方是正方体。",
+      "intuition": "相对面成对相等。",
+      "example": "魔方是正方体。"
+    },
+    {
+      "name": "棱长关系",
+      "definition": "长方体12条棱分4条长、4条宽、4条高。正方体12条棱都相等。正方体所有棱相等。长宽高决定长方体大小。",
+      "intuition": "正方体所有棱相等。",
+      "example": "长宽高决定长方体大小。"
+    }
+  ],
+  "keyPoints": [
+    "6面12棱8顶点",
+    "相对面相等",
+    "正方体是特殊长方体",
+    "认识展开图"
+  ],
+  "typicalProblems": [
+    {
+      "question": "正方体有几个面？",
+      "approach": "数面。",
+      "solution": "6个。"
+    },
+    {
+      "question": "长方体相对面关系？",
+      "approach": "相对。",
+      "solution": "完全相同。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "相邻面相等",
+      "reason": "相对面相等。"
+    },
+    {
+      "mistake": "正方体12棱不等",
+      "reason": "都相等。"
+    }
+  ]
+}

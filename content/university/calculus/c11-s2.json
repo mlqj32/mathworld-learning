@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c11-s2",
+  "title": "第二节 对坐标的曲线积分（困难）",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c11-s2",
+  "relatedTopics": [
+    "uni-calc-down-c11-s1",
+    "uni-calc-down-c11-s3",
+    "uni-calc-down-c11-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握对坐标的曲线积分（第二类）及路径无关条件。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "第二类曲线积分",
+      "definition": "$\\int_L P\\,dx+Q\\,dy=\\int_\\alpha^\\beta$[Px'+Qy']dt；与方向有关，$\\int_{L^-}=-\\int_L$。",
+      "intuition": "力场做功 $\\int_L\\vec F\\cdot d\\vec r$。",
+      "example": "$\\int_L y\\,dx+x\\,dy$沿单位圆。",
+      "counterexample": "闭曲线方向通常取逆时针。"
+    },
+    {
+      "name": "路径无关",
+      "definition": "$\\int_L Pdx+Qdy$仅与端点有关$\\Leftrightarrow$存在$\\varphi$使$d\\varphi=Pdx+Qdy$即$P=\\varphi_x,Q=\\varphi_y$；单连通域还需$Q_x=P_y$。",
+      "intuition": "保守场梯度场。",
+      "example": "重力场做功与路径无关。",
+      "counterexample": "多连通域需绕洞检查。"
+    }
+  ],
+  "keyPoints": [
+    "格林公式联系平面闭曲线与二重积分",
+    "验证 $Q_x=P_y$",
+    "找原函数 $\\varphi$简化计算"
+  ],
+  "formulas": [
+    "$\\int_L P\\,dx+Q\\,dy=\\int(Px'+Qy')dt$",
+    "$Q_x=P_y\\Rightarrow\\text{ 路径无关（单连通）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\int_L (x^2-y)dx+(y^2-x)dy$，L 为$(0,0)\\to(1,0)\\to(1,1)$。",
+      "approach": "分段参数化。",
+      "solution": "逐段积分求和。"
+    },
+    {
+      "question": "验证 $\\int_L y\\,dx+x\\,dy$沿$(0,0)\\to(1,0)\\to(1,1)\\to(0,0)$闭路。",
+      "approach": "格林公式 $Q_x-P_y=-1-1=-2$。",
+      "solution": "积分 =-$\\iint_D(-2)d\\sigma=-2$（面积1）？ 重算：$P=y,Q=x，Q_x-P_y=1-1=0$，积分为0。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "第二类积分忽略方向",
+      "reason": "方向反则变号"
+    },
+    {
+      "mistake": "非单连通域直接用 $Q_x=P_y$",
+      "reason": "需检查绕洞"
+    }
+  ]
+}

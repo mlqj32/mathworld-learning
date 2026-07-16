@@ -1,0 +1,62 @@
+{
+  "id": "senior-xx1-c2-s5",
+  "title": "2.5 直线与圆、圆与圆的位置关系（困难）",
+  "level": "topic",
+  "parentSection": "senior-xx1-c2-s5",
+  "relatedTopics": [
+    "senior-xx1-c2-s4",
+    "senior-xx1-c2-s3",
+    "senior-xx1-c2-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握直线与圆、圆与圆的位置关系判定，理解弦长、切线长与几何量的代数计算。",
+  "readingTimeMinutes": 17,
+  "concepts": [
+    {
+      "name": "直线与圆",
+      "definition": "比较 d 与 r：$d>r$ 相离，d=r 相切，d<r 相交；弦长 =$2\\sqrt{r^2-d^2}$。",
+      "intuition": "圆心到直线距离与半径比大小。",
+      "formula": "$L=2\\sqrt{r^2-d^2}$",
+      "example": "$d=0$ 过圆心时弦为直径。"
+    },
+    {
+      "name": "圆与圆",
+      "definition": "圆心距 d，半径 $r_1,r_2$：$d>r_1+r_2$ 外离；$d=r_1+r_2$ 外切；|$r_1-r_2|<d<r_1+r_2$ 相交；$d=|r_1-r_2|$ 内切；$d<|r_1-r_2|$ 内含。",
+      "intuition": "两圆相对位置看圆心距与半径和差。",
+      "formula": "$d=\\sqrt{(a_1-a_2)^2+(b_1-b_2)^2}$"
+    }
+  ],
+  "keyPoints": [
+    "切线：$d=r$或$\\overrightarrow{MC}\\perp$切线",
+    "公共弦：联立两圆方程相减",
+    "切线长 $\\sqrt{|PC|^2-r^2}$（P 为圆外点）"
+  ],
+  "formulas": [
+    "$d>r \\Leftrightarrow \\text{相离}$",
+    "$d=r \\Leftrightarrow \\text{相切}$",
+    "$L=2\\sqrt{r^2-d^2}$",
+    "$d=r_1+r_2 \\Leftrightarrow \\text{外切}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "直线 $y=x$与圆$x^2+y^2=2$ 的位置关系？",
+      "approach": "求 d 与 r。",
+      "solution": "$d=0<\\sqrt{2}=r$，相交。"
+    },
+    {
+      "question": "圆 $(x-1)^2+y^2=1$与$(x-3)^2+y^2=4$ 位置关系？",
+      "approach": "圆心距 $d=3$，r_1=1,r_2=2$。",
+      "solution": "$d=r_1+r_2$，外切。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "直线与圆相交判 $d>r$",
+      "reason": "相交应 $d<r$。"
+    },
+    {
+      "mistake": "圆与圆相交只验 $d<r_1+r_2$",
+      "reason": "还需 $d>|r_1-r_2|$。"
+    }
+  ]
+}

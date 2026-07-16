@@ -1,0 +1,60 @@
+{
+  "id": "primary-g1-down-c8-s1",
+  "title": "数与运算",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c8-s1",
+  "relatedTopics": [
+    "primary-g1-down-c8-s2",
+    "primary-g1-down-c8-s3"
+  ],
+  "difficulty": 1,
+  "summary": "一年级下册总复习：100以内数的认读写、组成、比较及加减运算。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "100以内数与运算",
+      "definition": "数位、组成、顺序、比较、口算、笔算、进退位，构成完整体系。从认数到会算，一步步来。$68=6$个十8个一，68-25=43$。",
+      "intuition": "从认数到会算，一步步来。",
+      "example": "$68=6$个十8个一，68-25=43$。"
+    },
+    {
+      "name": "方法汇总",
+      "definition": "口算整十数、进退位；笔算竖式对齐；凑十破十用于20以内。不同范围用不同方法。100以内用笔算或口算，20以内用凑十破十。",
+      "intuition": "不同范围用不同方法。",
+      "example": "100以内用笔算或口算，20以内用凑十破十。",
+      "counterexample": "方法混用"
+    }
+  ],
+  "keyPoints": [
+    "数位和组成",
+    "口算笔算都要会",
+    "进退位细心",
+    "能用自己的话举例说明核心方法"
+  ],
+  "typicalProblems": [
+    {
+      "question": "综合：93和87谁大？",
+      "approach": "比十位$9>8$。",
+      "solution": "$93>87$。"
+    },
+    {
+      "question": "综合：$54+38=$?",
+      "approach": "竖式进位。",
+      "solution": "$54+38=92$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "方法混用",
+      "reason": "看清题目范围和方法。"
+    },
+    {
+      "mistake": "竖式格式错",
+      "reason": "复习竖式书写规范。"
+    }
+  ],
+  "formulas": [
+    "$75-30=45$",
+    "$36+47=83$"
+  ]
+}

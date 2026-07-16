@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-up-c4-s2",
+  "title": "第二节 换元积分法（困难）",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c4-s2",
+  "relatedTopics": [
+    "uni-calc-up-c4-s1",
+    "uni-calc-up-c4-s3",
+    "uni-calc-up-c4-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握第一类换元（凑微分）与第二类换元（三角代换、根式代换）积分法。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "第一类换元",
+      "definition": "$\\int f(\\varphi(x))\\varphi'(x)\\,dx=\\int f(u)\\,du$（$u=\\varphi(x)$）。",
+      "intuition": "识别被积函数为复合函数乘内函数导数。",
+      "example": "$\\int 2x\\cos(x^2)dx=\\sin(x^2)+C$。",
+      "counterexample": "凑微分方向错误导致积分变复杂。"
+    },
+    {
+      "name": "第二类换元",
+      "definition": "设 $x=\\varphi(t)$可导且$\\varphi'\\neq 0$，$\\int f(x)dx=\\int f(\\varphi(t))\\varphi'(t)\\,dt$，积分后回代 t。",
+      "intuition": "化简根式或分式。",
+      "example": "$\\sqrt{a^2-x^2}$令$x=a\\sin t$；$\\sqrt{x^2+a^2}$令$x=a\\tan t$。",
+      "counterexample": "回代 t 需用原变量表示。"
+    }
+  ],
+  "keyPoints": [
+    "凑微分：先找内函数 u，再看是否差一个常数因子",
+    "三角代换后利用 $\\sin^2+\\cos^2=1$",
+    "分式有理化有时需第二类换元"
+  ],
+  "formulas": [
+    "$\\int f(\\varphi(x))\\varphi'(x)dx=\\int f(u)du$",
+    "$x=a\\sin t\\text{ 处理 }\\sqrt{a^2-x^2}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\int x\\sqrt{1-x^2}\\,dx$。",
+      "approach": "令 $u=1-x^2，du=-2x\\,dx$。",
+      "solution": "-$\\frac13(1-x^2)^{3/2}+C$。"
+    },
+    {
+      "question": "求 $\\int\\frac{dx}{\\sqrt{1+x^2}}$。",
+      "approach": "令 $x=\\tan t$或公式$\\ln(x+\\sqrt{1+x^2})+C$。",
+      "solution": "$\\ln(x+\\sqrt{1+x^2})+C$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "第二类换元忘记乘 $\\varphi'(t)$",
+      "reason": "微分 dx 必须替换"
+    },
+    {
+      "mistake": "三角代换范围不当",
+      "reason": "需保证 x 与 t 一一对应"
+    }
+  ]
+}

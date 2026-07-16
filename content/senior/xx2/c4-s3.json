@@ -1,0 +1,60 @@
+{
+  "id": "senior-xx2-c4-s3",
+  "title": "4.3 等比数列",
+  "level": "topic",
+  "parentSection": "senior-xx2-c4-s3",
+  "relatedTopics": [
+    "senior-xx2-c4-s2",
+    "senior-xx2-c4-s4",
+    "senior-xx2-c4-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握等比数列的定义、通项公式 $a_n=a_1q^{n-1}$与前 n 项和公式，注意$q=1$与$q\\neq1$的讨论。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "等比数列",
+      "definition": "从第二项起每一项与前一项的比为常数 q（公比）；$a_n=a_1q^{n-1}$；$q\\neq1$时$S_n=\\dfrac{a_1(1-q^n)}{1-q}$。",
+      "intuition": "按比例增长或衰减。",
+      "formula": "$a_n=a_1q^{n-1}$",
+      "example": "$2,6,18,54,\\ldots$公比$q=3$。"
+    },
+    {
+      "name": "等比中项",
+      "definition": "a,G,b 成等比（$ab>0$）$\\Leftrightarrow G=\\pm\\sqrt{ab}$。",
+      "intuition": "中间项的平方等于两端之积。"
+    }
+  ],
+  "keyPoints": [
+    "等比数列 $a_n$ 关于 n 是指数型",
+    "$q=1$时$S_n=na_1$",
+    "求和公式分 $q=1$与$q\\neq1$"
+  ],
+  "formulas": [
+    "$a_n=a_1q^{n-1}$",
+    "$S_n=\\dfrac{a_1(1-q^n)}{1-q}\\ (q\\neq1)$",
+    "$a_n^2=a_{n-1}a_{n+1}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "等比数列 $a_1=3,q=2$，求$a_5$与$S_5$。",
+      "approach": "通项与求和。",
+      "solution": "$a_5=48$；$S_5=93$。"
+    },
+    {
+      "question": "等比数列 $a_1=1,q=-2$，求$S_4$。",
+      "approach": "求和公式。",
+      "solution": "$S_4=\\dfrac{1-(-2)^4}{1-(-2)}=-5$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$q=1$仍用$S_n=\\dfrac{a_1(1-q^n)}{1-q}$",
+      "reason": "分母为零，应 $S_n=na_1$。"
+    },
+    {
+      "mistake": "通项写 $a_n=a_1q^n$",
+      "reason": "应为 $a_1q^{n-1}$。"
+    }
+  ]
+}

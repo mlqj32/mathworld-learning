@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-down-c2-s3",
+  "title": "税率",
+  "level": "topic",
+  "parentSection": "primary-g6-down-c2-s3",
+  "relatedTopics": [
+    "primary-g6-down-c2-s2",
+    "primary-g6-down-c2-s4",
+    "primary-g6-down-c2-s1"
+  ],
+  "difficulty": 2,
+  "summary": "理解税率，计算应纳税额。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "税率",
+      "definition": "税率是按营业额或收入的一定比例向国家缴纳的比率，用百分数表示。应纳税额=收入×税率。税率像百分数比例。营业额10000元，税率3%，税额300元。相关公式：$\\text{税额}=\\text{收入}\\times\\text{税率}$",
+      "intuition": "税率像百分数比例。",
+      "example": "营业额10000元，税率3%，税额300元。",
+      "formula": "$\\text{税额}=\\text{收入}\\times\\text{税率}$"
+    },
+    {
+      "name": "税后收入",
+      "definition": "税后收入=收入-税额=收入×($1-$税率)。扣税后的钱。10000×($1-3$%)=9700元。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "扣税后的钱。",
+      "example": "10000×($1-3$%)=9700元。"
+    }
+  ],
+  "keyPoints": [
+    "税额=收入×税率",
+    "税率用百分数",
+    "税后=收入-税",
+    "单位统一"
+  ],
+  "typicalProblems": [
+    {
+      "question": "8000元税率5%税额？",
+      "approach": "8000×5%。",
+      "solution": "400元。"
+    },
+    {
+      "question": "50000元税后税率2%？",
+      "approach": "50000×0.98。",
+      "solution": "49000元。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "税率未化小数",
+      "reason": "5%用0.05。"
+    },
+    {
+      "mistake": "税额当税后",
+      "reason": "税后=收入-税额。"
+    }
+  ],
+  "formulas": [
+    "$\\text{税额}=\\text{收入}\\times\\text{税率}$"
+  ]
+}

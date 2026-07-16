@@ -1,0 +1,58 @@
+{
+  "id": "uni-calc-up-c1-s3",
+  "title": "第三节 函数的极限",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c1-s3",
+  "relatedTopics": [
+    "uni-calc-up-c1-s4",
+    "uni-calc-up-c1-s1",
+    "uni-calc-up-c1-s5"
+  ],
+  "difficulty": 5,
+  "summary": "用 $\\varepsilon-\\delta$语言严格定义函数极限，掌握单侧极限与极限存在的充要条件。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "函数极限（$x\\to x_0$）",
+      "definition": "若 $\\forall\\varepsilon>0, \\\\ \\exists\\delta>0$，当$0<|x-x_0|<\\delta$时$|f(x)-A| < \\varepsilon$，则$\\displaystyle\\lim_{x\\to x_0}f(x)=A$。",
+      "intuition": "在 $x_0$附近（不必取$x_0$），函数值可任意逼近 A。",
+      "example": "证明 $\\lim_{x\\to 0}x^2=0$：取$\\delta=\\sqrt\\varepsilon$。",
+      "counterexample": "$\\lim_{x\\to 0}\\sin\\frac1x$不存在。",
+      "formula": "$\\lim_{x\\to x_0}f(x)=A\\Leftrightarrow\\forall\\varepsilon>0,\\exists\\delta>0，0<|x-x_0|<\\delta\\Rightarrow|f(x)-A|<\\varepsilon$"
+    },
+    {
+      "name": "单侧极限",
+      "definition": "$\\displaystyle\\lim_{x\\to x_0^-}f(x)=A_1$，$\\displaystyle\\lim_{x\\to x_0^+}f(x)=A_2$；极限存在$\\Leftrightarrow$左右极限存在且相等。",
+      "intuition": "从左侧或右侧逼近时函数的趋势可能不同。",
+      "example": "$\\lim_{x\\to 0^+}\\ln x=-\\infty$；$\\lim_{x\\to 0}|x|/x$左右极限为$\\pm1$。",
+      "counterexample": "左右极限不等则极限不存在。"
+    }
+  ],
+  "keyPoints": [
+    "$\\varepsilon-\\delta$证明核心：由$|f(x)-A| < \\varepsilon$反推$|x-x_0| < \\delta$",
+    "极限与 $f(x_0)$ 是否定义无关",
+    "无穷远处极限用 $|x| > M$ 表述"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用定义证明 $\\displaystyle\\lim_{x\\to 2}(3x-1)=5$。",
+      "approach": "估计 $|3x-1-5| = 3|x-2|$，取$\\delta=\\varepsilon/3$。",
+      "solution": "当 $|x-2| < \\delta = \\varepsilon/3$时$|3x-6| < \\varepsilon$。"
+    },
+    {
+      "question": "讨论 $\\displaystyle\\lim_{x\\to 0}\\frac{|x|}{x}$。",
+      "approach": "分别求左右极限。",
+      "solution": "左极限 -1，右极限 1，不相等，极限不存在。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "证明时取 $\\delta$依赖 x 而非仅依赖$\\varepsilon$",
+      "reason": "应说明对任意 $\\varepsilon$存在相应$\\delta$"
+    },
+    {
+      "mistake": "认为必须 $f(x_0)$ 有定义才有极限",
+      "reason": "极限只关心趋近过程"
+    }
+  ]
+}

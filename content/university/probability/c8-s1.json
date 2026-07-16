@@ -1,0 +1,60 @@
+{
+  "id": "uni-prob-c8-s1",
+  "title": "§1 假设检验",
+  "level": "topic",
+  "parentSection": "uni-prob-c8-s1",
+  "relatedTopics": [
+    "uni-prob-c8-s2",
+    "uni-prob-c8-s3",
+    "uni-prob-c8-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握假设检验的基本思想、原假设、备择假设及拒绝域。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "假设检验",
+      "definition": "原假设 $H_0$（待否定），备择$H_1$；检验统计量，显著性水平$\\alpha$；$P\\leq\\alpha$拒绝$H_0$。",
+      "intuition": "反证法思想。",
+      "example": "$H_0$:$\\mu=\\mu_0 vs H_1:\\mu\\neq\\mu_0$。",
+      "counterexample": "小概率事件原理。"
+    },
+    {
+      "name": "拒绝域",
+      "definition": "使 $H_0$被拒绝的样本值集合；双尾/单尾由$H_1$ 决定。",
+      "intuition": "临界值划分。",
+      "example": "|$t|>t_{\\alpha/2}(n-1)$ 双尾。",
+      "counterexample": "拒绝域由 $\\alpha$控制。"
+    }
+  ],
+  "keyPoints": [
+    "$H_0$ 总是含等号",
+    "检验统计量不含未知参数（或用估计）",
+    "与置信区间对偶"
+  ],
+  "formulas": [
+    "$\\alpha=P(\\text{拒 }H_0|H_0\\text{ 真})$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "叙述检验 $H_0$:$p=0.5 vs H_1$:$p\\neq 0.5$的步骤。",
+      "approach": "建立、统计量、拒绝域、结论。",
+      "solution": "二项或正态近似，双尾。"
+    },
+    {
+      "question": "显著性水平 $\\alpha=0.05$含义？",
+      "approach": "犯第一类错误概率上限。",
+      "solution": "真 $H_0$时错误拒绝概率$\\leq 0.05$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$H_0$ 设为想证的命题",
+      "reason": "应设想否定的"
+    },
+    {
+      "mistake": "接受 $H_0$等于证明$H_0$",
+      "reason": "只是不拒绝"
+    }
+  ]
+}

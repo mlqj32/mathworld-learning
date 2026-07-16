@@ -1,0 +1,57 @@
+{
+  "id": "primary-g1-down-c6-s2",
+  "title": "求总数",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c6-s2",
+  "relatedTopics": [
+    "primary-g1-down-c6-s1",
+    "primary-g1-down-c6-s3"
+  ],
+  "difficulty": 1,
+  "summary": "解决“求总数”类应用题：把两个部分的数量合并，正确列加法算式计算。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "求总数",
+      "definition": "已知两部分的数量，求合起来一共多少，列加法算式。两部分合并成一个整体。男生24人，女生26人，一共多少人？$24+26=50$（人）。相关公式：$28+35=63$",
+      "intuition": "两部分合并成一个整体。",
+      "example": "男生24人，女生26人，一共多少人？$24+26=50$（人）。",
+      "formula": "$28+35=63$"
+    },
+    {
+      "name": "关键词",
+      "definition": "“一共”“合起来”“共有”“总共”等提示用加法。合并、增加想加法。上午卖35个，下午卖42个，一天共卖77个。",
+      "intuition": "合并、增加想加法。",
+      "example": "上午卖35个，下午卖42个，一天共卖77个。",
+      "counterexample": "求总数用减法"
+    }
+  ],
+  "keyPoints": [
+    "求总数用加法",
+    "两部分相加",
+    "注意进位",
+    "会检查计算结果并用逆运算验算"
+  ],
+  "typicalProblems": [
+    {
+      "question": "小红有28颗糖，小明有35颗，两人一共几颗？",
+      "approach": "$28+35=63$。",
+      "solution": "$28+35=63$（颗）"
+    },
+    {
+      "question": "一筐有45个，又放进38个，现在几个？",
+      "approach": "$45+38=83$。",
+      "solution": "$45+38=83$（个）"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "求总数用减法",
+      "reason": "合并应该变多，用加法。"
+    },
+    {
+      "mistake": "漏加一部分",
+      "reason": "两部分都要加进去。"
+    }
+  ]
+}

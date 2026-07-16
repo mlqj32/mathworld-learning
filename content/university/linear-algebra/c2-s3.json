@@ -1,0 +1,63 @@
+{
+  "id": "uni-la-c2-s3",
+  "title": "§3 逆矩阵（困难）",
+  "level": "topic",
+  "parentSection": "uni-la-c2-s3",
+  "relatedTopics": [
+    "uni-la-c2-s2",
+    "uni-la-c2-s4",
+    "uni-la-c2-s1"
+  ],
+  "difficulty": 5,
+  "summary": "掌握逆矩阵定义、性质及用伴随矩阵、初等变换求逆。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "逆矩阵",
+      "definition": "若 $AB=BA=E$，则$B=A^{-1}$存在；A 可逆$\\Leftrightarrow |A|\\neq 0$。",
+      "intuition": "方阵的\"倒数\"。",
+      "example": "$\\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}$^{-1}=$\\begin{pmatrix}1/2&0\\\\0&1/3\\end{pmatrix}$。",
+      "counterexample": "非方阵无逆矩阵。",
+      "formula": "$AA^{-1}=A^{-1}A=E$"
+    },
+    {
+      "name": "伴随求逆",
+      "definition": "$A^{-1}=\\frac1{|A|}A^*，A^*$ 为伴随（代数余子式转置）。",
+      "intuition": "二阶公式直接。",
+      "example": "三阶以上计算量大。",
+      "counterexample": "|$A|=0$ 不可逆。",
+      "formula": "$A^{-1}=\\frac1{|A|}A^*$"
+    }
+  ],
+  "keyPoints": [
+    "$(AB)^{-1}=B^{-1}A^{-1}$",
+    "初等行变换 $(A|E)\\to(E|A^{-1})$",
+    "可逆等价于满秩（方阵）"
+  ],
+  "formulas": [
+    "$A^{-1}=\\frac1{|A|}A^*$",
+    "$(AB)^{-1}=B^{-1}A^{-1}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}$的逆。",
+      "approach": "二阶公式或伴随。",
+      "solution": "$A^{-1}=\\begin{pmatrix}-2&1\\\\3/2&-1/2\\end{pmatrix}$。"
+    },
+    {
+      "question": "判断 $A=\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$是否可逆。",
+      "approach": "|$A|=0$。",
+      "solution": "不可逆。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "不可逆矩阵求逆",
+      "reason": "先判 |$A|\\neq 0$"
+    },
+    {
+      "mistake": "$(A+B)^{-1}=A^{-1}+B^{-1}$",
+      "reason": "一般不成立"
+    }
+  ]
+}

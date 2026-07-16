@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-down-c7-s2",
+  "title": "平移",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c7-s2",
+  "relatedTopics": [
+    "primary-g4-down-c7-s1",
+    "primary-g4-down-c6-s1",
+    "primary-g4-down-c6-s2"
+  ],
+  "difficulty": 2,
+  "summary": "认识图形平移，能在方格纸上平移图形。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "平移特征",
+      "definition": "图形沿直线移动叫平移。平移不改变图形的形状、大小和方向，只改变位置。各点移动距离相等、方向相同。整体滑过去，形状不变。把三角形向右平移3格。",
+      "intuition": "整体滑过去，形状不变。",
+      "example": "把三角形向右平移3格。"
+    },
+    {
+      "name": "平移方法",
+      "definition": "在方格纸上确定平移方向和格数，先平移关键点再连线。或数对应点移动的列数和行数。数格子定距离。向左平移2格：每点列数减2。",
+      "intuition": "数格子定距离。",
+      "example": "向左平移2格：每点列数减2。"
+    }
+  ],
+  "keyPoints": [
+    "平移不改变形状大小",
+    "方向距离要说明",
+    "对应点移动相同",
+    "方格纸数格"
+  ],
+  "typicalProblems": [
+    {
+      "question": "平移后图形面积变吗？",
+      "approach": "看形状大小。",
+      "solution": "不变。"
+    },
+    {
+      "question": "向右平移5格怎么移？",
+      "approach": "每点列+5。",
+      "solution": "各点列数加5。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "平移改变方向",
+      "reason": "方向不变。"
+    },
+    {
+      "mistake": "各点移动距离不同",
+      "reason": "平移距离相等。"
+    }
+  ]
+}

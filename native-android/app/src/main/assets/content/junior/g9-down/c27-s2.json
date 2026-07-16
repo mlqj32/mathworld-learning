@@ -1,0 +1,63 @@
+{
+  "id": "junior-g9-down-c27-s2",
+  "title": "27.2 相似三角形（极难）",
+  "level": "topic",
+  "parentSection": "junior-g9-down-c27-s2",
+  "relatedTopics": [
+    "junior-g9-down-c27-s1",
+    "junior-g9-down-c27-s3"
+  ],
+  "difficulty": 3,
+  "summary": "掌握相似三角形的判定方法（平行线、两角、两边成比例且夹角、三边成比例），并运用相似求边长和证明线段关系。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "相似三角形判定",
+      "definition": "① 两角对应相等；② 两边成比例且夹角相等；③ 三边成比例；④ 平行于三角形一边的直线截其他两边（或延长线）所构成的三角形与原三角形相似。",
+      "intuition": "角相等决定“形状”，边成比例决定“大小缩放一致”。",
+      "formula": "$\\angle A=\\angle A'，\\angle B=\\angle B'\\ \\Rightarrow\\ \\triangle ABC\\sim\\triangle A'B'C'$",
+      "example": "DE∥BC 则 $\\triangle ADE\\sim\\triangle ABC$。",
+      "counterexample": "两边成比例但夹角不对应相等（SSA）不能判定相似。"
+    },
+    {
+      "name": "相似三角形的性质",
+      "definition": "相似三角形对应边成比例、对应角相等；对应高、中线、角平分线之比等于相似比。",
+      "intuition": "相似三角形中所有“对应线段”都按同一比例缩放。",
+      "formula": "$\\dfrac{DE}{BC}=\\dfrac{AD}{AB}=\\dfrac{AE}{AC}$",
+      "example": "已知 $\\triangle ABC\\sim\\triangle DEF，相似比 1:2，AB=3$，则$DE=6$。",
+      "counterexample": "非对应边之比不等于相似比，如 AB 与 EF 可能不对应。"
+    }
+  ],
+  "keyPoints": [
+    "AA 判定最常用",
+    "平行线截三角形得相似",
+    "相似比=对应边之比",
+    "利用相似列比例式求未知边"
+  ],
+  "formulas": [
+    "$\\dfrac{a'}{a}=\\dfrac{b'}{b}=\\dfrac{c'}{c}$",
+    "$DE\\parallel BC\\Rightarrow\\triangle ADE\\sim\\triangle ABC$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "在 $\\triangle ABC$中，DE∥BC，AD=2，DB=3，AE=4$，求 EC。",
+      "approach": "平行得相似，列比例式。",
+      "solution": "$\\dfrac{AD}{AB}=\\dfrac{AE}{AC}$，$\\dfrac{2}{5}=\\dfrac{4}{4+EC}$，$EC=6$。"
+    },
+    {
+      "question": "证明：直角三角形斜边上的高把原三角形分成两个与原三角形相似的三角形。",
+      "approach": "用 AA：公共角与互余关系。",
+      "solution": "两小三角形各与原三角形有两角对应相等，故相似。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "SSA 误判相似",
+      "reason": "两边成比例且夹角相等才成立，角必须是夹角。"
+    },
+    {
+      "mistake": "比例式对应边写错",
+      "reason": "必须写同名对应边，如 $\\dfrac{AD}{AB}=\\dfrac{AE}{AC}$。"
+    }
+  ]
+}

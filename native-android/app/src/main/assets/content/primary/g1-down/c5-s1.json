@@ -1,0 +1,61 @@
+{
+  "id": "primary-g1-down-c5-s1",
+  "title": "笔算加法",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c5-s1",
+  "relatedTopics": [
+    "primary-g1-down-c5-s2",
+    "primary-g1-down-c5-s3"
+  ],
+  "difficulty": 1,
+  "summary": "学习100以内两位数加两位数（不进位）的竖式计算，相同数位对齐。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "竖式写法",
+      "definition": "竖式计算时，个位对个位，十位对十位，从个位算起。像排队，相同数位站一列。$32+45$：个位$2+5=7$，十位$3+4=7$，得77。相关公式：$\\begin{array}{r}32 \\\\ +45\\\\\\hline77\\end{array}$",
+      "intuition": "像排队，相同数位站一列。",
+      "example": "$32+45$：个位$2+5=7$，十位$3+4=7$，得77。",
+      "formula": "$\\begin{array}{r}32\\\\+45\\\\\\hline77\\end{array}$"
+    },
+    {
+      "name": "不进位加法",
+      "definition": "各位相加都不满十，直接相加，如$54+23=77$。个位加个位，十位加十位，互不影响。$61+27=88$。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "个位加个位，十位加十位，互不影响。",
+      "example": "$61+27=88$。",
+      "counterexample": "数位没对齐"
+    }
+  ],
+  "keyPoints": [
+    "相同数位对齐",
+    "从个位算起",
+    "不进位直接加",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用竖式计算36+52。",
+      "approach": "个位$6+2=8$，十位$3+5=8$。",
+      "solution": "$36+52=88$。"
+    },
+    {
+      "question": "$25+34=?$",
+      "approach": "竖式对齐计算。",
+      "solution": "$25+34=59$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "数位没对齐",
+      "reason": "个位必须对个位，十位对十位。"
+    },
+    {
+      "mistake": "从十位算起",
+      "reason": "必须从个位开始。"
+    }
+  ],
+  "formulas": [
+    "$43+25=68$",
+    "$71+18=89$"
+  ]
+}

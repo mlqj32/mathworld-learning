@@ -1,0 +1,60 @@
+{
+  "id": "uni-calc-down-c9-s9",
+  "title": "第九节 二元函数的泰勒公式",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c9-s9",
+  "relatedTopics": [
+    "uni-calc-down-c9-s8",
+    "uni-calc-down-c9-s10",
+    "uni-calc-down-c9-s7"
+  ],
+  "difficulty": 4,
+  "summary": "掌握二元函数的泰勒公式（二阶展开）及应用。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "二元泰勒",
+      "definition": "$f(x_0+\\Delta x,y_0+\\Delta y)\\approx f+f_x\\Delta x+f_y\\Delta y+\\frac12(f_{xx}\\Delta x^2+2f_{xy}\\Delta x\\Delta y+f_{yy}\\Delta y^2)$。",
+      "intuition": "二阶多项式逼近。",
+      "example": "近似 f(1.1,1.1) 当 $f=x^2+y^2$ 在 (1,1)。",
+      "counterexample": "需二阶偏导连续。"
+    },
+    {
+      "name": "极值判别联系",
+      "definition": "上式二次型即 Hessian；正定极小，负定极大，不定 saddle。",
+      "intuition": "泰勒展开与极值判别一致。",
+      "example": "$f_{xx}=2,f_{yy}=2,f_{xy}=0$ 正定。",
+      "counterexample": "展开阶数与问题匹配。"
+    }
+  ],
+  "keyPoints": [
+    "全增量 $\\Delta f$与全微分 dz 之差为二阶无穷小",
+    "用于近似计算",
+    "证明极值充分条件"
+  ],
+  "formulas": [
+    "$\\Delta f\\approx f_x\\Delta x+f_y\\Delta y+\\frac12\\Delta^T H\\Delta$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用泰勒近似 $e^x\\cos y$在 (0,0) 到二阶。",
+      "approach": "求各阶偏导。",
+      "solution": "$1+x+\\frac{x^2}{2}-\\frac{y^2}{2}+\\cdots$。"
+    },
+    {
+      "question": "用 Hessian 判断 $f=x^2-xy+y^2$ 在 (0,0)。",
+      "approach": "$A=2,B=-1,C=2$，$\\Delta=3>0,A>0$。",
+      "solution": "极小值点。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "二元泰勒漏 $2f_{xy}\\Delta x\\Delta y$因子",
+      "reason": "混合项系数为2"
+    },
+    {
+      "mistake": "仅用一阶近似判极值",
+      "reason": "需二阶项"
+    }
+  ]
+}

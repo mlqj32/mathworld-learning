@@ -1,0 +1,56 @@
+{
+  "id": "primary-g5-up-c1-s1",
+  "title": "小数乘整数",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c1-s1",
+  "relatedTopics": [
+    "primary-g5-up-c1-s2",
+    "primary-g5-up-c1-s3",
+    "primary-g5-up-c1-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握小数乘整数的算理与算法。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "算理",
+      "definition": "小数乘整数可看作几个相同小数相加，或把小数看作整数再调整小数点。3.5×$4=3.5+3.5+3.5+3.5=14.0$。",
+      "intuition": "与分数乘整数类似。",
+      "example": "0.8×$5=4.0$。"
+    },
+    {
+      "name": "竖式计算",
+      "definition": "按整数乘法竖式计算，因数有几位小数，积就有几位小数（末尾0可去掉）。竖式对齐末位即可。2.5×$6=15.0=15$。",
+      "intuition": "竖式对齐末位即可。",
+      "example": "2.5×$6=15.0=15$。"
+    }
+  ],
+  "keyPoints": [
+    "理解小数乘整数意义",
+    "竖式按整数算再定点",
+    "末尾0可去掉",
+    "会验算"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$3.6×5=?$",
+      "approach": "36×$5=180$。",
+      "solution": "$18.0=18$。"
+    },
+    {
+      "question": "$0.125×8=?$",
+      "approach": "125×$8=1000$。",
+      "solution": "$1.0=1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忘记点小数点",
+      "reason": "看因数小数位。"
+    },
+    {
+      "mistake": "整数部分对齐错",
+      "reason": "末位对齐。"
+    }
+  ]
+}

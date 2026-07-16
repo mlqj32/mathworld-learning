@@ -1,0 +1,63 @@
+{
+  "id": "junior-g8-up-c16-s2",
+  "title": "16.2 整式的乘法",
+  "level": "topic",
+  "parentSection": "junior-g8-up-c16-s2",
+  "relatedTopics": [
+    "junior-g8-up-c16-s1",
+    "junior-g8-up-c16-s3"
+  ],
+  "difficulty": 3,
+  "summary": "掌握单项式乘除、多项式乘多项式及单项式乘多项式的运算法则，熟练运用分配律与合并同类项。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "单项式乘法",
+      "definition": "单项式相乘，把它们的系数、同底数幂分别相乘，只在一个因式里含有的字母连同指数作为积的因式。",
+      "intuition": "系数乘系数，相同字母的指数相加——像合并同类“资源”。",
+      "formula": "$(ax^m)(bx^n)=abx^{m+n}$",
+      "example": "$3x^2$·$(-2x^3y)=-6x^5y$。",
+      "counterexample": "$x^2$·$x^3≠x^5+x^2$，不是加法。"
+    },
+    {
+      "name": "多项式乘法",
+      "definition": "多项式乘多项式，用一个多项式的每一项乘另一个多项式的每一项，再把所得的积相加；单项式乘多项式，用单项式乘多项式的每一项。",
+      "intuition": "“每一项都要乘到”——像网格交叉相乘，再用分配律展开。",
+      "formula": "$(a+b)(c+d)=ac+ad+bc+bd$",
+      "example": "($2x+3)(x$−$1)=2x^2$−$2x+3x$−$3=2x^2+x$−3。",
+      "counterexample": "$(a+b)^2≠a^2+b^2$，漏了中间项 2ab。"
+    }
+  ],
+  "keyPoints": [
+    "多项式乘法用分配律，注意符号",
+    "结果要合并同类项，按降幂排列",
+    "单项式除以单项式：系数相除，指数相减",
+    "乘方运算优先于乘法"
+  ],
+  "formulas": [
+    "$(a+b)(c+d)=ac+ad+bc+bd$",
+    "$a(b+c)=ab+ac$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 $(3a^2b)(-2ab^3)$。",
+      "approach": "系数相乘，同底数幂指数相加。",
+      "solution": "−$6a^3b^4$。"
+    },
+    {
+      "question": "计算 $(x+2)(x^2$−x+1) 并化简。",
+      "approach": "用分配律逐项相乘，再合并同类项。",
+      "solution": "$x^3$−$x^2+x+2x^2$−$2x+2=x^3+x^2$−x+2。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "多项式相乘漏项",
+      "reason": "m 项乘 n 项应得 mn 项（合并前），需逐项检查。"
+    },
+    {
+      "mistake": "符号错误",
+      "reason": "负号要分给每一项，如 −(x−$2)=$−x+2。"
+    }
+  ]
+}

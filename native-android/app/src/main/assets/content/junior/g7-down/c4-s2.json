@@ -1,0 +1,62 @@
+{
+  "id": "junior-g7-down-c4-s2",
+  "title": "10.2 消元——解二元一次方程组",
+  "level": "topic",
+  "parentSection": "junior-g7-down-c4-s2",
+  "relatedTopics": [
+    "junior-g7-down-c4-s1",
+    "junior-g7-down-c4-s3",
+    "junior-g7-down-c4-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握代入消元法与加减消元法，能解二元一次方程组，并根据系数特点选择合适方法。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "代入消元法",
+      "definition": "从一个方程中用一个未知数表示另一个未知数，代入另一个方程，消去一个未知数。",
+      "intuition": "先“用一个字母换另一个”，把两个未知数的问题变成一个。",
+      "formula": "$\\begin{cases} y=2x\\\\ x+y=9 \\end{cases} \\Rightarrow x+2x=9$",
+      "example": "由 $y=2x$代入$x+y=9$，得$x+2x=9$，x=3$，y=6$。"
+    },
+    {
+      "name": "加减消元法",
+      "definition": "将两个方程适当变形后相加或相减，消去一个未知数。",
+      "intuition": "像天平两边同加同减，把相同未知数“抵消”掉。",
+      "formula": "$\\begin{cases} 2x+3y=8\\\\ 2x-y=4 \\end{cases} \\Rightarrow 4y=4$",
+      "example": "两式相减：$(2x+3y)-(2x-y)=8-4$，得$4y=4$，y=1$，再代回求 x。",
+      "counterexample": "系数不同时不能直接相减，须先乘系数使某未知数系数相同或相反。"
+    }
+  ],
+  "keyPoints": [
+    "消元目标：化二元为一元",
+    "代入法适合某未知数系数为 1 或 -1",
+    "加减法适合某未知数系数相同或成倍数",
+    "求出一个未知数后代回求另一个，最后检验"
+  ],
+  "formulas": [
+    "$\\begin{cases} ax+by=c\\\\ dx+ey=f \\end{cases}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "解方程组 $\\begin{cases} x+y=7 \\\\ x-y=3 \\end{cases}$。",
+      "approach": "两式相加消 y。",
+      "solution": "相加得 $2x=10$，x=5$；代入得$y=2$。解为 (5,2)。"
+    },
+    {
+      "question": "解 $\\begin{cases} 2x+3y=12 \\\\ 3x+2y=13 \\end{cases}$。",
+      "approach": "加减消元，先使 x 或 y 系数相同。",
+      "solution": "①×$3-$②×2 消 x，得$5y=10$，y=2$；代入 ① 得$x=3$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "两式相减时符号出错",
+      "reason": "减去整式时括号内各项要变号，如 -$(a-b)=-a+b$。"
+    },
+    {
+      "mistake": "只求一个未知数就停笔",
+      "reason": "二元方程组解是有序数对，需求出 x 和 y。"
+    }
+  ]
+}

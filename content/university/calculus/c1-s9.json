@@ -1,0 +1,57 @@
+{
+  "id": "uni-calc-up-c1-s9",
+  "title": "第九节 连续函数的运算与初等函数的连续性",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c1-s9",
+  "relatedTopics": [
+    "uni-calc-up-c1-s8",
+    "uni-calc-up-c1-s10",
+    "uni-calc-up-c1-s7"
+  ],
+  "difficulty": 4,
+  "summary": "连续函数的和、差、积、商（分母非零）仍连续；初等函数在其定义域内连续。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "连续函数运算",
+      "definition": "若 f,g 在 $x_0$连续，则$f\\pm g$、fg、$f/g$（$g(x_0)\\neq 0$）在$x_0$ 连续；$f\\circ g$在$g(x_0)$连续且$g(x_0)$ 在 f 定义域内时连续。",
+      "intuition": "连续类对四则与复合封闭。",
+      "example": "$\\sin x+\\ln(1+x^2)$在$(-1,+\\infty)$连续。",
+      "counterexample": "复合时内层值域必须落在外层定义域。"
+    },
+    {
+      "name": "初等函数连续性",
+      "definition": "由基本初等函数经有限次四则与复合得到的函数，在其定义域内连续。",
+      "intuition": "不必逐点证明，只需找定义域。",
+      "example": "$\\tan x$在$x\\neq\\pi/2+k\\pi$处连续。",
+      "counterexample": "分段拼接处需单独验证。"
+    }
+  ],
+  "keyPoints": [
+    "先确定定义域再谈连续",
+    "复合函数连续：内外层均连续",
+    "有理函数在分母非零点连续"
+  ],
+  "typicalProblems": [
+    {
+      "question": "讨论 $f(x)=\\frac{\\sin x}{x}$在$x=0$ 补充定义后的连续性。",
+      "approach": "定义 $f(0)=1$，用重要极限。",
+      "solution": "$\\lim_{x\\to 0}f(x)=1=f(0)$，连续。"
+    },
+    {
+      "question": "求 $\\ln(\\sin x)$的连续区间。",
+      "approach": "需 $\\sin x>0$。",
+      "solution": "$(2k\\pi,(2k+1)\\pi)$，$k\\in\\mathbb{Z}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忽略复合内层值域",
+      "reason": "如 $\\ln(u)$需$u>0$"
+    },
+    {
+      "mistake": "认为初等函数处处连续",
+      "reason": "只在定义域内"
+    }
+  ]
+}

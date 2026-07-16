@@ -1,0 +1,59 @@
+{
+  "id": "senior-bx1-c5-s7",
+  "title": "5.7 三角函数的应用",
+  "level": "topic",
+  "parentSection": "senior-bx1-c5-s7",
+  "relatedTopics": [
+    "senior-bx1-c5-s6",
+    "senior-bx1-c5-s5",
+    "senior-bx1-c5-s4"
+  ],
+  "difficulty": 3,
+  "summary": "运用三角函数模型描述周期现象（简谐振动、潮汐、交流电等），会建立函数关系并解决实际问题。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "三角函数模型",
+      "definition": "周期现象常用 $y=A\\sin(\\omega t+\\varphi)+B$或余弦型描述，t 为时间，T=$\\dfrac{2\\pi}{\\omega}$为周期。",
+      "intuition": "来回重复的现象——季节、波浪、心跳——背后常有正弦波。",
+      "example": "简谐振动位移 $x=A\\sin(\\omega t+\\varphi)$，A 为振幅，$\\omega$为角频率。"
+    },
+    {
+      "name": "建模步骤",
+      "definition": "读题找周期、振幅、初相、平衡位置，写出 $y=A\\sin(\\omega x+\\varphi)+B$，利用条件求参数。",
+      "intuition": "先抓“最大值、最小值、周期、起点”四个量。"
+    }
+  ],
+  "keyPoints": [
+    "周期 T 与角频率 $\\omega$：$\\omega=\\dfrac{2\\pi}{T}$",
+    "平衡位置 $B=\\dfrac{y_{\\max}+y_{\\min}}{2}$",
+    "振幅 $A=\\dfrac{y_{\\max}-y_{\\min}}{2}$"
+  ],
+  "formulas": [
+    "$y=A\\sin(\\omega t+\\varphi)+B$",
+    "$T=\\dfrac{2\\pi}{\\omega}$",
+    "$A=\\dfrac{y_{\\max}-y_{\\min}}{2}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "某地区月平均气温模型 $T=15+10\\sin\\dfrac{\\pi t}{6}$（t 为月份），求最高温和周期。",
+      "approach": "读振幅与 $\\omega$。",
+      "solution": "最高 $15+10=25°$C；$T=\\dfrac{2\\pi}{\\pi/6}=12$月。"
+    },
+    {
+      "question": "弹簧振动 $y=5\\sin(4t+\\dfrac\\pi2)$的振幅与周期？",
+      "approach": "对照标准形。",
+      "solution": "振幅 5，$T=\\dfrac{2\\pi}{4}=\\dfrac\\pi2 s$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把 B 当作振幅",
+      "reason": "B 是平衡线，A 才是振幅。"
+    },
+    {
+      "mistake": "周期与频率混淆",
+      "reason": "$T=1/f$，$\\omega=2\\pi f$。"
+    }
+  ]
+}

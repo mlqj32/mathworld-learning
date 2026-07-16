@@ -1,0 +1,61 @@
+{
+  "id": "uni-prob-c8-s3",
+  "title": "§3 正态总体参数的假设检验（极难）",
+  "level": "topic",
+  "parentSection": "uni-prob-c8-s3",
+  "relatedTopics": [
+    "uni-prob-c8-s2",
+    "uni-prob-c8-s4",
+    "uni-prob-c8-s1"
+  ],
+  "difficulty": 5,
+  "summary": "掌握正态总体均值、方差的假设检验（u 检验、t 检验、$\\chi^2$检验、F 检验）。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "t 检验",
+      "definition": "$H_0$:$\\mu=\\mu_0$，$\\sigma^2$未知：$t=\\frac{\\bar X-\\mu_0}{S/\\sqrt n}\\sim t(n-1)$。",
+      "intuition": "单样本均值。",
+      "example": "双尾 |$t|>t_{\\alpha/2}$。",
+      "counterexample": "$\\sigma^2$已知用 u 检验。"
+    },
+    {
+      "name": "$\\chi^2$与 F",
+      "definition": "$H_0$:$\\sigma^2=\\sigma_0^2$：$\\chi^2=\\frac{(n-1)S^2}{\\sigma_0^2}$；两总体方差比$F=S_1^2/S_2^2\\sim F(n_1-1,n_2-1)$。",
+      "intuition": "方差检验。",
+      "example": "方差齐性检验。",
+      "counterexample": "需正态总体。"
+    }
+  ],
+  "keyPoints": [
+    "检验条件：正态、独立",
+    "配对 t 用差值",
+    "两样本 t 需方差齐或 Welch"
+  ],
+  "formulas": [
+    "$t=\\frac{\\bar X-\\mu_0}{S/\\sqrt n}$",
+    "$\\chi^2=\\frac{(n-1)S^2}{\\sigma_0^2}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$n=25, \\\\ \\bar x=10.5, \\\\ s=2, \\\\ H_0$:$\\mu=10$，$\\alpha=0.05$双尾检验。",
+      "approach": "$t=0.5/(2/5)=1.25$。",
+      "solution": "|$t|<t_{0.025}(24)=2.064$，不拒绝$H_0$。"
+    },
+    {
+      "question": "$H_0$:$\\sigma^2=4$，$n=16, \\\\ s^2=6$，$\\alpha=0.05$检验。",
+      "approach": "$\\chi^2=15\\cdot 6/4=22.5$。",
+      "solution": "与 $\\chi^2_{0.025}(15),\\chi^2_{0.975}(15)$比较。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$\\sigma$未知用 u 检验",
+      "reason": "应用 t"
+    },
+    {
+      "mistake": "两样本 t 忽略方差齐性",
+      "reason": "先 F 检验或 Welch"
+    }
+  ]
+}

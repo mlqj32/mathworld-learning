@@ -1,0 +1,254 @@
+@import './design-tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  body {
+    @apply bg-surface text-ink font-serif antialiased;
+    line-height: var(--line-height-body);
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  #root {
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-accent) 25%, transparent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .page-enter {
+    animation: pageEnter var(--transition-page) ease forwards;
+  }
+
+  @keyframes pageEnter {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .katex-display {
+    @apply my-4 overflow-x-auto text-center;
+  }
+
+  .reader-prose h2 {
+    @apply text-xl font-semibold text-accent mt-8 mb-4;
+    line-height: var(--line-height-heading);
+  }
+
+  .reader-prose h3 {
+    @apply text-lg font-medium text-accent mt-6 mb-3;
+  }
+
+  .reader-prose p {
+    @apply mb-4 text-ink;
+  }
+
+  .reader-prose blockquote {
+    @apply border-l-4 pl-4 my-4 italic text-muted;
+    border-color: var(--color-gold);
+  }
+
+  .reader-prose ul {
+    @apply list-disc pl-6 mb-4 space-y-1;
+  }
+
+  .reader-prose ol {
+    @apply list-decimal pl-6 mb-4 space-y-1;
+  }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+/* ── 目录树层级样式 ── */
+.toc-root,
+.toc-nested {
+  @apply select-none;
+}
+
+.toc-toggle {
+  @apply p-1 rounded hover:bg-card-hover text-muted shrink-0;
+}
+
+.toc-toggle--segment {
+  @apply text-accent;
+}
+
+.toc-segment-block {
+  @apply rounded-lg border border-border overflow-hidden;
+  background: color-mix(in srgb, var(--color-highlight) 40%, var(--color-surface));
+}
+
+.toc-segment-btn {
+  @apply flex w-full items-start gap-2 py-2.5 px-3 font-sans text-sm font-bold text-accent transition-colors text-left cursor-pointer;
+}
+
+.toc-segment-btn:hover {
+  @apply bg-card-hover;
+}
+
+.toc-segment-btn--active {
+  @apply bg-card shadow-elevated;
+  box-shadow: inset 4px 0 0 var(--color-accent), var(--shadow-card);
+}
+
+.toc-segment-body {
+  @apply px-2 pb-2 pt-1 space-y-1;
+  border-top: 1px solid color-mix(in srgb, var(--color-border) 60%, transparent);
+}
+
+.toc-grade-btn {
+  @apply flex w-full items-start gap-2 py-1.5 px-2 font-sans text-sm font-semibold text-ink rounded-md transition-colors min-w-0 text-left cursor-pointer;
+}
+
+.toc-grade-btn:hover {
+  @apply text-accent bg-card-hover;
+}
+
+.toc-grade-btn--active {
+  @apply text-accent font-bold shadow-card;
+  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-highlight));
+  box-shadow: inset 3px 0 0 var(--color-accent);
+}
+
+.toc-grade-badge {
+  @apply shrink-0 px-1.5 py-0.5 rounded text-[10px] font-bold text-accent leading-none;
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+}
+
+.toc-grade-body {
+  @apply ml-3 pl-2 border-l-2 space-y-1 mt-0.5;
+  border-left-color: color-mix(in srgb, var(--color-border) 70%, transparent);
+}
+
+.toc-chapter {
+  @apply mt-2 first:mt-1;
+}
+
+.toc-chapter-btn {
+  @apply flex w-full items-start gap-2 py-1.5 px-2 font-sans text-[11px] font-semibold text-muted rounded border text-left cursor-pointer transition-colors;
+  background: color-mix(in srgb, var(--color-surface) 80%, var(--color-card));
+  border-color: color-mix(in srgb, var(--color-border) 50%, transparent);
+}
+
+.toc-chapter-btn:hover {
+  @apply text-accent bg-card-hover;
+}
+
+.toc-chapter-btn:disabled {
+  @apply cursor-default opacity-70;
+}
+
+.toc-nested {
+  @apply space-y-0.5;
+}
+
+.toc-section {
+  @apply pl-1;
+}
+
+.toc-section-link {
+  @apply flex items-start gap-2.5 py-2 px-2.5 rounded-md text-[13px] text-muted transition-all select-none cursor-pointer border border-transparent;
+}
+
+.toc-section-link:hover {
+  @apply text-ink bg-card-hover;
+}
+
+.toc-section-link--active {
+  @apply text-accent font-semibold shadow-card;
+  background: color-mix(in srgb, var(--color-accent) 14%, var(--color-highlight));
+  border-color: color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
+  box-shadow: inset 3px 0 0 var(--color-accent);
+}
+
+.toc-section-link--done:not(.toc-section-link--active) {
+  @apply text-ink;
+}
+
+.toc-section-dot {
+  @apply w-1.5 h-1.5 rounded-full shrink-0 bg-border transition-colors mt-1.5;
+}
+
+.toc-section-dot--done {
+  background: color-mix(in srgb, var(--color-accent) 55%, var(--color-border));
+}
+
+.toc-section-dot--active {
+  @apply w-2 h-2 bg-accent mt-1;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-accent) 25%, transparent);
+}
+
+.toc-title-wrap {
+  @apply flex flex-wrap items-center gap-x-1.5 gap-y-1 min-w-0 flex-1;
+}
+
+.toc-title-text {
+  @apply leading-snug break-words;
+  word-break: break-word;
+}
+
+.toc-title-text--compact {
+  @apply text-[11px] leading-tight;
+}
+
+.toc-diff-tag {
+  @apply shrink-0 px-1.5 py-0.5 rounded text-[10px] font-bold leading-none font-sans;
+}
+
+.toc-diff-tag--hard {
+  color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 12%, var(--color-surface));
+  border: 1px solid color-mix(in srgb, var(--color-accent) 25%, var(--color-border));
+}
+
+.toc-diff-tag--extreme {
+  color: #9a3412;
+  background: color-mix(in srgb, #ea580c 12%, var(--color-surface));
+  border: 1px solid color-mix(in srgb, #ea580c 30%, var(--color-border));
+}
+
+[data-theme="dark"] .toc-diff-tag--extreme {
+  color: #fdba74;
+  background: color-mix(in srgb, #ea580c 20%, var(--color-card));
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted);
+}

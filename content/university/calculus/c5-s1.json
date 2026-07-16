@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-up-c5-s1",
+  "title": "第一节 定积分的概念",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c5-s1",
+  "relatedTopics": [
+    "uni-calc-up-c5-s2",
+    "uni-calc-up-c5-s3",
+    "uni-calc-up-c5-s4"
+  ],
+  "difficulty": 4,
+  "summary": "理解定积分的黎曼和定义、可积条件及几何意义（曲边梯形面积）。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "定积分定义",
+      "definition": "设 f 在 [a,b] 上有界，分割 [a,b]，取 $\\xi_i$，黎曼和$S=\\sum f(\\xi_i)\\Delta x_i$；若$\\lim S$存在且与分割、取点无关，则 f 可积，记$\\int_a^b f(x)dx$。",
+      "intuition": "无限细分下曲边梯形面积的极限。",
+      "example": "$\\int_0^1 x\\,dx=\\frac12$。",
+      "counterexample": "无界函数在有限区间可能不可积。",
+      "formula": "$\\int_a^b f(x)dx=\\lim\\sum f(\\xi_i)\\Delta x_i$"
+    },
+    {
+      "name": "可积充分条件",
+      "definition": "连续函数可积；单调函数可积；有限个间断点的有界函数可积。",
+      "intuition": "常见函数在闭区间上可积。",
+      "example": "|x| 在 [-1,1] 可积。",
+      "counterexample": "无穷间断如 $1/x$ 在含 0 区间不可积。"
+    }
+  ],
+  "keyPoints": [
+    "定积分是数，与变量字母无关",
+    "线性性、区间可加性",
+    "几何意义：代数和面积"
+  ],
+  "formulas": [
+    "$\\int_a^b f(x)dx=\\lim\\sum f(\\xi_i)\\Delta x_i$",
+    "$S=\\int_a^b|f(x)|dx\\text{ 为面积}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用定义求 $\\int_0^1 x\\,dx（$等距分割）。",
+      "approach": "取 $\\xi_i=\\frac i n$，$S=\\sum\\frac i{n^2}=\\frac{n(n+1)}{2n^2}\\to\\frac12$。",
+      "solution": "$\\int_0^1 x\\,dx=\\frac12$。"
+    },
+    {
+      "question": "说明 $f(x)=\\begin{cases}1,&x\\in\\mathbb{Q} \\\\ 0,&x\\notin\\mathbb{Q}\\end{cases}$在 [0,1] 不可积。",
+      "approach": "不同取点黎曼和极限不同。",
+      "solution": "上、下和不相等，不可积。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为所有有界函数可积",
+      "reason": "狄利克雷函数反例"
+    },
+    {
+      "mistake": "定积分与不定积分混淆",
+      "reason": "定积分是数值"
+    }
+  ]
+}

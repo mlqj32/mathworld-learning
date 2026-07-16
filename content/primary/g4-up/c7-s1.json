@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-up-c7-s1",
+  "title": "条形统计图",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c7-s1",
+  "relatedTopics": [
+    "primary-g4-up-c6-s1",
+    "primary-g4-up-c6-s2",
+    "primary-g4-up-c6-s3"
+  ],
+  "difficulty": 2,
+  "summary": "认识条形统计图，读取和整理数据。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "条形统计图",
+      "definition": "用直条的长短表示数量多少。便于比较各类别数量大小。纵轴表数量，横轴表类别，需标单位和标题。条越高数量越大。各月销量对比。",
+      "intuition": "条越高数量越大。",
+      "example": "各月销量对比。"
+    },
+    {
+      "name": "1格表示几",
+      "definition": "纵轴1格可代表1、2、5、10等，由数据大小决定。1格代表几要统一标注。数据大则1格代表大数。1格代表10人。",
+      "intuition": "数据大则1格代表大数。",
+      "example": "1格代表10人。"
+    }
+  ],
+  "keyPoints": [
+    "会读条形统计图",
+    "确定1格代表量",
+    "比较数量大小",
+    "会绘制简单条形图"
+  ],
+  "typicalProblems": [
+    {
+      "question": "条形图适合比较什么？",
+      "approach": "看用途。",
+      "solution": "各类别数量多少。"
+    },
+    {
+      "question": "条高40，1格10，数量？",
+      "approach": "40÷10或数格。",
+      "solution": "400或40格×10。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "1格代表量看错",
+      "reason": "看纵轴标注。"
+    },
+    {
+      "mistake": "条宽当数量",
+      "reason": "看高度。"
+    }
+  ]
+}

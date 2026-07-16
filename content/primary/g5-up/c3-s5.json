@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-up-c3-s5",
+  "title": "用计算器探索规律",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c3-s5",
+  "relatedTopics": [
+    "primary-g5-up-c3-s4",
+    "primary-g5-up-c3-s6",
+    "primary-g5-up-c3-s3"
+  ],
+  "difficulty": 2,
+  "summary": "利用计算器快速计算，发现规律并验证。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "输入与观察",
+      "definition": "用计算器连续计算一组有规律的算式，记录结果，比较因数、商的变化，发现不变规律。算得多才能看见规律。9999×2、×3…观察积的结构。",
+      "intuition": "算得多才能看见规律。",
+      "example": "9999×2、×3…观察积的结构。"
+    },
+    {
+      "name": "猜想与验证",
+      "definition": "根据观察提出猜想，再用计算器多举几例验证。注意猜想不一定总成立。特例—猜想—验证。111×$111=12321$后试1111×1111。",
+      "intuition": "特例—猜想—验证。",
+      "example": "111×$111=12321$后试1111×1111。",
+      "counterexample": "只算一例就下结论。"
+    }
+  ],
+  "keyPoints": [
+    "规范使用计算器",
+    "设计有联系的算式",
+    "记录比较结果",
+    "猜想再验证"
+  ],
+  "typicalProblems": [
+    {
+      "question": "99×99、999×999发现什么？",
+      "approach": "观察积的结构。",
+      "solution": "积有规律出现连续数字。"
+    },
+    {
+      "question": "1、2、3、4组成两位数乘两位数积最大？",
+      "approach": "试组合。",
+      "solution": "42×31等需比较。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "输入错误",
+      "reason": "探索前确认。"
+    },
+    {
+      "mistake": "巧合当规律",
+      "reason": "至少验证3例。"
+    }
+  ]
+}

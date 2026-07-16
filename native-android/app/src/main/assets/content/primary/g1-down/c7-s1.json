@@ -1,0 +1,62 @@
+{
+  "id": "primary-g1-down-c7-s1",
+  "title": "欢乐购物街",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c7-s1",
+  "relatedTopics": [
+    "primary-g1-down-c6-s1",
+    "primary-g1-down-c6-s2",
+    "primary-g1-down-c6-s3"
+  ],
+  "difficulty": 1,
+  "summary": "在欢乐购物街情境中认识人民币，练习换钱、付钱和找零，联系加减法。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "人民币单位",
+      "definition": "元、角、分是人民币单位，1元=10角，1角=10分。买东西用元角分付钱。一个本子1元，可以用10个1角来换。相关公式：1$\\text{元}=10\\text{角}$",
+      "intuition": "买东西用元角分付钱。",
+      "example": "一个本子1元，可以用10个1角来换。",
+      "formula": "$1\\text{元}=10\\text{角}$"
+    },
+    {
+      "name": "购物计算",
+      "definition": "买东西时算总价用加法，付钱找零用减法。选两样商品算一共多少钱，付10元找回多少。买3元的笔和5元的尺，共8元；付10元找回2元。$3+5=8$，10-8=2$。",
+      "intuition": "选两样商品算一共多少钱，付10元找回多少。",
+      "example": "买3元的笔和5元的尺，共8元；付10元找回2元。$3+5=8$，10-8=2$。",
+      "counterexample": "元角单位混淆"
+    }
+  ],
+  "keyPoints": [
+    "1元=10角",
+    "总价用加法",
+    "找零用减法",
+    "能分清已知与未知，先想再列式"
+  ],
+  "typicalProblems": [
+    {
+      "question": "买4元的橡皮和6元的铅笔，共几元？",
+      "approach": "$4+6=10$。",
+      "solution": "共10元。"
+    },
+    {
+      "question": "付10元买7元的东西，找回几元？",
+      "approach": "$10-7=3$。",
+      "solution": "找回3元。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "元角单位混淆",
+      "reason": "10角才是1元，不是100角。"
+    },
+    {
+      "mistake": "找零算错",
+      "reason": "付的钱减商品价钱。"
+    }
+  ],
+  "formulas": [
+    "$1元=10角$",
+    "$10角=1元$"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "primary-g5-up-c6-s2",
+  "title": "三角形的面积",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c6-s2",
+  "relatedTopics": [
+    "primary-g5-up-c6-s1",
+    "primary-g5-up-c6-s3",
+    "primary-g5-up-c6-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握三角形面积公式：底×高÷2。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "面积公式",
+      "definition": "三角形面积等于底乘高除以2。高是从顶点向底边作的垂线段。任意三角形都可看作平行四边形的一半。两个完全一样的三角形可拼成平行四边形。底10cm高6cm，面积=10×6÷$2=30cm$²。相关公式：$S=\\frac{1}{2}ah$",
+      "intuition": "两个完全一样的三角形可拼成平行四边形。",
+      "example": "底10cm高6cm，面积=10×6÷$2=30cm$²。",
+      "formula": "$S=\\frac{1}{2}ah$"
+    },
+    {
+      "name": "底与高的对应",
+      "definition": "底和高必须互相垂直且对应。可以任意边为底，但高必须是该边上的高。钝角三角形的高可能在三角形外部。换底就要换对应的高。以5cm边为底，该边上的高是4cm，面积=10cm²。",
+      "intuition": "换底就要换对应的高。",
+      "example": "以5cm边为底，该边上的高是4cm，面积=10cm²。"
+    }
+  ],
+  "keyPoints": [
+    "记住$S=ah$÷2",
+    "底和高必须垂直对应",
+    "单位写平方单位",
+    "会求已知面积的底或高"
+  ],
+  "typicalProblems": [
+    {
+      "question": "底8m高5m，面积？",
+      "approach": "8×5÷2。",
+      "solution": "20m²。"
+    },
+    {
+      "question": "面积24cm²，底12cm，高？",
+      "approach": "24×2÷12。",
+      "solution": "4cm。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忘记除以2",
+      "reason": "三角形是平行四边形的一半。"
+    },
+    {
+      "mistake": "高不用垂线",
+      "reason": "高必须垂直于底。"
+    }
+  ],
+  "formulas": [
+    "$S=\\frac{1}{2}ah$"
+  ]
+}

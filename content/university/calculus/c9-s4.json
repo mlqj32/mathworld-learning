@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c9-s4",
+  "title": "第四节 多元复合函数的求导法则（困难）",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c9-s4",
+  "relatedTopics": [
+    "uni-calc-down-c9-s3",
+    "uni-calc-down-c9-s5",
+    "uni-calc-down-c9-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握多元复合函数链式法则（全导数、偏导数形式）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "链式法则",
+      "definition": "若 $z=f(u,v), \\\\ u=u(x,y), \\\\ v=v(x,y)$，则$\\frac{\\partial z}{\\partial x}=\\frac{\\partial f}{\\partial u}\\frac{\\partial u}{\\partial x}+\\frac{\\partial f}{\\partial v}\\frac{\\partial v}{\\partial x}$。",
+      "intuition": "每条路径贡献一项。",
+      "example": "$z=f(x^2,y^2)$，z_x=2x f_x+0$。",
+      "counterexample": "漏路径或混淆全导与偏导。",
+      "formula": "$z_x=f_u u_x+f_v v_x$"
+    },
+    {
+      "name": "全导数",
+      "definition": "若 $z=f(x,y(t),\\ldots)$仅 t 为自变量，$\\frac{dz}{dt}=f_x x'+f_y y'+\\cdots$。",
+      "intuition": "中间变量均依赖 t。",
+      "example": "$z=f(x,y), \\\\ x=x(t), \\\\ y=y(t)$。",
+      "counterexample": "与偏导 $\\partial z/\\partial t$在单变量链中相同。"
+    }
+  ],
+  "keyPoints": [
+    "画变量依赖树",
+    "一元中间变量用 $d/dt$",
+    "多中间变量偏导相加"
+  ],
+  "formulas": [
+    "$\\frac{\\partial z}{\\partial x}=\\sum\\frac{\\partial f}{\\partial u_i}\\frac{\\partial u_i}{\\partial x}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 $z=f(x+y,x-y)$，求$z_x+z_y$。",
+      "approach": "令 $u=x+y,v=x-y$。",
+      "solution": "$z_x=f_u+f_v$，z_y=f_u-f_v$，和$2f_u$。"
+    },
+    {
+      "question": "$z=xy, \\\\ x=r\\cos\\theta, \\\\ y=r\\sin\\theta$，求$z_r$。",
+      "approach": "链式法则。",
+      "solution": "$z_r=y\\cos\\theta+x\\sin\\theta=2r\\sin\\theta\\cos\\theta=r\\sin 2\\theta$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "链式法则漏项",
+      "reason": "每个自变量路径都要"
+    },
+    {
+      "mistake": "$f_u$与$f_x$ 混淆",
+      "reason": "对中间变量求导"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c11-s6",
+  "title": "第六节 高斯公式 通量与散度（极难）",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c11-s6",
+  "relatedTopics": [
+    "uni-calc-down-c11-s5",
+    "uni-calc-down-c11-s7",
+    "uni-calc-down-c11-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握高斯公式（散度定理）$\\oiint_\\Sigma Pdydz+Qdzdx+Rdxdy=\\iiint_\\Omega(P_x+Q_y+R_z)dv$。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "高斯公式",
+      "definition": "闭曲面 $\\Sigma$取外侧，$\\Omega$为所围区域，P,Q,R 在$\\Omega$上连续可偏导，则$\\oiint_\\Sigma\\vec F\\cdot\\vec n\\,dS=\\iiint_\\Omega\\nabla\\cdot\\vec F\\,dv$。",
+      "intuition": "闭曲面积分化为体积积分。",
+      "example": "求 $\\oiint x\\,dydz+y\\,dzdx+z\\,dxdy$球面。",
+      "counterexample": "需闭曲面且外侧。",
+      "formula": "$\\oiint_\\Sigma\\vec F\\cdot\\vec n\\,dS=\\iiint_\\Omega\\text{div}\\,\\vec F\\,dv$"
+    },
+    {
+      "name": "散度",
+      "definition": "$\\text{div}\\,\\vec F=P_x+Q_y+R_z$；物理意义：源汇强度。",
+      "intuition": "向量场发散程度。",
+      "example": "不可压缩流 $\\text{div}\\,\\vec v=0$。",
+      "counterexample": "散度为零不一定无源（需全局）。"
+    }
+  ],
+  "keyPoints": [
+    "外侧法向",
+    "挖洞处理奇点",
+    "与格林公式是二维特例"
+  ],
+  "formulas": [
+    "$\\oiint_\\Sigma\\vec F\\cdot\\vec n\\,dS=\\iiint_\\Omega\\text{div}\\,\\vec F\\,dv$",
+    "$\\text{div}\\,\\vec F=P_x+Q_y+R_z$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用高斯公式求 $\\oiint_\\Sigma x^2\\,dydz+y^2\\,dzdx+z^2\\,dxdy$，$\\Sigma$为球 R 外侧面。",
+      "approach": "$P=x^2,Q=y^2,R=z^2$，$\\text{div}=2(x+y+z)$。",
+      "solution": "球对称积分为 0。"
+    },
+    {
+      "question": "求 $\\text{div}(x\\vec i+y\\vec j+z\\vec k)$。",
+      "approach": "分别求偏导。",
+      "solution": "3。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "曲面未封闭",
+      "reason": "高斯公式不适用"
+    },
+    {
+      "mistake": "侧选内侧",
+      "reason": "散度定理取外侧"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c12-s3",
+  "title": "第三节 幂级数",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c12-s3",
+  "relatedTopics": [
+    "uni-calc-down-c12-s2",
+    "uni-calc-down-c12-s4",
+    "uni-calc-down-c12-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握幂级数收敛半径、收敛域及和函数的连续性、逐项求导积分。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "幂级数",
+      "definition": "$\\sum a_n(x-x_0)^n$；收敛半径$R=1/\\limsup\\sqrt[n]{|a_n|}$或$R=\\lim|a_n/a_{n+1}|$。",
+      "intuition": "在 $(x_0-R,x_0+R)$ 内收敛。",
+      "example": "$\\sum x^n/n$的$R=1$。",
+      "counterexample": "端点需单独讨论。",
+      "formula": "$R=1/\\limsup\\sqrt[n]{|a_n|}$"
+    },
+    {
+      "name": "和函数性质",
+      "definition": "收敛区间内可逐项求导、逐项积分；和函数连续。",
+      "intuition": "幂级数是\"好\"的函数。",
+      "example": "$\\sum nx^n=x/(1-x)^2$。",
+      "counterexample": "端点可能发散但和函数可延拓。"
+    }
+  ],
+  "keyPoints": [
+    "先求 R 再判端点",
+    "和函数微分积分不改变半径（端点另论）",
+    "泰勒级数是特殊幂级数"
+  ],
+  "formulas": [
+    "$\\sum_{n=0}^\\infty x^n=\\frac1{1-x}\\ (|x|<1)$",
+    "$R=\\lim|a_n/a_{n+1}|$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\sum n x^{n-1}$的和函数（|$x|<1$）。",
+      "approach": "逐项积分 $\\sum x^n=1/(1-x)$再求导。",
+      "solution": "$1/(1-x)^2$。"
+    },
+    {
+      "question": "求 $\\sum x^n/n$的收敛域。",
+      "approach": "$R=1$，x=1$ 发散，x=-1$ 条件收敛。",
+      "solution": "[-1,1)。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "收敛域漏判端点",
+      "reason": "$x=\\pm R$单独算"
+    },
+    {
+      "mistake": "逐项求导后收敛半径变小",
+      "reason": "一般不变，端点需注意"
+    }
+  ]
+}

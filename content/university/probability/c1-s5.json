@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c1-s5",
+  "title": "§5 条件概率（困难）",
+  "level": "topic",
+  "parentSection": "uni-prob-c1-s5",
+  "relatedTopics": [
+    "uni-prob-c1-s4",
+    "uni-prob-c1-s6",
+    "uni-prob-c1-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握条件概率 $P(B|A)=P(AB)/P(A)$ 及乘法公式、全概率公式、贝叶斯公式。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "条件概率",
+      "definition": "$P(B|A)=P(AB)/P(A)$（$P(A)>0$）；表示在 A 已发生下 B 的概率。",
+      "intuition": "信息更新改变概率。",
+      "example": "不放回抽牌：P($\\text{第二张A}|\\text{第一张A})=3/51$。",
+      "counterexample": "$P(B|A)\\neq P(A|B)$一般。",
+      "formula": "$P(B|A)=\\frac{P(AB)}{P(A)}$"
+    },
+    {
+      "name": "贝叶斯公式",
+      "definition": "若 $A_1,\\ldots,A_n$完备，P(A_i|B)=$\\frac{P(A_i)P(B|A_i)}{\\sum_j P(A_j)P(B|A_j)}$。",
+      "intuition": "由结果反推原因概率。",
+      "example": "医学检验假阳性问题。",
+      "counterexample": "需先验 $P(A_i)$与似然$P(B|A_i)$。"
+    }
+  ],
+  "keyPoints": [
+    "乘法：$P(ABC)=P(A)P(B|A)P(C|AB)$",
+    "全概率：$P(B)=\\sum P(A_i)P(B|A_i)$",
+    "独立时 $P(B|A)=P(B)$"
+  ],
+  "formulas": [
+    "$P(B|A)=\\frac{P(AB)}{P(A)}$",
+    "$P(A_i|B)=\\frac{P(A_i)P(B|A_i)}{P(B)}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "袋中 3 红 2 白，不放回抽 2 球，求第二球为红的概率。",
+      "approach": "全概率或对称性。",
+      "solution": "$3/5$。"
+    },
+    {
+      "question": "某病患病率 1%，检测灵敏度 99%、特异度 99%，阳性时患病概率？",
+      "approach": "贝叶斯。",
+      "solution": "$P(D|+)=\\frac{0.01\\cdot 0.99}{0.01\\cdot 0.99+0.99\\cdot 0.01}\\approx 0.5$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "条件概率分母用 $P(B)$",
+      "reason": "应为 $P(A)$"
+    },
+    {
+      "mistake": "贝叶斯漏全概率分母",
+      "reason": "需归一化"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "senior-xx3-c7-s1",
+  "title": "7.1 条件概率与全概率公式（困难）",
+  "level": "topic",
+  "parentSection": "senior-xx3-c7-s1",
+  "relatedTopics": [
+    "senior-xx3-c7-s2",
+    "senior-xx3-c7-s3",
+    "senior-xx3-c7-s4"
+  ],
+  "difficulty": 5,
+  "summary": "理解条件概率 P(B|A) 与乘法公式，掌握全概率公式与贝叶斯公式，会解决含多个原因的概率问题。",
+  "readingTimeMinutes": 17,
+  "concepts": [
+    {
+      "name": "全概率公式",
+      "definition": "若 $A_1,\\ldots,A_n$两两互斥且并集为样本空间，则$P(B)=\\sum P(A_i)P(B|A_i)$。",
+      "intuition": "把复杂事件按原因分解再求和。",
+      "formula": "$P(B)=\\sum_{i=1}^n P(A_i)P(B|A_i)$",
+      "example": "产品来自甲、乙两厂，求次品率。"
+    },
+    {
+      "name": "贝叶斯公式",
+      "definition": "$P(A_i|B)=\\dfrac{P(A_i)P(B|A_i)}{P(B)}$，由结果反推原因概率。",
+      "intuition": "已知“现象”后更新“原因”的可能性。",
+      "formula": "$P(A_i|B)=\\dfrac{P(A_i)P(B|A_i)}{\\sum P(A_j)P(B|A_j)}$"
+    }
+  ],
+  "keyPoints": [
+    "划分：互斥且完备",
+    "全概率求 $P(B)$，贝叶斯求$P(A_i|B)$",
+    "条件概率是核心工具"
+  ],
+  "formulas": [
+    "$P(B|A)=\\dfrac{P(AB)}{P(A)}$",
+    "$P(B)=\\sum P(A_i)P(B|A_i)$",
+    "$P(A_i|B)=\\dfrac{P(A_i)P(B|A_i)}{P(B)}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "两厂产品占 60%、40%，次品率 1%、2%，求任取一件为次品的概率。",
+      "approach": "全概率。",
+      "solution": "$P=0.6\\times0.01+0.4\\times0.02=0.014$。"
+    },
+    {
+      "question": "已知取到次品，来自甲厂的概率？",
+      "approach": "贝叶斯。",
+      "solution": "$P=\\dfrac{0.6\\times0.01}{0.014}=\\dfrac{3}{7}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "全概率中划分不互斥",
+      "reason": "各 $A_i$ 须两两互斥且并集为全集。"
+    },
+    {
+      "mistake": "贝叶斯分子分母颠倒",
+      "reason": "分子是 $P(A_i)P(B|A_i)$。"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "senior-bx2-c6-s1",
+  "title": "6.1 平面向量的概念",
+  "level": "topic",
+  "parentSection": "senior-bx2-c6-s1",
+  "relatedTopics": [
+    "senior-bx2-c6-s2",
+    "senior-bx2-c6-s3",
+    "senior-bx2-c6-s4"
+  ],
+  "difficulty": 4,
+  "summary": "理解平面向量的概念、几何表示与模，掌握相等向量与平行（共线）向量的判定，区分向量与有向线段。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "向量的概念",
+      "definition": "既有大小又有方向的量称为向量，记作 $\\vec a$或$\\overrightarrow{AB}$；只有大小没有方向的量称为数量。",
+      "intuition": "向量像带箭头的位移，方向与长度都重要。",
+      "formula": "$|\\vec a|=\\sqrt{x^2+y^2}$",
+      "example": "位移 $\\overrightarrow{AB}$与$\\overrightarrow{BA}$大小相等方向相反。",
+      "counterexample": "温度是数量，不是向量。"
+    },
+    {
+      "name": "相等与共线",
+      "definition": "长度相等且方向相同的向量相等；方向相同或相反的非零向量共线，零向量与任意向量共线。",
+      "intuition": "相等向量可平移重合；共线向量在同一直线方向上。",
+      "example": "$\\vec a=(2,3)$与$\\vec b=(2,3)$相等。"
+    }
+  ],
+  "keyPoints": [
+    "向量由大小与方向确定，与起点无关",
+    "零向量长度为 0，方向任意",
+    "共线向量 $\\vec b=\\lambda\\vec a$（$\\vec a\\neq\\vec 0$）"
+  ],
+  "formulas": [
+    "$|\\vec a|=\\sqrt{x^2+y^2}$",
+    "$\\vec a=\\vec b \\Leftrightarrow |\\vec a|=|\\vec b| \\land \\text{同向}$",
+    "$\\vec a\\parallel\\vec b \\Leftrightarrow \\vec a=\\lambda\\vec b$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "正方形 ABCD 中，$\\overrightarrow{AB}$与$\\overrightarrow{DC}$有何关系？",
+      "approach": "看方向与长度。",
+      "solution": "相等向量（同向同长）。"
+    },
+    {
+      "question": "|$\\vec a|=3$，$\\vec a$与$\\vec b$共线，|$\\vec b|=6$，求$\\vec b=\\lambda\\vec a$中$\\lambda$的可能值。",
+      "approach": "共线则 $\\vec b=\\lambda\\vec a$，|$\\lambda|=2$。",
+      "solution": "$\\lambda=\\pm2$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为向量有固定起点",
+      "reason": "自由向量可平移，相等看方向与模。"
+    },
+    {
+      "mistake": "零向量与任意向量不共线",
+      "reason": "零向量与任意向量都共线。"
+    }
+  ]
+}

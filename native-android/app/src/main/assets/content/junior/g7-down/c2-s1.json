@@ -1,0 +1,64 @@
+{
+  "id": "junior-g7-down-c2-s1",
+  "title": "8.1 平方根",
+  "level": "topic",
+  "parentSection": "junior-g7-down-c2-s1",
+  "relatedTopics": [
+    "junior-g7-down-c2-s2",
+    "junior-g7-down-c2-s3"
+  ],
+  "difficulty": 2,
+  "summary": "理解平方根的意义，会求简单正数的算术平方根与平方根，知道负数在实数范围内没有平方根。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "平方根",
+      "definition": "若 $x^2=a$，则 x 叫 a 的平方根；正数有两个平方根，它们互为相反数；0 的平方根是 0。",
+      "intuition": "平方根是“乘方”的逆运算：哪个数自乘得到 a？",
+      "formula": "$x^2 = a \\ (a>0) \\Rightarrow x = \\pm\\sqrt{a}$",
+      "example": "9 的平方根是 ±3，因为 (±3)²=9。",
+      "counterexample": "-4 没有实数平方根，因为任何实数平方都 ≥0。"
+    },
+    {
+      "name": "算术平方根",
+      "definition": "正数 a 的正的平方根叫 a 的算术平方根，记作 $\\sqrt{a}$；$\\sqrt{a}\\geq0$。",
+      "intuition": "算术平方根只要“正的那个根”，像边长、距离取正值。",
+      "formula": "$\\sqrt{a} \\geq 0\\ (a \\geq 0)$",
+      "example": "$\\sqrt{25}=5$（取正根）；而 25 的平方根是 ±5。",
+      "counterexample": "$\\sqrt{(-9)}$在实数范围内无意义，不能写成 ±3。"
+    }
+  ],
+  "keyPoints": [
+    "正数有两个平方根，算术平方根是其中正的那个",
+    "0 的平方根与算术平方根都是 0",
+    "被开方数 $a≥0$时$\\sqrt{a}$才有实数意义",
+    "$(\\sqrt{a})^2=a$，$\\sqrt{a^2}=|a|$"
+  ],
+  "formulas": [
+    "$x^2=a \\Rightarrow x=\\pm\\sqrt{a}$",
+    "$\\sqrt{a^2}=|a|$",
+    "$(\\sqrt{a})^2=a$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 49 的平方根与算术平方根。",
+      "approach": "找平方等于 49 的数；算术平方根取正。",
+      "solution": "平方根 ±7；算术平方根 7。"
+    },
+    {
+      "question": "若 $\\sqrt{x}=5$，求 x。",
+      "approach": "两边平方。",
+      "solution": "$x=25$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把 $\\sqrt{49}$写成 ±7",
+      "reason": "$\\sqrt{49}$表示算术平方根，结果是 7 不是 ±7。"
+    },
+    {
+      "mistake": "认为负数也有平方根",
+      "reason": "实数范围内，负数没有平方根。"
+    }
+  ]
+}

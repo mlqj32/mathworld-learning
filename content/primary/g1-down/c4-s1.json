@@ -1,0 +1,62 @@
+{
+  "id": "primary-g1-down-c4-s1",
+  "title": "口算加法",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c4-s1",
+  "relatedTopics": [
+    "primary-g1-down-c4-s2",
+    "primary-g1-down-c4-s3"
+  ],
+  "difficulty": 1,
+  "summary": "掌握100以内两位数加整十数、两位数加一位数（进位）的口算方法。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "加整十数",
+      "definition": "$45+30=75$，十位$4+3=7$，个位5不变。加几捆，十位变，个位不变。$27+50=77$。相关公式：$38+20=58$",
+      "intuition": "加几捆，十位变，个位不变。",
+      "example": "$27+50=77$。",
+      "formula": "$38+20=58$"
+    },
+    {
+      "name": "加一位数进位",
+      "definition": "$38+5=43$，个位$8+5=13$，向十位进1，3+1=4$。个位满十向十位进1。$29+6$：$9+6=15$，2+1=3$，得35。相关公式：$46+7=53$",
+      "intuition": "个位满十向十位进1。",
+      "example": "$29+6$：$9+6=15$，2+1=3$，得35。",
+      "formula": "$46+7=53$",
+      "counterexample": "进位忘记加"
+    }
+  ],
+  "keyPoints": [
+    "加整十数只变十位",
+    "个位满十要进位",
+    "先算个位再处理十位",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$56+30=?$",
+      "approach": "$5+3=8$，得86。",
+      "solution": "$56+30=86$。"
+    },
+    {
+      "question": "$47+8=?$",
+      "approach": "$7+8=15$，4+1=5$，得55。",
+      "solution": "$47+8=55$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "进位忘记加",
+      "reason": "个位满十，十位要加1。"
+    },
+    {
+      "mistake": "加整十数个位也加",
+      "reason": "加30只变十位。"
+    }
+  ],
+  "formulas": [
+    "$35+40=75$",
+    "$58+4=62$"
+  ]
+}

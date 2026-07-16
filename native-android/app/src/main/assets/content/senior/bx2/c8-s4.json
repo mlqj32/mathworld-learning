@@ -1,0 +1,59 @@
+{
+  "id": "senior-bx2-c8-s4",
+  "title": "8.4 空间点、直线、平面之间的位置关系",
+  "level": "topic",
+  "parentSection": "senior-bx2-c8-s4",
+  "relatedTopics": [
+    "senior-bx2-c8-s3",
+    "senior-bx2-c8-s5",
+    "senior-bx2-c8-s2"
+  ],
+  "difficulty": 4,
+  "summary": "理解空间中点、直线、平面的位置关系，掌握符号表示与基本事实（公理），会用符号语言描述几何关系。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "位置关系",
+      "definition": "点与直线：点在直线上或不在；直线与直线：相交、平行、异面；直线与平面：在平面内、相交、平行；平面与平面：平行、相交。",
+      "intuition": "异面直线是“既不相交也不平行”的两条直线。",
+      "example": "长方体中棱 AB 与棱 $CC_1$ 异面。"
+    },
+    {
+      "name": "基本事实",
+      "definition": "过不在一条直线上的三点，有且只有一个平面；若一条直线上的两点在一个平面内，则整条直线在此平面内；两平面有公共点则公共点为一条直线。",
+      "intuition": "三个公理确定“平面”的基本性质。"
+    }
+  ],
+  "keyPoints": [
+    "异面直线：不同在任一平面内且不相交",
+    "符号：$\\subset, \\\\ \\in, \\\\ \\parallel, \\\\ \\cap$",
+    "确定平面：不共线三点、直线+外一点等"
+  ],
+  "formulas": [
+    "$A\\in\\alpha，B\\in\\alpha \\Rightarrow AB\\subset\\alpha$",
+    "$l\\parallel\\alpha \\Leftrightarrow l\\text{ 与 }\\alpha\\text{ 无公共点}$",
+    "$\\alpha\\cap\\beta=l$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "长方体中，与棱 AB 异面的棱有几条？",
+      "approach": "逐一分析。",
+      "solution": "4 条（如 $CC_1,DD_1,C_1D_1,D_1C_1$ 等需具体标图）。"
+    },
+    {
+      "question": "两平面有三个公共点，它们一定重合吗？",
+      "approach": "看是否共线。",
+      "solution": "不一定，若三点共线则两平面可交于一直线。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "异面直线与平行混淆",
+      "reason": "异面必不共面，平行必共面。"
+    },
+    {
+      "mistake": "直线在平面内用 $\\in$表示",
+      "reason": "点用 $\\in$，直线用$\\subset$。"
+    }
+  ]
+}

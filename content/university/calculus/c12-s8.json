@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c12-s8",
+  "title": "第八节 一般周期函数的傅里叶级数",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c12-s8",
+  "relatedTopics": [
+    "uni-calc-down-c12-s7",
+    "uni-calc-down-c12-s6",
+    "uni-calc-down-c12-s5"
+  ],
+  "difficulty": 4,
+  "summary": "掌握一般周期函数的傅里叶级数及复数形式。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "一般周期",
+      "definition": "周期 T，令 $\\omega=2\\pi/T$，$f(x)\\sim\\frac{a_0}{2}+\\sum(a_n\\cos n\\omega x+b_n\\sin n\\omega x)$，系数积分区间长 T。",
+      "intuition": "任意周期化为标准形。",
+      "example": "周期 2 的函数。",
+      "counterexample": "公式中 $\\omega$与 T 对应。"
+    },
+    {
+      "name": "复数形式",
+      "definition": "$f\\sim\\sum c_n e^{in\\omega x}$，$c_n=\\frac1T\\int f e^{-in\\omega x}dx$；$c_{-n}=\\overline{c_n}$（实函数）。",
+      "intuition": "指数基展开。",
+      "example": "信号处理常用。",
+      "counterexample": "需理解共轭对称。"
+    }
+  ],
+  "keyPoints": [
+    "先确定周期 T 与 $\\omega$",
+    "非 $2\\pi$周期换元",
+    "帕塞瓦尔等式：能量守恒"
+  ],
+  "formulas": [
+    "$\\omega=\\frac{2\\pi}{T}$",
+    "$c_n=\\frac1T\\int f e^{-in\\omega x}dx$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $f(x)=x$ 在 (-1,1) 周期 2 的傅里叶展开。",
+      "approach": "$T=2, \\\\ \\omega=\\pi$。",
+      "solution": "按公式算 $a_n,b_n$。"
+    },
+    {
+      "question": "写出 $\\cos x$的复数傅里叶级数。",
+      "approach": "欧拉公式 $\\cos x=\\frac{e^{ix}+e^{-ix}}{2}$。",
+      "solution": "$c_1=c_{-1}=1/2$，其余为 0。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "周期 T 与 $\\omega$混淆",
+      "reason": "$\\omega=2\\pi/T$"
+    },
+    {
+      "mistake": "复系数共轭关系错",
+      "reason": "实函数 $c_{-n}=\\overline{c_n}$"
+    }
+  ]
+}

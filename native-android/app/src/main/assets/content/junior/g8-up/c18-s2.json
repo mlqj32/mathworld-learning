@@ -1,0 +1,63 @@
+{
+  "id": "junior-g8-up-c18-s2",
+  "title": "18.2 分式的乘法与除法",
+  "level": "topic",
+  "parentSection": "junior-g8-up-c18-s2",
+  "relatedTopics": [
+    "junior-g8-up-c18-s1",
+    "junior-g8-up-c18-s3",
+    "junior-g8-up-c18-s4"
+  ],
+  "difficulty": 3,
+  "summary": "掌握分式乘除法的运算法则，理解“分式乘分式，分子乘分子，分母乘分母；除以一个分式等于乘它的倒数”。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "分式的乘法",
+      "definition": "分式乘分式，用分子的积作积的分子，分母的积作积的分母：$\\dfrac{a}{b}\\cdot\\dfrac{c}{d}=\\dfrac{ac}{bd}$。",
+      "intuition": "和分数乘法一样——上面乘上面，下面乘下面。",
+      "formula": "$\\dfrac{a}{b}\\cdot\\dfrac{c}{d}=\\dfrac{ac}{bd}$",
+      "example": "$\\dfrac{2x}{3y}\\cdot\\dfrac{9y^2}{4x^2}=\\dfrac{18xy^2}{12x^2y}=\\dfrac{3y}{2x}$（$x,y≠0$）。",
+      "counterexample": "不能先把分母都乘到分子上再相加，乘法与加法法则不同。"
+    },
+    {
+      "name": "分式的除法",
+      "definition": "分式除以分式，把除式的分子、分母颠倒位置后，与被除式相乘：$\\dfrac{a}{b}\\div\\dfrac{c}{d}=\\dfrac{a}{b}\\cdot\\dfrac{d}{c}$。",
+      "intuition": "“除以分数 = 乘倒数”，分式也一样。",
+      "formula": "$\\dfrac{a}{b}\\div\\dfrac{c}{d}=\\dfrac{a}{b}\\cdot\\dfrac{d}{c}$",
+      "example": "$\\dfrac{x^2−1}{2x}\\div\\dfrac{x+1}{4}=\\dfrac{(x+1)(x−1)}{2x}\\cdot\\dfrac{4}{x+1}=\\dfrac{2(x−1)}{x}$。"
+    }
+  ],
+  "keyPoints": [
+    "乘除运算前先因式分解，便于约分",
+    "除法一律化为乘倒数",
+    "结果要化为最简分式",
+    "注意自变量使分母为 0 的取值"
+  ],
+  "formulas": [
+    "$\\dfrac{a}{b}\\cdot\\dfrac{c}{d}=\\dfrac{ac}{bd}$",
+    "$\\dfrac{a}{b}\\div\\dfrac{c}{d}=\\dfrac{ad}{bc}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 $\\dfrac{a^2−b^2}{a+b}\\cdot\\dfrac{2}{a−b}$。",
+      "approach": "分子因式分解，先约分再乘。",
+      "solution": "$\\dfrac{(a+b)(a−b)}{a+b}\\cdot\\dfrac{2}{a−b}=2$（$a≠$±b）。"
+    },
+    {
+      "question": "计算 $\\dfrac{3x}{x^2−1}\\div\\dfrac{6x^2}{x−1}$。",
+      "approach": "除法变乘法，颠倒除式。",
+      "solution": "$\\dfrac{3x}{(x+1)(x−1)}\\cdot\\dfrac{x−1}{6x^2}=\\dfrac{1}{2x(x+1)}$（$x≠0,$±1）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "除法忘记颠倒除式",
+      "reason": "除以一个分式必须乘它的倒数，分子分母要对调。"
+    },
+    {
+      "mistake": "不约分直接展开",
+      "reason": "先因式分解、约分可大幅简化计算并减少错误。"
+    }
+  ]
+}

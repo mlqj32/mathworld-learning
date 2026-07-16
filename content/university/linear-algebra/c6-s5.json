@@ -1,0 +1,62 @@
+{
+  "id": "uni-la-c6-s5",
+  "title": "§5 线性变换的矩阵表示式",
+  "level": "topic",
+  "parentSection": "uni-la-c6-s5",
+  "relatedTopics": [
+    "uni-la-c6-s4",
+    "uni-la-c6-s3",
+    "uni-la-c6-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握线性变换在给定基下的矩阵表示及变换矩阵的换基。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "矩阵表示",
+      "definition": "基 $\\{\\mathbf\\alpha_j\\}$下，T 的矩阵 A 第 j 列是$T(\\mathbf\\alpha_j)$ 在基下的坐标；$T(\\mathbf\\alpha)=A\\mathbf x$（$\\mathbf x$ 为坐标）。",
+      "intuition": "线性变换与矩阵一一对应（固定基）。",
+      "example": "旋转矩阵 $\\begin{pmatrix}\\cos\\theta&-\\sin\\theta \\\\ \\sin\\theta&\\cos\\theta\\end{pmatrix}$。",
+      "counterexample": "换基则矩阵相似。"
+    },
+    {
+      "name": "换基",
+      "definition": "旧基矩阵 A，新基过渡 C，新矩阵 $B=C^{-1}AC$。",
+      "intuition": "与相似变换一致。",
+      "example": "同一变换不同基下矩阵相似。",
+      "counterexample": "C 可逆。",
+      "formula": "$B=C^{-1}AC$"
+    }
+  ],
+  "keyPoints": [
+    "求矩阵：先求基向量像再坐标化",
+    "复合变换=矩阵乘积",
+    "可逆变换 $\\Leftrightarrow$矩阵可逆"
+  ],
+  "formulas": [
+    "$T(\\mathbf\\alpha)=A\\mathbf x$",
+    "$B=C^{-1}AC$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $T(x,y)=(2x+y,x-y)$ 在标准基下的矩阵。",
+      "approach": "$T(1,0)=(2,1), \\\\ T(0,1)=(1,-1)$。",
+      "solution": "$A=\\begin{pmatrix}2&1\\\\1&-1\\end{pmatrix}$。"
+    },
+    {
+      "question": "若 $B=C^{-1}AC$ 且 A 表示 T，B 表示？",
+      "approach": "换基后同一变换。",
+      "solution": "新基下 T 的矩阵。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "矩阵列写成行",
+      "reason": "第 j 列是 $T(\\mathbf\\alpha_j)$坐标"
+    },
+    {
+      "mistake": "换基公式方向错",
+      "reason": "$B=C^{-1}AC$"
+    }
+  ]
+}

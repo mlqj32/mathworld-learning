@@ -1,0 +1,1405 @@
+{
+  "hits": {
+    "unicode_in_math": 262,
+    "xrightarrow": 11,
+    "begin_env": 100,
+    "end_env": 100,
+    "operatorname": 1,
+    "oiint": 6,
+    "boldsymbol": 6
+  },
+  "fileHits": [
+    {
+      "file": "junior/g7-down/c1-s1.json",
+      "id": "junior-g7-down-c1-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c1-s2.json",
+      "id": "junior-g7-down-c1-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c1-s3.json",
+      "id": "junior-g7-down-c1-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c1-s4.json",
+      "id": "junior-g7-down-c1-s4",
+      "issues": [
+        "xrightarrow",
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c2-s3.json",
+      "id": "junior-g7-down-c2-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c3-s1.json",
+      "id": "junior-g7-down-c3-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c3-s2.json",
+      "id": "junior-g7-down-c3-s2",
+      "issues": [
+        "xrightarrow",
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c4-s1.json",
+      "id": "junior-g7-down-c4-s1",
+      "issues": [
+        "unicode_in_math",
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c4-s2.json",
+      "id": "junior-g7-down-c4-s2",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c4-s3.json",
+      "id": "junior-g7-down-c4-s3",
+      "issues": [
+        "unicode_in_math",
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c4-s4.json",
+      "id": "junior-g7-down-c4-s4",
+      "issues": [
+        "begin_env",
+        "end_env",
+        "xrightarrow",
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c5-s3.json",
+      "id": "junior-g7-down-c5-s3",
+      "issues": [
+        "begin_env",
+        "end_env",
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c6-s1.json",
+      "id": "junior-g7-down-c6-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-down/c6-s2.json",
+      "id": "junior-g7-down-c6-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c1-s1.json",
+      "id": "junior-g7-up-c1-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c1-s2.json",
+      "id": "junior-g7-up-c1-s2",
+      "issues": [
+        "unicode_in_math",
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c2-s3.json",
+      "id": "junior-g7-up-c2-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c3-s1.json",
+      "id": "junior-g7-up-c3-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c3-s2.json",
+      "id": "junior-g7-up-c3-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c4-s1.json",
+      "id": "junior-g7-up-c4-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c5-s1.json",
+      "id": "junior-g7-up-c5-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c5-s3.json",
+      "id": "junior-g7-up-c5-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c6-s2.json",
+      "id": "junior-g7-up-c6-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g7-up/c6-s3.json",
+      "id": "junior-g7-up-c6-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g8-down/c17-s2.json",
+      "id": "junior-g8-down-c17-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g8-down/c18-s2.json",
+      "id": "junior-g8-down-c18-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g8-down/c19-s2.json",
+      "id": "junior-g8-down-c19-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g8-up/c13-s1.json",
+      "id": "junior-g8-up-c13-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g8-up/c13-s3.json",
+      "id": "junior-g8-up-c13-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g8-up/c14-s3.json",
+      "id": "junior-g8-up-c14-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g8-up/c15-s1.json",
+      "id": "junior-g8-up-c15-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g8-up/c15-s3.json",
+      "id": "junior-g8-up-c15-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-down/c26-s1.json",
+      "id": "junior-g9-down-c26-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-down/c26-s2.json",
+      "id": "junior-g9-down-c26-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-down/c27-s3.json",
+      "id": "junior-g9-down-c27-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-down/c28-s1.json",
+      "id": "junior-g9-down-c28-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-down/c28-s2.json",
+      "id": "junior-g9-down-c28-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-down/c29-s1.json",
+      "id": "junior-g9-down-c29-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-down/c29-s2.json",
+      "id": "junior-g9-down-c29-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-down/c29-s3.json",
+      "id": "junior-g9-down-c29-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c21-s1.json",
+      "id": "junior-g9-up-c21-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c21-s3.json",
+      "id": "junior-g9-up-c21-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c23-s1.json",
+      "id": "junior-g9-up-c23-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c23-s2.json",
+      "id": "junior-g9-up-c23-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c24-s1.json",
+      "id": "junior-g9-up-c24-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c24-s2.json",
+      "id": "junior-g9-up-c24-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c24-s3.json",
+      "id": "junior-g9-up-c24-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c24-s4.json",
+      "id": "junior-g9-up-c24-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c25-s1.json",
+      "id": "junior-g9-up-c25-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c25-s2.json",
+      "id": "junior-g9-up-c25-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "junior/g9-up/c25-s3.json",
+      "id": "junior-g9-up-c25-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g1-down/c3-s1.json",
+      "id": "primary-g1-down-c3-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g1-down/c5-s1.json",
+      "id": "primary-g1-down-c5-s1",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "primary/g1-down/c7-s1.json",
+      "id": "primary-g1-down-c7-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g1-up/c1-s4.json",
+      "id": "primary-g1-up-c1-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g1-up/c4-s2.json",
+      "id": "primary-g1-up-c4-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g2-down/c2-s1.json",
+      "id": "primary-g2-down-c2-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g2-down/c5-s2.json",
+      "id": "primary-g2-down-c5-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g2-down/c6-s1.json",
+      "id": "primary-g2-down-c6-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g2-down/c7-s1.json",
+      "id": "primary-g2-down-c7-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g2-up/c2-s1.json",
+      "id": "primary-g2-up-c2-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g2-up/c4-s1.json",
+      "id": "primary-g2-up-c4-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g2-up/c6-s1.json",
+      "id": "primary-g2-up-c6-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g3-down/c6-s2.json",
+      "id": "primary-g3-down-c6-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g3-up/c10-s1.json",
+      "id": "primary-g3-up-c10-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g3-up/c2-s3.json",
+      "id": "primary-g3-up-c2-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g3-up/c7-s2.json",
+      "id": "primary-g3-up-c7-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g4-down/c1-s1.json",
+      "id": "primary-g4-down-c1-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g4-down/c1-s2.json",
+      "id": "primary-g4-down-c1-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g4-down/c4-s3.json",
+      "id": "primary-g4-down-c4-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g4-up/c1-s1.json",
+      "id": "primary-g4-up-c1-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g4-up/c1-s2.json",
+      "id": "primary-g4-up-c1-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g4-up/c1-s3.json",
+      "id": "primary-g4-up-c1-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g5-down/c2-s1.json",
+      "id": "primary-g5-down-c2-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g5-down/c2-s2.json",
+      "id": "primary-g5-down-c2-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g5-down/c6-s4.json",
+      "id": "primary-g5-down-c6-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g5-up/c1-s5.json",
+      "id": "primary-g5-up-c1-s5",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g5-up/c3-s3.json",
+      "id": "primary-g5-up-c3-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-down/c2-s1.json",
+      "id": "primary-g6-down-c2-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-down/c2-s2.json",
+      "id": "primary-g6-down-c2-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-down/c2-s3.json",
+      "id": "primary-g6-down-c2-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-down/c2-s4.json",
+      "id": "primary-g6-down-c2-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-down/c2-s5.json",
+      "id": "primary-g6-down-c2-s5",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-down/c3-s6.json",
+      "id": "primary-g6-down-c3-s6",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-down/c4-s3.json",
+      "id": "primary-g6-down-c4-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-down/c4-s4.json",
+      "id": "primary-g6-down-c4-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-up/c1-s4.json",
+      "id": "primary-g6-up-c1-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-up/c2-s1.json",
+      "id": "primary-g6-up-c2-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-up/c4-s4.json",
+      "id": "primary-g6-up-c4-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-up/c6-s3.json",
+      "id": "primary-g6-up-c6-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-up/c6-s4.json",
+      "id": "primary-g6-up-c6-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "primary/g6-up/c7-s1.json",
+      "id": "primary-g6-up-c7-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c1-s1.json",
+      "id": "senior-bx1-c1-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c1-s2.json",
+      "id": "senior-bx1-c1-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c1-s3.json",
+      "id": "senior-bx1-c1-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c2-s3.json",
+      "id": "senior-bx1-c2-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c3-s1.json",
+      "id": "senior-bx1-c3-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c3-s2.json",
+      "id": "senior-bx1-c3-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c3-s3.json",
+      "id": "senior-bx1-c3-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c3-s4.json",
+      "id": "senior-bx1-c3-s4",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "senior/bx1/c4-s2.json",
+      "id": "senior-bx1-c4-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c4-s4.json",
+      "id": "senior-bx1-c4-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c5-s4.json",
+      "id": "senior-bx1-c5-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx1/c5-s6.json",
+      "id": "senior-bx1-c5-s6",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c10-s1.json",
+      "id": "senior-bx2-c10-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c10-s2.json",
+      "id": "senior-bx2-c10-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c6-s1.json",
+      "id": "senior-bx2-c6-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c6-s3.json",
+      "id": "senior-bx2-c6-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c7-s3.json",
+      "id": "senior-bx2-c7-s3",
+      "issues": [
+        "operatorname"
+      ]
+    },
+    {
+      "file": "senior/bx2/c8-s1.json",
+      "id": "senior-bx2-c8-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c8-s2.json",
+      "id": "senior-bx2-c8-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c8-s3.json",
+      "id": "senior-bx2-c8-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c8-s4.json",
+      "id": "senior-bx2-c8-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c9-s1.json",
+      "id": "senior-bx2-c9-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c9-s2.json",
+      "id": "senior-bx2-c9-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/bx2/c9-s3.json",
+      "id": "senior-bx2-c9-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx1/c1-s2.json",
+      "id": "senior-xx1-c1-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx1/c2-s1.json",
+      "id": "senior-xx1-c2-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx1/c2-s5.json",
+      "id": "senior-xx1-c2-s5",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx1/c3-s3.json",
+      "id": "senior-xx1-c3-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx2/c4-s4.json",
+      "id": "senior-xx2-c4-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx2/c5-s1.json",
+      "id": "senior-xx2-c5-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx2/c5-s3.json",
+      "id": "senior-xx2-c5-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx3/c7-s2.json",
+      "id": "senior-xx3-c7-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx3/c8-s1.json",
+      "id": "senior-xx3-c8-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "senior/xx3/c8-s3.json",
+      "id": "senior-xx3-c8-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c1-s10.json",
+      "id": "uni-calc-up-c1-s10",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c1-s2.json",
+      "id": "uni-calc-up-c1-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c1-s8.json",
+      "id": "uni-calc-up-c1-s8",
+      "issues": [
+        "unicode_in_math",
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/calculus/c10-s3.json",
+      "id": "uni-calc-down-c10-s3",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c11-s2.json",
+      "id": "uni-calc-down-c11-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c11-s6.json",
+      "id": "uni-calc-down-c11-s6",
+      "issues": [
+        "oiint"
+      ]
+    },
+    {
+      "file": "university/calculus/c11-s7.json",
+      "id": "uni-calc-down-c11-s7",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/calculus/c12-s1.json",
+      "id": "uni-calc-down-c12-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c12-s2.json",
+      "id": "uni-calc-down-c12-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c12-s6.json",
+      "id": "uni-calc-down-c12-s6",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c2-s1.json",
+      "id": "uni-calc-up-c2-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c3-s2.json",
+      "id": "uni-calc-up-c3-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c3-s4.json",
+      "id": "uni-calc-up-c3-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c3-s5.json",
+      "id": "uni-calc-up-c3-s5",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c4-s2.json",
+      "id": "uni-calc-up-c4-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c4-s4.json",
+      "id": "uni-calc-up-c4-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c5-s1.json",
+      "id": "uni-calc-up-c5-s1",
+      "issues": [
+        "unicode_in_math",
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/calculus/c5-s4.json",
+      "id": "uni-calc-up-c5-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c7-s10.json",
+      "id": "uni-calc-up-c7-s10",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/calculus/c7-s6.json",
+      "id": "uni-calc-up-c7-s6",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c7-s8.json",
+      "id": "uni-calc-up-c7-s8",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c7-s9.json",
+      "id": "uni-calc-up-c7-s9",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c8-s2.json",
+      "id": "uni-calc-down-c8-s2",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/calculus/c8-s5.json",
+      "id": "uni-calc-down-c8-s5",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c8-s6.json",
+      "id": "uni-calc-down-c8-s6",
+      "issues": [
+        "begin_env",
+        "end_env",
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c9-s1.json",
+      "id": "uni-calc-down-c9-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c9-s10.json",
+      "id": "uni-calc-down-c9-s10",
+      "issues": [
+        "begin_env",
+        "end_env",
+        "boldsymbol"
+      ]
+    },
+    {
+      "file": "university/calculus/c9-s2.json",
+      "id": "uni-calc-down-c9-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/calculus/c9-s5.json",
+      "id": "uni-calc-down-c9-s5",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/calculus/c9-s8.json",
+      "id": "uni-calc-down-c9-s8",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c1-s1.json",
+      "id": "uni-la-c1-s1",
+      "issues": [
+        "begin_env",
+        "end_env",
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c1-s2.json",
+      "id": "uni-la-c1-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c1-s3.json",
+      "id": "uni-la-c1-s3",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c1-s4.json",
+      "id": "uni-la-c1-s4",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c1-s5.json",
+      "id": "uni-la-c1-s5",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c2-s1.json",
+      "id": "uni-la-c2-s1",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c2-s2.json",
+      "id": "uni-la-c2-s2",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c2-s3.json",
+      "id": "uni-la-c2-s3",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c2-s4.json",
+      "id": "uni-la-c2-s4",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c3-s1.json",
+      "id": "uni-la-c3-s1",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c3-s2.json",
+      "id": "uni-la-c3-s2",
+      "issues": [
+        "begin_env",
+        "end_env",
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c3-s3.json",
+      "id": "uni-la-c3-s3",
+      "issues": [
+        "unicode_in_math",
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c4-s4.json",
+      "id": "uni-la-c4-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c4-s5.json",
+      "id": "uni-la-c4-s5",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c5-s2.json",
+      "id": "uni-la-c5-s2",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c5-s3.json",
+      "id": "uni-la-c5-s3",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c5-s4.json",
+      "id": "uni-la-c5-s4",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c5-s5.json",
+      "id": "uni-la-c5-s5",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c5-s6.json",
+      "id": "uni-la-c5-s6",
+      "issues": [
+        "unicode_in_math",
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c5-s7.json",
+      "id": "uni-la-c5-s7",
+      "issues": [
+        "begin_env",
+        "end_env",
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c6-s3.json",
+      "id": "uni-la-c6-s3",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/linear-algebra/c6-s5.json",
+      "id": "uni-la-c6-s5",
+      "issues": [
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/probability/c1-s2.json",
+      "id": "uni-prob-c1-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c1-s4.json",
+      "id": "uni-prob-c1-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c1-s5.json",
+      "id": "uni-prob-c1-s5",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c1-s6.json",
+      "id": "uni-prob-c1-s6",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c4-s4.json",
+      "id": "uni-prob-c4-s4",
+      "issues": [
+        "boldsymbol",
+        "begin_env",
+        "end_env"
+      ]
+    },
+    {
+      "file": "university/probability/c5-s1.json",
+      "id": "uni-prob-c5-s1",
+      "issues": [
+        "xrightarrow"
+      ]
+    },
+    {
+      "file": "university/probability/c5-s2.json",
+      "id": "uni-prob-c5-s2",
+      "issues": [
+        "xrightarrow"
+      ]
+    },
+    {
+      "file": "university/probability/c7-s1.json",
+      "id": "uni-prob-c7-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c8-s1.json",
+      "id": "uni-prob-c8-s1",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c8-s2.json",
+      "id": "uni-prob-c8-s2",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c8-s4.json",
+      "id": "uni-prob-c8-s4",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c8-s6.json",
+      "id": "uni-prob-c8-s6",
+      "issues": [
+        "unicode_in_math"
+      ]
+    },
+    {
+      "file": "university/probability/c9-s4.json",
+      "id": "uni-prob-c9-s4",
+      "issues": [
+        "boldsymbol"
+      ]
+    }
+  ]
+}

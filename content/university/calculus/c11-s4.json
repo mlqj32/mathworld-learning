@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c11-s4",
+  "title": "第四节 对面积的曲面积分",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c11-s4",
+  "relatedTopics": [
+    "uni-calc-down-c11-s3",
+    "uni-calc-down-c11-s5",
+    "uni-calc-down-c11-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握对面积的曲面积分（第一类）及投影法计算。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "第一类曲面积分",
+      "definition": "$\\iint_\\Sigma f(x,y,z)\\,dS$；$dS=\\sqrt{1+z_x^2+z_y^2}\\,dxdy$（$z=z(x,y)$）。",
+      "intuition": "对面积积分，与侧无关。",
+      "example": "求曲面质量。",
+      "counterexample": "参数曲面 $dS=|\\vec r_u\\times\\vec r_v|\\,dudv$。",
+      "formula": "$dS=\\sqrt{1+z_x^2+z_y^2}\\,dxdy$"
+    },
+    {
+      "name": "对称性",
+      "definition": "关于坐标面对称时，奇函数积分为零。",
+      "intuition": "简化计算。",
+      "example": "球面对称取 8 倍第一卦限。",
+      "counterexample": "需被积函数与曲面配合。"
+    }
+  ],
+  "keyPoints": [
+    "投影到坐标面再积分",
+    "参数方程求 dS",
+    "曲面面积 $S=\\iint_\\Sigma dS$"
+  ],
+  "formulas": [
+    "$dS=\\sqrt{1+z_x^2+z_y^2}\\,dxdy$",
+    "$S=\\iint_\\Sigma dS$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\iint_\\Sigma z\\,dS$，$\\Sigma:z=x^2+y^2$被$z=1$ 截部分。",
+      "approach": "投影到 xy 平面。",
+      "solution": "化为 $\\iint_{x^2+y^2\\leq 1}(x^2+y^2)\\sqrt{1+4(x^2+y^2)}dxdy$，极坐标计算。"
+    },
+    {
+      "question": "求球面 $x^2+y^2+z^2=R^2$ 面积。",
+      "approach": "参数或对称。",
+      "solution": "$4\\pi R^2$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "dS 公式用 dxdy 而非 $d\\sigma$",
+      "reason": "曲面元素不同"
+    },
+    {
+      "mistake": "投影区域写错",
+      "reason": "边界由曲面与平面交线定"
+    }
+  ]
+}

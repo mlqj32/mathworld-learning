@@ -1,0 +1,60 @@
+{
+  "id": "uni-prob-c5-s2",
+  "title": "§2 中心极限定理（困难）",
+  "level": "topic",
+  "parentSection": "uni-prob-c5-s2",
+  "relatedTopics": [
+    "uni-prob-c5-s1"
+  ],
+  "difficulty": 5,
+  "summary": "掌握独立同分布中心极限定理及正态近似应用。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "中心极限定理",
+      "definition": "设 $X_i i.i.d.，E(X_i)=\\mu,D(X_i)=\\sigma^2>0$，则$\\frac{\\sum X_i-n\\mu}{\\sqrt{n}\\sigma}\\xrightarrow{d}N(0,1)$。",
+      "intuition": "和（均值）近似正态。",
+      "example": "n 足够大时 $\\bar X_n\\approx N(\\mu,\\sigma^2/n)$。",
+      "counterexample": "需 i.i.d. 与有限方差（林德伯格等推广）。",
+      "formula": "$\\frac{\\bar X_n-\\mu}{\\sigma/\\sqrt n}\\approx N(0,1)$"
+    },
+    {
+      "name": "应用",
+      "definition": "二项 $B(n,p)$ 当 n 大：$X\\approx N(np,np(1-p))$；连续性修正。",
+      "intuition": "近似计算概率。",
+      "example": "选举预测、质量控制。",
+      "counterexample": "需 np,n(1-p) 不太小。"
+    }
+  ],
+  "keyPoints": [
+    "CLT 不依赖原分布形状",
+    "标准化后极限标准正态",
+    "与 LLN 互补"
+  ],
+  "formulas": [
+    "$\\frac{\\sum X_i-n\\mu}{\\sqrt n\\sigma}\\xrightarrow d N(0,1)$",
+    "$X\\approx N(np,np(1-p))$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$X\\sim B(100,0.5)$，用正态近似$P(X\\leq 55)$。",
+      "approach": "连续性修正 $P(X\\leq 55.5)$。",
+      "solution": "$Z=(55.5-50)/5=1.1$，$\\Phi(1.1)\\approx 0.864$。"
+    },
+    {
+      "question": "解释为何 $\\bar X_n$的分布随 n 变窄。",
+      "approach": "$D(\\bar X_n)=\\sigma^2/n$。",
+      "solution": "方差随 n 减小。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "小样本用正态近似",
+      "reason": "需 n 足够大"
+    },
+    {
+      "mistake": "忘记连续性修正",
+      "reason": "离散→连续"
+    }
+  ]
+}

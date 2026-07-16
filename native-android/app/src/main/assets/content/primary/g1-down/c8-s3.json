@@ -1,0 +1,56 @@
+{
+  "id": "primary-g1-down-c8-s3",
+  "title": "图形的认识",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c8-s3",
+  "relatedTopics": [
+    "primary-g1-down-c8-s2",
+    "primary-g1-down-c8-s1"
+  ],
+  "difficulty": 1,
+  "summary": "总复习平面图形认识、拼组方法及与立体图形的区别，巩固图形特征。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "平面图形回顾",
+      "definition": "长方形、正方形、三角形、圆的特征及拼组。平平的图形，能拼出图案。两个三角形拼成正方形。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "平平的图形，能拼出图案。",
+      "example": "两个三角形拼成正方形。"
+    },
+    {
+      "name": "与立体区分",
+      "definition": "平面图形是“面”，立体图形是“体”，不要混淆。盒子是立体的，盒子上的面是平面的。长方体有6个长方形的面。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "盒子是立体的，盒子上的面是平面的。",
+      "example": "长方体有6个长方形的面。",
+      "counterexample": "名称不准"
+    }
+  ],
+  "keyPoints": [
+    "四种平面图形",
+    "会拼组",
+    "平面与立体不同",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "综合：下列哪个是平面图形？",
+      "approach": "平平的、能画在纸上。",
+      "solution": "三角形是平面图形。"
+    },
+    {
+      "question": "综合：两个三角形能拼成什么？",
+      "approach": "对边拼。",
+      "solution": "可拼成正方形。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "名称不准",
+      "reason": "说“圆”不是“球”。"
+    },
+    {
+      "mistake": "拼组方法错",
+      "reason": "边对边拼。"
+    }
+  ]
+}

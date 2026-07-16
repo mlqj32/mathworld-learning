@@ -1,0 +1,57 @@
+{
+  "id": "primary-g6-up-c4-s2",
+  "title": "比的基本性质",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c4-s2",
+  "relatedTopics": [
+    "primary-g6-up-c4-s1",
+    "primary-g6-up-c4-s3",
+    "primary-g6-up-c4-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握比的基本性质，化简比。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "基本性质",
+      "definition": "比的前项和后项同时乘或除以相同的数（0除外），比值不变。这是化简比的依据。同乘同除，比值不变。6:$8=3$:4。相关公式：a:$b=\\frac{ac}{bc}$",
+      "intuition": "同乘同除，比值不变。",
+      "example": "6:$8=3$:4。",
+      "formula": "$a:b=\\frac{ac}{bc}$"
+    },
+    {
+      "name": "化简比",
+      "definition": "把比化成最简整数比，前项后项互质。分数比、小数比先化整数再化简。像约分一样约到互质。0.5:$1=1$:2。",
+      "intuition": "像约分一样约到互质。",
+      "example": "0.5:$1=1$:2。"
+    }
+  ],
+  "keyPoints": [
+    "比的基本性质",
+    "化简比",
+    "结果最简整数比",
+    "区分化简比与求比值"
+  ],
+  "typicalProblems": [
+    {
+      "question": "化简18:24。",
+      "approach": "同除6。",
+      "solution": "3:4。"
+    },
+    {
+      "question": "化简$\\frac{1}{2}:\\frac{1}{3}$。",
+      "approach": "同乘6。",
+      "solution": "3:2。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只除前项",
+      "reason": "前后项同时除。"
+    },
+    {
+      "mistake": "化简比写分数",
+      "reason": "写a:b形式。"
+    }
+  ]
+}

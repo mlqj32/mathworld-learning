@@ -1,0 +1,58 @@
+{
+  "id": "uni-la-c6-s2",
+  "title": "§2 维数、基与坐标",
+  "level": "topic",
+  "parentSection": "uni-la-c6-s2",
+  "relatedTopics": [
+    "uni-la-c6-s1",
+    "uni-la-c6-s3",
+    "uni-la-c6-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握维数、基、坐标的概念及有限维空间理论。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "基",
+      "definition": "线性空间 V 中极大无关组；V 中任一向量唯一表示为基的线性组合。",
+      "intuition": "坐标化的参照。",
+      "example": "$\\mathbb{R}^3$标准基$\\mathbf e_1,\\mathbf e_2,\\mathbf e_3$。",
+      "counterexample": "基不唯一。"
+    },
+    {
+      "name": "坐标",
+      "definition": "若 $\\mathbf\\alpha=x_1\\mathbf\\alpha_1+\\cdots+x_n\\mathbf\\alpha_n$，则$(x_1,\\ldots,x_n)^T$为$\\mathbf\\alpha$在基$\\{\\mathbf\\alpha_i\\}$ 下的坐标。",
+      "intuition": "同向量不同基坐标不同。",
+      "example": "在标准基下坐标即本身。",
+      "counterexample": "维数=基向量个数。",
+      "formula": "$\\dim V=n$"
+    }
+  ],
+  "keyPoints": [
+    "有限维：存在有限基",
+    "$\\dim V=n$则任意 n+1 个向量相关",
+    "坐标映射是同构 $\\mathbb{R}^n\\to V$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "在基 $\\mathbf\\alpha_1=(1,0), \\\\ \\mathbf\\alpha_2=(1,1)$下求$\\mathbf\\beta=(2,1)$的坐标。",
+      "approach": "解 $x_1\\mathbf\\alpha_1+x_2\\mathbf\\alpha_2=\\mathbf\\beta$。",
+      "solution": "$(1,1)^T$。"
+    },
+    {
+      "question": "证明 n 维空间任意 n 个无关向量构成基。",
+      "approach": "无关且个数=维数。",
+      "solution": "是极大无关组。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "坐标与向量本身混淆",
+      "reason": "依赖基"
+    },
+    {
+      "mistake": "维数由向量个数而非无关性",
+      "reason": "须无关"
+    }
+  ]
+}

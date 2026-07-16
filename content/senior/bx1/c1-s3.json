@@ -1,0 +1,62 @@
+{
+  "id": "senior-bx1-c1-s3",
+  "title": "1.3 集合的基本运算",
+  "level": "topic",
+  "parentSection": "senior-bx1-c1-s3",
+  "relatedTopics": [
+    "senior-bx1-c1-s2",
+    "senior-bx1-c1-s4",
+    "senior-bx1-c1-s1"
+  ],
+  "difficulty": 3,
+  "summary": "掌握并集、交集、补集的定义与运算律，能结合 Venn 图与数轴解决含参数的集合运算问题。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "并集与交集",
+      "definition": "$A\\cup B = \\{x\\mid x\\in A \\text{ 或 } x\\in B\\}$；$A\\cap B = \\{x\\mid x\\in A \\text{ 且 } x\\in B\\}$。",
+      "intuition": "并集是“至少属于一个”，交集是“同时属于两个”。",
+      "formula": "$A\\cup B,\\quad A\\cap B$",
+      "example": "$\\{1,2\\} \\cup \\{2,3\\} = \\{1,2,3\\}$，$\\{1,2\\} \\cap \\{2,3\\} = \\{2\\}$。"
+    },
+    {
+      "name": "补集",
+      "definition": "设 U 为全集，$A\\subseteq U$，则$\\complement_U A = \\{x\\in U\\mid x\\notin A\\}$。",
+      "intuition": "补集是“在全集中去掉 A 剩下的部分”。",
+      "formula": "$\\complement_U A = U\\setminus A$",
+      "example": "若 $U=\\mathbb{R}$，$A = \\{x\\mid x>0\\}$，则$\\complement_U A = \\{x\\mid x\\leq 0\\}$。"
+    }
+  ],
+  "keyPoints": [
+    "运算律：交换律、结合律、分配律、德摩根律",
+    "含参问题先画数轴/Venn 图",
+    "注意空集参与运算的结果"
+  ],
+  "formulas": [
+    "$\\complement_U(A\\cup B)=\\complement_U A\\cap\\complement_U B$",
+    "$A\\cap(A\\cup B)=A$",
+    "$A\\cup\\varnothing=A$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 $U = \\{1,2,3,4\\}$，$A = \\{1,2\\}$，$B = \\{2,3\\}$，求$A\\cup B$与$\\complement_U(A\\cap B)$。",
+      "approach": "先求交并，再求补。",
+      "solution": "$A\\cup B = \\{1,2,3\\}$；$A\\cap B = \\{2\\}$，补集为$\\{1,3,4\\}$。"
+    },
+    {
+      "question": "已知 $A\\cap B = \\{2\\}$，$A\\cup B = \\{1,2,3\\}$，列举可能的 A,B。",
+      "approach": "2 必在两边，1、3 至少各属一边。",
+      "solution": "如 $A = \\{1,2\\}$，$B = \\{2,3\\}$或$A = \\{2,3\\}$，$B = \\{1,2\\}$ 等。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "并集写成“且”条件",
+      "reason": "并对应“或”，交对应“且”。"
+    },
+    {
+      "mistake": "求补集时忘记先确定全集",
+      "reason": "同一集合在不同全集中补集不同。"
+    }
+  ]
+}

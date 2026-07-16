@@ -1,0 +1,61 @@
+{
+  "id": "senior-bx2-c6-s4",
+  "title": "6.4 平面向量的应用",
+  "level": "topic",
+  "parentSection": "senior-bx2-c6-s4",
+  "relatedTopics": [
+    "senior-bx2-c6-s3",
+    "senior-bx2-c6-s2",
+    "senior-bx2-c6-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握数量积的定义、坐标公式与性质，会用向量解决平面几何中的长度、夹角、垂直与投影问题。",
+  "readingTimeMinutes": 17,
+  "concepts": [
+    {
+      "name": "数量积",
+      "definition": "$\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$；坐标形式$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2$；$\\vec a\\perp\\vec b\\Leftrightarrow\\vec a\\cdot\\vec b=0$。",
+      "intuition": "数量积衡量“同向程度”，垂直时为零。",
+      "formula": "$\\cos\\theta=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}$",
+      "example": "$\\vec i\\cdot\\vec j=0$。"
+    },
+    {
+      "name": "向量应用",
+      "definition": "用向量法证平行、垂直、求角；物理中功 $W=\\vec F\\cdot\\vec s$。",
+      "intuition": "把几何关系翻译成向量运算。",
+      "example": "证明中线互相平分可用向量表示各点。"
+    }
+  ],
+  "keyPoints": [
+    "数量积结果是数量不是向量",
+    "求夹角先算数量积再除以模长",
+    "投影向量 $\\text{proj}_{\\vec b}\\vec a=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|^2}\\vec b$"
+  ],
+  "formulas": [
+    "$\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$",
+    "$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2$",
+    "$\\vec a\\perp\\vec b \\Leftrightarrow \\vec a\\cdot\\vec b=0$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "已知 |$\\vec a|=3,|\\vec b|=4$，夹角$60^\\circ$，求$\\vec a\\cdot\\vec b$。",
+      "approach": "定义公式。",
+      "solution": "$3\\cdot4\\cdot\\cos60^\\circ=6$。"
+    },
+    {
+      "question": "证明：菱形的对角线互相垂直。",
+      "approach": "设 $\\overrightarrow{AB}=\\vec a,\\overrightarrow{AD}=\\vec b$，|$\\vec a|=|\\vec b|$。",
+      "solution": "$\\overrightarrow{AC}\\cdot\\overrightarrow{BD}=(\\vec a+\\vec b)\\cdot(\\vec b-\\vec a)=|\\vec b|^2-|\\vec a|^2=0$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "数量积写成向量",
+      "reason": "$\\vec a\\cdot\\vec b$是实数。"
+    },
+    {
+      "mistake": "$\\vec a\\cdot\\vec b=0$就推出$\\vec a=\\vec 0$或$\\vec b=\\vec 0$",
+      "reason": "还可能是垂直的非零向量。"
+    }
+  ]
+}

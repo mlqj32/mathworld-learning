@@ -1,0 +1,56 @@
+{
+  "id": "primary-g5-down-c7-s1",
+  "title": "折线统计图",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c7-s1",
+  "relatedTopics": [
+    "primary-g5-down-c6-s1",
+    "primary-g5-down-c6-s2",
+    "primary-g5-down-c6-s3"
+  ],
+  "difficulty": 2,
+  "summary": "认识折线统计图，分析数据变化趋势。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "折线图特点",
+      "definition": "折线统计图用折线的升降表示数量增减变化，既能看数量又能看趋势。横轴常表时间，纵轴表数量。线往上走表示增加。气温逐日变化用折线图。",
+      "intuition": "线往上走表示增加。",
+      "example": "气温逐日变化用折线图。"
+    },
+    {
+      "name": "读图分析",
+      "definition": "看最高点、最低点、上升下降趋势、变化快慢（斜率）。可预测大致走向但需结合实际。陡表示变化快。3月到6月销量持续上升。",
+      "intuition": "陡表示变化快。",
+      "example": "3月到6月销量持续上升。"
+    }
+  ],
+  "keyPoints": [
+    "会读折线统计图",
+    "分析增减趋势",
+    "找最高最低点",
+    "选合适统计图"
+  ],
+  "typicalProblems": [
+    {
+      "question": "折线下降表示什么？",
+      "approach": "看纵轴量。",
+      "solution": "数量减少。"
+    },
+    {
+      "question": "折线统计图适合什么数据？",
+      "approach": "变化趋势。",
+      "solution": "随时间变化的数据。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "折线当精确值外推",
+      "reason": "预测有不确定性。"
+    },
+    {
+      "mistake": "与条形图混淆",
+      "reason": "折线重趋势。"
+    }
+  ]
+}

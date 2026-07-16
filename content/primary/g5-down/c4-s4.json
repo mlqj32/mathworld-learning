@@ -1,0 +1,56 @@
+{
+  "id": "primary-g5-down-c4-s4",
+  "title": "约分",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c4-s4",
+  "relatedTopics": [
+    "primary-g5-down-c4-s3",
+    "primary-g5-down-c4-s5",
+    "primary-g5-down-c4-s2"
+  ],
+  "difficulty": 2,
+  "summary": "掌握约分，把分数化为最简分数。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "约分",
+      "definition": "把一个分数化成同它相等但分子分母都较小的分数叫约分。依据分数基本性质，分子分母同除以公因数。上下同时除公因数。$\\frac{8}{12}=\\frac{2}{3}$。",
+      "intuition": "上下同时除公因数。",
+      "example": "$\\frac{8}{12}=\\frac{2}{3}$。"
+    },
+    {
+      "name": "最简分数",
+      "definition": "分子分母只有公因数1的分数叫最简分数。约分要化到最简。不能再约。$\\frac{15}{25}=\\frac{3}{5}$。",
+      "intuition": "不能再约。",
+      "example": "$\\frac{15}{25}=\\frac{3}{5}$。"
+    }
+  ],
+  "keyPoints": [
+    "找分子分母公因数",
+    "同时除以公因数",
+    "化到最简",
+    "口算与短除"
+  ],
+  "typicalProblems": [
+    {
+      "question": "约分$\\frac{18}{24}$。",
+      "approach": "同除6。",
+      "solution": "$\\frac{3}{4}$。"
+    },
+    {
+      "question": "$\\frac{14}{21}$是最简吗？",
+      "approach": "公因数7。",
+      "solution": "不是，$\\frac{2}{3}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只约分子",
+      "reason": "必须同时约。"
+    },
+    {
+      "mistake": "未化最简",
+      "reason": "继续约到互质。"
+    }
+  ]
+}

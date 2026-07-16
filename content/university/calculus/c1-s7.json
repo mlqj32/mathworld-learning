@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-up-c1-s7",
+  "title": "第七节 无穷小的比较",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c1-s7",
+  "relatedTopics": [
+    "uni-calc-up-c1-s6",
+    "uni-calc-up-c1-s8",
+    "uni-calc-up-c1-s5"
+  ],
+  "difficulty": 4,
+  "summary": "掌握无穷小的等价关系与替换法则，简化极限计算。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "等价无穷小",
+      "definition": "$\\alpha\\sim\\beta$当$\\displaystyle\\lim\\frac\\alpha\\beta=1$；常用：$\\sin x\\sim x$，$\\tan x\\sim x$，$1-\\cos x\\sim x^2/2$，$\\ln(1+x)\\sim x$，$e^x-1\\sim x$（$x\\to 0$）。",
+      "intuition": "比值极限为 1 时可互相替换（乘除因子中）。",
+      "example": "$\\lim\\frac{\\tan x-\\sin x}{x^3}=\\lim\\frac{\\sin x(\\frac1{\\cos x}-1)}{x^3}$。",
+      "counterexample": "加减项中一般不能随意替换，需保留足够高阶。"
+    },
+    {
+      "name": "替换定理",
+      "definition": "若 $\\alpha\\sim\\alpha'$，$\\beta\\sim\\beta'$，则$\\lim\\frac\\alpha\\beta=\\lim\\frac{\\alpha'}{\\beta'}$（在相应极限存在时）。",
+      "intuition": "乘除结构下可用等价无穷小替换。",
+      "example": "$\\lim\\frac{\\sin 3x}{\\tan 2x}=\\lim\\frac{3x}{2x}=\\frac32$。",
+      "counterexample": "$\\lim\\frac{\\sin x-x}{x^3}$不能将$\\sin x$直接换为 x 得 0。"
+    }
+  ],
+  "keyPoints": [
+    "替换仅适用于乘除，加减需Taylor",
+    "必须同一趋近过程 $x\\to 0$",
+    "高阶无穷小在乘除中可忽略"
+  ],
+  "formulas": [
+    "$\\sin x\\sim x，\\tan x\\sim x，1-\\cos x\\sim\\frac{x^2}{2}$",
+    "$\\ln(1+x)\\sim x，e^x-1\\sim x$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\displaystyle\\lim_{x\\to 0}\\frac{\\sin 5x}{\\ln(1+2x)}$。",
+      "approach": "分子分母分别等价替换。",
+      "solution": "$\\frac{5x}{2x}=\\frac52$。"
+    },
+    {
+      "question": "求 $\\displaystyle\\lim_{x\\to 0}\\frac{\\sqrt{1+x}-\\sqrt{1-x}}{x}$。",
+      "approach": "有理化或用 $(1+x)^\\alpha-1\\sim\\alpha x$。",
+      "solution": "分子 $\\sim x$，极限为 1。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "加减中直接等价替换导致错误",
+      "reason": "如 $\\sin x-x\\sim 0$错"
+    },
+    {
+      "mistake": "不同过程混用",
+      "reason": "$x\\to\\infty$时需先换元"
+    }
+  ]
+}

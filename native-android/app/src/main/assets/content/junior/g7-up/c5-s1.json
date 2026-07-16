@@ -1,0 +1,60 @@
+{
+  "id": "junior-g7-up-c5-s1",
+  "title": "5.1 方程",
+  "level": "topic",
+  "parentSection": "junior-g7-up-c5-s1",
+  "relatedTopics": [
+    "junior-g7-up-c5-s2",
+    "junior-g7-up-c5-s3"
+  ],
+  "difficulty": 2,
+  "summary": "理解方程、方程的解等概念，会根据等量关系列一元一次方程。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "方程",
+      "definition": "含有未知数的等式叫方程；只含一个未知数且未知数次数为 1 的方程叫一元一次方程。",
+      "intuition": "方程是“带未知数的平衡天平”，两边相等。",
+      "formula": "$ax+b=0\\ (a\\neq0)$",
+      "example": "$2x+3=7$ 是一元一次方程；x²+$1=0$ 不是一次方程。",
+      "counterexample": "$2x+3$ 不是方程，没有等号。"
+    },
+    {
+      "name": "方程的解",
+      "definition": "使方程左右两边相等的未知数的值，叫方程的解。",
+      "intuition": "解就是“猜对”的那个数，代入后等式成立。",
+      "example": "$x=2$是$3x-1=5$ 的解，因为 3×$2-1=5$。",
+      "counterexample": "$x=1$不是$3x-1=5$ 的解，3×$1-1=2≠5$。"
+    }
+  ],
+  "keyPoints": [
+    "列方程关键是找等量关系",
+    "设未知数要清晰，单位要一致",
+    "检验：把解代入原方程看是否成立"
+  ],
+  "formulas": [
+    "$\\text{总量}=\\text{部分之和}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "某数加 5 等于 12，列方程。",
+      "approach": "设某数为 x，加 5 等于 12。",
+      "solution": "$x+5=12$。"
+    },
+    {
+      "question": "判断 $x=3$是否为$2(x-1)=4$ 的解。",
+      "approach": "代入左边计算。",
+      "solution": "$2(3-1)=4$，成立，是解。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "列方程时单位不统一",
+      "reason": "如一个用千克一个用克，须先统一。"
+    },
+    {
+      "mistake": "把代数式与方程混淆",
+      "reason": "必须有等号才是方程。"
+    }
+  ]
+}

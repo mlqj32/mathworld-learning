@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-down-c4-s3",
+  "title": "笔算乘法（进位）",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c4-s3",
+  "relatedTopics": [
+    "primary-g3-down-c4-s2",
+    "primary-g3-down-c4-s4",
+    "primary-g3-down-c4-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握两位数乘一位数（进位）的竖式。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "进位乘法",
+      "definition": "一位数乘两位数的个位，积满十向十位进1；再乘十位并加上进位。如27×3：7×$3=21$写1进2，2×$3+2=8$，得81。",
+      "intuition": "满十要进位。",
+      "example": "38×$2=76$。"
+    },
+    {
+      "name": "连续进位",
+      "definition": "每一步乘完检查有无进位，进位标在上方不遗漏。进位标记要清楚。56×$4=224$。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "进位标记要清楚。",
+      "example": "56×$4=224$。"
+    }
+  ],
+  "keyPoints": [
+    "个位乘进位",
+    "十位加进位",
+    "标记进位",
+    "验算"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$47×5=?$",
+      "approach": "7×$5=35$进3。",
+      "solution": "235。"
+    },
+    {
+      "question": "$29×3=?$",
+      "approach": "9×$3=27$进2。",
+      "solution": "87。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忘记加进位",
+      "reason": "十位要加。"
+    },
+    {
+      "mistake": "进位当积写下",
+      "reason": "进位标上方。"
+    }
+  ]
+}

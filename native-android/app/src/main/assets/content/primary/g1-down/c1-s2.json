@@ -1,0 +1,56 @@
+{
+  "id": "primary-g1-down-c1-s2",
+  "title": "图形的拼组",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c1-s2",
+  "relatedTopics": [
+    "primary-g1-down-c1-s1",
+    "primary-g1-down-c1-s3"
+  ],
+  "difficulty": 1,
+  "summary": "用两个或多个平面图形拼组，认识同一组图形可以拼出不同的图案和造型。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "图形拼组",
+      "definition": "用两个同样的三角形可以拼成一个正方形，用多个图形拼成新图案。像拼图，小块拼大块。两个相同的三角形拼成一个正方形。",
+      "intuition": "像拼图，小块拼大块。",
+      "example": "两个相同的三角形拼成一个正方形。"
+    },
+    {
+      "name": "创意拼搭",
+      "definition": "用长方形、三角形等拼出房子、小船等图案。发挥想象，不同组合不同效果。1个正方形和2个三角形可以拼成“房子”。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "发挥想象，不同组合不同效果。",
+      "example": "1个正方形和2个三角形可以拼成“房子”。",
+      "counterexample": "三角形拼法不对"
+    }
+  ],
+  "keyPoints": [
+    "动手拼一拼",
+    "两个三角形可拼正方形",
+    "拼组后图形种类可能变化",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "两个完全一样的三角形能拼成什么？",
+      "approach": "对边拼在一起。",
+      "solution": "可拼成正方形或更大的三角形。"
+    },
+    {
+      "question": "用1个圆和1个长方形能拼出什么？",
+      "approach": "想象组合。",
+      "solution": "如拼成“棒棒糖”图案。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "三角形拼法不对",
+      "reason": "要边对边拼，不能乱叠。"
+    },
+    {
+      "mistake": "认为拼完还是原来的图形",
+      "reason": "拼组后整体形状变了。"
+    }
+  ]
+}

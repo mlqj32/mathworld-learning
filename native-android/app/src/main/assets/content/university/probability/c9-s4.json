@@ -1,0 +1,60 @@
+{
+  "id": "uni-prob-c9-s4",
+  "title": "§4 多元线性回归",
+  "level": "topic",
+  "parentSection": "uni-prob-c9-s4",
+  "relatedTopics": [
+    "uni-prob-c9-s3",
+    "uni-prob-c9-s2",
+    "uni-prob-c9-s1"
+  ],
+  "difficulty": 4,
+  "summary": "了解多元线性回归、矩阵形式及多重共线性。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "多元回归",
+      "definition": "$Y=\\beta_0+\\beta_1 x_1+\\cdots+\\beta_p x_p+\\varepsilon$；矩阵$\\mathbf Y=\\mathbf X\\boldsymbol\\beta+\\boldsymbol\\varepsilon$，$\\hat{\\boldsymbol\\beta}=(\\mathbf X^T\\mathbf X)^{-1}\\mathbf X^T\\mathbf Y$。",
+      "intuition": "多自变量。",
+      "example": "房价与面积、房龄等。",
+      "counterexample": "需 $\\mathbf X^T\\mathbf X$可逆。"
+    },
+    {
+      "name": "多重共线性",
+      "definition": "自变量高度相关，$\\hat\\beta_i$不稳定、标准误大；VIF 诊断。",
+      "intuition": "解释困难。",
+      "example": "身高体重同时预测。",
+      "counterexample": "岭回归等处理。"
+    }
+  ],
+  "keyPoints": [
+    "调整 $R^2$ 惩罚变量数",
+    "F 检验整体显著",
+    "残差分析同单变量"
+  ],
+  "formulas": [
+    "$\\hat{\\boldsymbol\\beta}=(\\mathbf X^T\\mathbf X)^{-1}\\mathbf X^T\\mathbf Y$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "写出二元回归矩阵 $\\mathbf X$结构（含截距）。",
+      "approach": "第一列 1。",
+      "solution": "$\\mathbf X=[\\mathbf 1,\\mathbf x_1,\\mathbf x_2]$。"
+    },
+    {
+      "question": "共线性对 $\\hat\\beta$的影响？",
+      "approach": "方差膨胀。",
+      "solution": "估计不稳定，符号可能反常。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "变量越多越好",
+      "reason": "过拟合"
+    },
+    {
+      "mistake": "忽略共线性直接解释系数",
+      "reason": "需 VIF"
+    }
+  ]
+}

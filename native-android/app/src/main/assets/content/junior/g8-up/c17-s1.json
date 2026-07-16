@@ -1,0 +1,63 @@
+{
+  "id": "junior-g8-up-c17-s1",
+  "title": "17.1 用提公因式法分解因式",
+  "level": "topic",
+  "parentSection": "junior-g8-up-c17-s1",
+  "relatedTopics": [
+    "junior-g8-up-c17-s2",
+    "junior-g8-up-c16-s1",
+    "junior-g8-up-c16-s2"
+  ],
+  "difficulty": 3,
+  "summary": "理解因式分解与整式乘法的互逆关系，掌握提公因式法分解多项式，注意提尽与符号处理。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "因式分解的意义",
+      "definition": "把一个多项式化成几个整式的积的形式，叫做把这个多项式因式分解；它与整式乘法是互逆运算。",
+      "intuition": "乘法是把因子“展开成和”，因式分解是把和“拆回因子”。",
+      "example": "$x^2+5x+6=(x+2)(x+3)$，右边展开应还原左边。",
+      "counterexample": "$x^2+5x+6+1$ 再分解时不能把 +1 随意并入某一项。"
+    },
+    {
+      "name": "提公因式法",
+      "definition": "如果多项式的各项有公因式，可以把它提出来，使多项式化成公因式与另一个因式的乘积：$ma+mb+mc=m(a+b+c)$。",
+      "intuition": "像提取公共“资源”——各项都有的因子提出来，括号里剩“精简版”。",
+      "formula": "$ma+mb=m(a+b)$",
+      "example": "$6x^2y$−$9xy^2=3xy(2x$−3y)。",
+      "counterexample": "$x^2+xy=x(x+y)$正确，但$x^2+xy+1$ 只能提 x 得 x(x+y)+1，不能写成 x(x+y+1)。"
+    }
+  ],
+  "keyPoints": [
+    "先提系数，再提字母（取最低次幂）",
+    "公因式要提尽，括号内不再含公因式",
+    "首项为负时可先提 −1",
+    "因式分解结果要乘回去验证"
+  ],
+  "formulas": [
+    "$ma+mb=m(a+b)$",
+    "$ma-mb=m(a-b)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "分解因式 $4a^2b$−$8ab^2+12a^2b^2$。",
+      "approach": "找系数与字母的公因式 4ab。",
+      "solution": "4ab(a−$2b+3ab)$。"
+    },
+    {
+      "question": "分解 −$3x^2$−6x。",
+      "approach": "首项为负，提 −3x。",
+      "solution": "−$3x(x+2)$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "公因式未提尽",
+      "reason": "括号内仍含公因式说明分解未完成。"
+    },
+    {
+      "mistake": "提公因式后括号内项数错",
+      "reason": "每项都要除以公因式，漏项或符号错会导致展开不等。"
+    }
+  ]
+}

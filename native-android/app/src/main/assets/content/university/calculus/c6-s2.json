@@ -1,0 +1,59 @@
+{
+  "id": "uni-calc-up-c6-s2",
+  "title": "第二节 定积分在物理学上的应用",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c6-s2",
+  "relatedTopics": [
+    "uni-calc-up-c6-s1"
+  ],
+  "difficulty": 4,
+  "summary": "用定积分解决变力做功、液体压力等物理问题。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "变力做功",
+      "definition": "力 $F(x)$沿直线从 a 到 b 做功$W=\\int_a^b F(x)dx$。",
+      "intuition": "将力微元积分。",
+      "example": "弹簧 $F=kx$，拉长 s：$W=\\frac12 ks^2$。",
+      "counterexample": "力方向与位移一致才直接积分。"
+    },
+    {
+      "name": "液体压力",
+      "definition": "竖直平板 submerged，深度 h 处压强 $p=\\rho gh$，压力$P=\\int_a^b \\rho g h(y)\\,w(y)dy（w$为宽度）。",
+      "intuition": "深度随位置变，压强随之变。",
+      "example": "矩形池壁一侧压力对深度积分。",
+      "counterexample": "坐标原点选在水面或池底影响 h 表达式。"
+    }
+  ],
+  "keyPoints": [
+    "微元法：分割→近似→求和→取极限",
+    "单位统一（SI）",
+    "对称性简化"
+  ],
+  "formulas": [
+    "$W=\\int F\\,dx$",
+    "$P=\\int \\rho g h\\,dA$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "将弹簧从自然长拉长 0.1$\\, \\text{m}$，$k=200\\,\\text{N/m}$，求做功。",
+      "approach": "$W=\\int_0^{0.1}kx\\,dx$。",
+      "solution": "$W=\\frac12\\cdot 200\\cdot 0.01=1\\,\\text{J}$。"
+    },
+    {
+      "question": "半径 R 竖直圆柱桶满水，求底面所受总压力（设水面与桶顶齐）。",
+      "approach": "底面深度 R，$P=\\rho g R\\cdot\\pi R^2$。",
+      "solution": "$P=\\rho g\\pi R^3$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "做功积分力与位移方向不一致",
+      "reason": "需投影"
+    },
+    {
+      "mistake": "压力微元面积写错",
+      "reason": "宽×高微元"
+    }
+  ]
+}

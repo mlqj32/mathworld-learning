@@ -1,0 +1,61 @@
+{
+  "id": "senior-xx3-c7-s3",
+  "title": "7.3 离散型随机变量的数字特征",
+  "level": "topic",
+  "parentSection": "senior-xx3-c7-s3",
+  "relatedTopics": [
+    "senior-xx3-c7-s2",
+    "senior-xx3-c7-s4",
+    "senior-xx3-c7-s1"
+  ],
+  "difficulty": 5,
+  "summary": "掌握期望 $E(X)=\\sum x_ip_i$与方差$D(X)=E(X^2)-[E(X)]^2$ 的计算及性质，理解其统计意义。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "期望",
+      "definition": "$E(X)=\\sum x_i p_i$，表示随机变量取值的平均水平。",
+      "intuition": "长期重复试验的平均结果。",
+      "formula": "$E(X)=\\sum x_i p_i$",
+      "example": "掷骰子 $E(X)=3.5$。"
+    },
+    {
+      "name": "方差",
+      "definition": "$D(X)=E[(X-E(X))^2]=E(X^2)-[E(X)]^2$；$\\sigma(X)=\\sqrt{D(X)}$为标准差。",
+      "intuition": "方差衡量波动，越大越分散。",
+      "formula": "$D(X)=E(X^2)-[E(X)]^2$"
+    }
+  ],
+  "keyPoints": [
+    "$E(aX+b)=aE(X)+b$",
+    "$D(aX+b)=a^2D(X)$",
+    "线性变换下方差乘 $a^2$ 不加 b 影响"
+  ],
+  "formulas": [
+    "$E(X)=\\sum x_i p_i$",
+    "$D(X)=E(X^2)-[E(X)]^2$",
+    "$D(aX+b)=a^2D(X)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "X 分布列：$P(X=0)=0.5,P(X=2)=0.5$，求 E(X),$D(X)$。",
+      "approach": "定义计算。",
+      "solution": "$E(X)=1$；$E(X^2)=2$，D(X)=2-1=1$。"
+    },
+    {
+      "question": "D($2X+3)$与$D(X)$ 关系？",
+      "approach": "方差性质。",
+      "solution": "$D(2X+3)=4D(X)$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$D(X+3)=D(X)+3$",
+      "reason": "加常数不改变方差。"
+    },
+    {
+      "mistake": "期望公式漏乘概率",
+      "reason": "$E(X)=\\sum x_i p_i$不是$\\sum x_i$。"
+    }
+  ]
+}

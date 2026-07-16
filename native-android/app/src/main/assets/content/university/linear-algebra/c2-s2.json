@@ -1,0 +1,62 @@
+{
+  "id": "uni-la-c2-s2",
+  "title": "§2 矩阵的运算",
+  "level": "topic",
+  "parentSection": "uni-la-c2-s2",
+  "relatedTopics": [
+    "uni-la-c2-s1",
+    "uni-la-c2-s3",
+    "uni-la-c2-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握矩阵的加法、数乘、乘法、转置及运算律。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "矩阵乘法",
+      "definition": "$C=AB，c_{ij}=\\sum_k a_{ik}b_{kj}$；$A_{m\\times n}B_{n\\times p}=C_{m\\times p}$。",
+      "intuition": "左列数=右行数。",
+      "example": "$\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}A=A$。",
+      "counterexample": "一般 $AB\\neq BA$。",
+      "formula": "$c_{ij}=\\sum_k a_{ik}b_{kj}$"
+    },
+    {
+      "name": "转置",
+      "definition": "$(A^T)_{ij}=a_{ji}$；$(AB)^T=B^TA^T$。",
+      "intuition": "行列互换。",
+      "example": "对称矩阵 $A^T=A$。",
+      "counterexample": "转置与逆可交换（可逆时）。"
+    }
+  ],
+  "keyPoints": [
+    "结合律 $(AB)C=A(BC)$",
+    "分配律",
+    "数乘与乘法可交换"
+  ],
+  "formulas": [
+    "$(AB)^T=B^TA^T$",
+    "$(AB)C=A(BC)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 AB，$A=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}, \\\\ B=\\begin{pmatrix}1&1\\\\1&0\\end{pmatrix}$。",
+      "approach": "按定义。",
+      "solution": "$AB=\\begin{pmatrix}3&1\\\\1&0\\end{pmatrix}$。"
+    },
+    {
+      "question": "验证 $(AB)^T=B^TA^T$。",
+      "approach": "取具体矩阵。",
+      "solution": "两边计算相等。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "维度不匹配仍相乘",
+      "reason": "检查内维"
+    },
+    {
+      "mistake": "$(AB)^{-1}=A^{-1}B^{-1}$",
+      "reason": "应为 $B^{-1}A^{-1}$"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "primary-g1-down-c5-s2",
+  "title": "笔算减法",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c5-s2",
+  "relatedTopics": [
+    "primary-g1-down-c5-s1",
+    "primary-g1-down-c5-s3"
+  ],
+  "difficulty": 1,
+  "summary": "学习100以内两位数减两位数的不退位竖式计算，数位对齐从个位减起。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "竖式减法",
+      "definition": "竖式减法同样数位对齐，从个位减起，被减数写在上面。从上往下减，个位先减。竖式：$68-23$，8-3=5$，6-2=4$，得45。相关公式：$68-23=45$",
+      "intuition": "从上往下减，个位先减。",
+      "example": "竖式：$68-23$，8-3=5$，6-2=4$，得45。",
+      "formula": "$68-23=45$"
+    },
+    {
+      "name": "不退位减法",
+      "definition": "各位被减数都大于减数，直接相减，如$79-36=43$。个位够减、十位也够减，直接算。$85-42=43$。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "个位够减、十位也够减，直接算。",
+      "example": "$85-42=43$。",
+      "counterexample": "减数和被减数位置反"
+    }
+  ],
+  "keyPoints": [
+    "被减数在上",
+    "从个位减起",
+    "数位对齐",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "竖式计算58-26。",
+      "approach": "$8-6=2$，5-2=3$。",
+      "solution": "$58-26=32$。"
+    },
+    {
+      "question": "$73-51=?$",
+      "approach": "竖式计算。",
+      "solution": "$73-51=22$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "减数和被减数位置反",
+      "reason": "大数（被减数）写上面。"
+    },
+    {
+      "mistake": "个位不够仍直接减",
+      "reason": "如32-18需要退位，本课练不退位的。"
+    }
+  ],
+  "formulas": [
+    "$57-24=33$",
+    "$96-35=61$"
+  ]
+}

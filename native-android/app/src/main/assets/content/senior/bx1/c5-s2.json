@@ -1,0 +1,61 @@
+{
+  "id": "senior-bx1-c5-s2",
+  "title": "5.2 三角函数的概念",
+  "level": "topic",
+  "parentSection": "senior-bx1-c5-s2",
+  "relatedTopics": [
+    "senior-bx1-c5-s1",
+    "senior-bx1-c5-s3",
+    "senior-bx1-c5-s4"
+  ],
+  "difficulty": 3,
+  "summary": "掌握任意角三角函数的定义（单位圆/终边上点），理解同角三角函数基本关系式，会求各象限三角函数值。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "三角函数定义",
+      "definition": "设角 $\\alpha$终边上点$P(x,y)，r=\\sqrt{x^2+y^2}$，则$\\sin\\alpha=\\dfrac yr$，$\\cos\\alpha=\\dfrac xr$，$\\tan\\alpha=\\dfrac yx$（$x\\neq0$）。",
+      "intuition": "正弦是纵坐标比，余弦是横坐标比，正切是纵比横。",
+      "formula": "$\\sin\\alpha=\\dfrac{y}{r}，\\cos\\alpha=\\dfrac{x}{r}，\\tan\\alpha=\\dfrac{y}{x}$",
+      "example": "终边过 (3,4)，r=5，$\\sin\\alpha=\\dfrac45$，$\\cos\\alpha=\\dfrac35$。"
+    },
+    {
+      "name": "基本关系",
+      "definition": "$\\sin^2\\alpha+\\cos^2\\alpha=1$；$\\tan\\alpha=\\dfrac{\\sin\\alpha}{\\cos\\alpha}$（$\\cos\\alpha\\neq0$）。",
+      "intuition": "单位圆上 $x^2+y^2=1$ 的自然结果。",
+      "formula": "$\\sin^2\\alpha+\\cos^2\\alpha=1$"
+    }
+  ],
+  "keyPoints": [
+    "符号看象限：一全正、二正弦、三正切、四余弦",
+    "已知一个三角函数值求其他需考虑象限",
+    "$\\tan\\alpha$在终边垂直 x 轴时无定义"
+  ],
+  "formulas": [
+    "$\\sin^2\\alpha+\\cos^2\\alpha=1$",
+    "$\\tan\\alpha=\\dfrac{\\sin\\alpha}{\\cos\\alpha}$",
+    "$r=\\sqrt{x^2+y^2}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "已知 $\\sin\\alpha=\\dfrac35$，$\\alpha$在第二象限，求$\\cos\\alpha$。",
+      "approach": "平方关系+象限符号。",
+      "solution": "$\\cos\\alpha=-\\dfrac45$（第二象限余弦负）。"
+    },
+    {
+      "question": "终边过 (-1,-1)，求 $\\tan\\alpha$。",
+      "approach": "$\\tan\\alpha=y/x$。",
+      "solution": "$\\tan\\alpha=1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忽略象限定符号",
+      "reason": "平方关系只给绝对值，象限决定正负。"
+    },
+    {
+      "mistake": "用终边过原点点求三角函数",
+      "reason": "终边不能与原点重合。"
+    }
+  ]
+}

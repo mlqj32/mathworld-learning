@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-up-c6-s2",
+  "title": "笔算除法（商是一位数）",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c6-s2",
+  "relatedTopics": [
+    "primary-g4-up-c6-s1",
+    "primary-g4-up-c6-s3",
+    "primary-g4-up-c6-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握商是一位数的除法竖式。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "商是一位数",
+      "definition": "被除数的前一位或前两位够除，商写在个位或相应低位，整个商是一位或几位但最高位在个位级。通常指除数较大。",
+      "intuition": "看被除数前几位的够除情况。",
+      "example": "84÷$21=4$。"
+    },
+    {
+      "name": "试商",
+      "definition": "用乘法口诀试商，商与除数乘积接近被除数且不超过。试商乘除数比被除数小。96÷12试商8。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "试商乘除数比被除数小。",
+      "example": "96÷12试商8。"
+    }
+  ],
+  "keyPoints": [
+    "试商方法",
+    "商乘除数≤被除数",
+    "调商",
+    "验算"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$72÷18=?$",
+      "approach": "试4：18×$4=72$。",
+      "solution": "4。"
+    },
+    {
+      "question": "$56÷14=?$",
+      "approach": "试4。",
+      "solution": "4。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "试商过大",
+      "reason": "乘积超被除数。"
+    },
+    {
+      "mistake": "不调商",
+      "reason": "试不对要调整。"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "primary-g5-down-c5-s2",
+  "title": "平移和旋转的应用",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c5-s2",
+  "relatedTopics": [
+    "primary-g5-down-c5-s1",
+    "primary-g5-down-c4-s1",
+    "primary-g5-down-c4-s2"
+  ],
+  "difficulty": 2,
+  "summary": "应用平移旋转设计图案、解决问题。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "图案设计",
+      "definition": "利用平移、旋转可创造重复图案，如窗花、地砖、商标。通过基本图形的多次运动得到复杂美观图形。重复运动产生对称美。等边三角形旋转120°重合。",
+      "intuition": "重复运动产生对称美。",
+      "example": "等边三角形旋转120°重合。"
+    },
+    {
+      "name": "解决问题",
+      "definition": "在方格中通过平移旋转重合图形，判断图形变换关系，还原原图形位置。逆着操作可还原。旋转180°后与原图重合。",
+      "intuition": "逆着操作可还原。",
+      "example": "旋转180°后与原图重合。"
+    }
+  ],
+  "keyPoints": [
+    "用平移旋转设计图案",
+    "判断图形变换",
+    "方格纸操作",
+    "识别运动类型"
+  ],
+  "typicalProblems": [
+    {
+      "question": "正方形绕中心转90°几次重合？",
+      "approach": "360÷90。",
+      "solution": "4次。"
+    },
+    {
+      "question": "平移能重合图形吗？",
+      "approach": "形状相同方向相同。",
+      "solution": "可以，若方向一致。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "旋转中心选错",
+      "reason": "明确绕哪点。"
+    },
+    {
+      "mistake": "格数方向搞混",
+      "reason": "标清左右上下。"
+    }
+  ]
+}

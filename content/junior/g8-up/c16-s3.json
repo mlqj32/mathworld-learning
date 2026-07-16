@@ -1,0 +1,64 @@
+{
+  "id": "junior-g8-up-c16-s3",
+  "title": "16.3 乘法公式",
+  "level": "topic",
+  "parentSection": "junior-g8-up-c16-s3",
+  "relatedTopics": [
+    "junior-g8-up-c16-s2",
+    "junior-g8-up-c16-s1"
+  ],
+  "difficulty": 3,
+  "summary": "熟练运用平方差公式与完全平方公式进行整式乘法与化简，能识别结构并正向、逆向使用。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "平方差公式",
+      "definition": "两个数的和与这两个数的差的积，等于它们的平方差：(a+b)(a−$b)=a^2$−$b^2$。",
+      "intuition": "交叉项 +ab 与 −ab 正好抵消，只剩平方项。",
+      "formula": "$(a+b)(a-b)=a^2-b^2$",
+      "example": "($3x+2y)(3x$−$2y)=9x^2$−$4y^2$。",
+      "counterexample": "(a−b)(b−$a)=$−(a−$b)^2$，不是$a^2$−$b^2$，因结构需“同号同、异号异”。"
+    },
+    {
+      "name": "完全平方公式",
+      "definition": "两数和（或差）的平方，等于它们的平方和加上（或减去）它们积的 2 倍：(a±$b)^2=a^2$±$2ab+b^2$。",
+      "intuition": "正方形面积 = 两小正方形 + 两个矩形，中间项 2ab 来自两个矩形。",
+      "formula": "$(a+b)^2=a^2+2ab+b^2,\\quad (a-b)^2=a^2-2ab+b^2$",
+      "example": "(x−$5)^2=x^2$−$10x+25$。",
+      "counterexample": "$(a+b)^2≠a^2+b^2$，缺少 2ab 项。"
+    }
+  ],
+  "keyPoints": [
+    "先识别 a、b 是谁，再套公式",
+    "完全平方中间项系数是 2ab，符号与公式一致",
+    "公式可逆用于因式分解",
+    "展开后仍要检查是否还能化简"
+  ],
+  "formulas": [
+    "$(a+b)(a-b)=a^2-b^2$",
+    "$(a+b)^2=a^2+2ab+b^2$",
+    "$(a-b)^2=a^2-2ab+b^2$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用公式计算 $(998)^2$−$(1002)^2$。",
+      "approach": "识别平方差：$a=1000$，b=2$。",
+      "solution": "(1000−$2)(1000+2)=1000^2$−$4=999996$。"
+    },
+    {
+      "question": "计算 (2x−$3y)^2$。",
+      "approach": "完全平方公式，a=2x$，b=3y$，用减号公式。",
+      "solution": "$4x^2$−$12xy+9y^2$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "完全平方漏掉 2ab",
+      "reason": "中间项是 2×第一项×第二项，不是 1 倍。"
+    },
+    {
+      "mistake": "平方差公式中 a、b 识别错误",
+      "reason": "两项必须一项全为“和”、一项全为“差”，且对应位置相同。"
+    }
+  ]
+}

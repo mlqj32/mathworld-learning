@@ -1,0 +1,60 @@
+{
+  "id": "senior-bx2-c10-s2",
+  "title": "10.2 事件的相互独立性",
+  "level": "topic",
+  "parentSection": "senior-bx2-c10-s2",
+  "relatedTopics": [
+    "senior-bx2-c10-s1",
+    "senior-bx2-c10-s3"
+  ],
+  "difficulty": 4,
+  "summary": "理解条件概率与乘法公式，掌握相互独立事件的概念，会用 $P(AB)=P(A)P(B)$ 计算独立事件概率。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "条件概率",
+      "definition": "$P(B|A)=\\dfrac{P(AB)}{P(A)}$（$P(A)>0$），表示在 A 发生条件下 B 发生的概率。",
+      "intuition": "已知 A 发生后，样本空间缩小为 A。",
+      "formula": "$P(B|A)=\\dfrac{P(AB)}{P(A)}$",
+      "example": "抽球不放回时第二次概率依赖第一次。"
+    },
+    {
+      "name": "相互独立",
+      "definition": "A,B 独立 $\\Leftrightarrow P(AB)=P(A)P(B)$；独立时$P(B|A)=P(B)$。",
+      "intuition": "一事件是否发生不影响另一事件概率。",
+      "formula": "$P(AB)=P(A)P(B)$"
+    }
+  ],
+  "keyPoints": [
+    "独立与互斥不同：独立用乘法，互斥用加法",
+    "不放回抽样通常不独立",
+    "条件概率用缩小样本空间理解"
+  ],
+  "formulas": [
+    "$P(B|A)=\\dfrac{P(AB)}{P(A)}$",
+    "$P(AB)=P(A)P(B)\\text{（独立）}$",
+    "$P(A\\cup B)=P(A)+P(B)-P(AB)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$P(A)=0.6,P(B)=0.5,P(AB)=0.3$，问 A,B 是否独立？",
+      "approach": "验 P(A)$P(B)$。",
+      "solution": "$0.6\\times0.5=0.3=P(AB)$，独立。"
+    },
+    {
+      "question": "独立掷两骰，和为 7 的概率？",
+      "approach": "列举或独立。",
+      "solution": "$P=\\dfrac6{36}=\\dfrac16$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "独立与互斥等同",
+      "reason": "互斥且 $P>0$ 时必不独立。"
+    },
+    {
+      "mistake": "条件概率分母用 $P(B)$",
+      "reason": "应为 $P(A)$。"
+    }
+  ]
+}

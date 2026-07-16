@@ -1,0 +1,95 @@
+/* 数学世界 · Design Tokens */
+:root {
+  /* 间距 */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+
+  /* 圆角 */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  /* 字体 */
+  --font-serif: "LXGW WenKai", "Source Han Serif SC", "Noto Serif SC", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --line-height-body: 1.8;
+  --line-height-heading: 1.35;
+
+  /* 动效 */
+  --transition-fast: 150ms ease;
+  --transition-page: 250ms ease;
+
+  /* 布局 */
+  --sidebar-width: 340px;
+  --header-height: 56px;
+  --reader-max-width: 760px;
+}
+
+/* 浅色主题（默认） */
+[data-theme="light"] {
+  --color-ink: #1a2332;
+  --color-surface: #faf8f5;
+  --color-muted: #5c6578;
+  --color-accent: #1e3a5f;
+  --color-accent-soft: #2d5280;
+  --color-gold: #c9a962;
+  --color-border: #e5e0d8;
+  --color-card: #ffffff;
+  --color-card-hover: #f5f2ec;
+  --color-highlight: #eef3fa;
+  --color-warning-bg: #fef6e8;
+  --color-warning-border: #e8c878;
+  --shadow-card: 0 1px 3px rgba(30, 58, 95, 0.06), 0 4px 12px rgba(30, 58, 95, 0.04);
+  --shadow-elevated: 0 8px 24px rgba(30, 58, 95, 0.1);
+}
+
+/* 深色主题 */
+[data-theme="dark"] {
+  --color-ink: #e8e6e3;
+  --color-surface: #0f1419;
+  --color-muted: #9aa3b2;
+  --color-accent: #7eb8da;
+  --color-accent-soft: #5a9ec4;
+  --color-gold: #d4b87a;
+  --color-border: #2a3344;
+  --color-card: #1a2230;
+  --color-card-hover: #222c3d;
+  --color-highlight: #1e2a3d;
+  --color-warning-bg: #2a2418;
+  --color-warning-border: #8a7340;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.3), 0 4px 12px rgba(0, 0, 0, 0.2);
+  --shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* 护眼主题 */
+[data-theme="eye-care"] {
+  --color-ink: #3d4a3a;
+  --color-surface: #f4f1e8;
+  --color-muted: #6b7565;
+  --color-accent: #4a6741;
+  --color-accent-soft: #5c7d52;
+  --color-gold: #a89060;
+  --color-border: #d8d4c8;
+  --color-card: #faf7ef;
+  --color-card-hover: #ede9df;
+  --color-highlight: #e8efe4;
+  --color-warning-bg: #f5eed8;
+  --color-warning-border: #c4b070;
+  --shadow-card: 0 1px 3px rgba(61, 74, 58, 0.06), 0 4px 12px rgba(61, 74, 58, 0.04);
+  --shadow-elevated: 0 8px 24px rgba(61, 74, 58, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

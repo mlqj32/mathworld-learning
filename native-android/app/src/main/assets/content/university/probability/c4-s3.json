@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c4-s3",
+  "title": "§3 协方差及相关系数",
+  "level": "topic",
+  "parentSection": "uni-prob-c4-s3",
+  "relatedTopics": [
+    "uni-prob-c4-s2",
+    "uni-prob-c4-s4",
+    "uni-prob-c4-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握协方差、相关系数及不相关与独立的关系。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "协方差",
+      "definition": "$\\text{Cov}(X,Y)=E[(X-E(X))(Y-E(Y))]=E(XY)-E(X)E(Y)$。",
+      "intuition": "线性相关程度。",
+      "example": "$\\text{Cov}(X,X)=D(X)$。",
+      "counterexample": "协方差为零不相关。"
+    },
+    {
+      "name": "相关系数",
+      "definition": "$\\rho_{XY}=\\frac{\\text{Cov}(X,Y)}{\\sigma_X\\sigma_Y}$；|$\\rho|\\leq 1$；|$\\rho|=1$当且仅当线性关系 a.e.。",
+      "intuition": "标准化协方差。",
+      "example": "完全线性相关时 |$\\rho|=1$。",
+      "counterexample": "不相关 $\\Leftrightarrow\\rho=0$。",
+      "formula": "$\\rho=\\frac{\\text{Cov}(X,Y)}{\\sigma_X\\sigma_Y}$"
+    }
+  ],
+  "keyPoints": [
+    "$D(X+Y)=D(X)+D(Y)+2\\text{Cov}(X,Y)$",
+    "独立 $\\Rightarrow$不相关",
+    "反例：X,Y 不相关但不独立"
+  ],
+  "formulas": [
+    "$\\text{Cov}(X,Y)=E(XY)-E(X)E(Y)$",
+    "$\\rho=\\frac{\\text{Cov}}{\\sigma_X\\sigma_Y}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 $\\text{Cov}(X,Y)=2,D(X)=4,D(Y)=9$，求$\\rho$。",
+      "approach": "公式。",
+      "solution": "$\\rho=2/(2\\cdot 3)=1/3$。"
+    },
+    {
+      "question": "构造不相关但不独立的 X,Y。",
+      "approach": "如 X 均匀 (-1,1)，$Y=X^2$。",
+      "solution": "$\\text{Cov}=0$但 Y 完全由 X 决定。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "不相关即独立",
+      "reason": "仅线性无关"
+    },
+    {
+      "mistake": "$\\rho$超 1",
+      "reason": "计算错误"
+    }
+  ]
+}

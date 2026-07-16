@@ -1,0 +1,61 @@
+{
+  "id": "uni-prob-c8-s2",
+  "title": "§2 假设检验的两类错误",
+  "level": "topic",
+  "parentSection": "uni-prob-c8-s2",
+  "relatedTopics": [
+    "uni-prob-c8-s1",
+    "uni-prob-c8-s3",
+    "uni-prob-c8-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握两类错误、功效函数及样本量与 $\\alpha,\\beta$的关系。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "两类错误",
+      "definition": "第一类 $\\alpha=P(\\text{拒 }H_0|H_0\\text{ 真})$；第二类$\\beta=P(\\text{不拒 }H_0|H_1\\text{ 真})$；功效$1-\\beta$。",
+      "intuition": "决策风险。",
+      "example": "医学诊断假阳性/假阴性。",
+      "counterexample": "$\\alpha,\\beta$此消彼长（固定 n）。"
+    },
+    {
+      "name": "OC 曲线",
+      "definition": "展示不同真实参数下拒绝 $H_0$ 的概率。",
+      "intuition": "评价检验性能。",
+      "example": "样本增大 $\\beta$减小。",
+      "counterexample": "功效越大越好。"
+    }
+  ],
+  "keyPoints": [
+    "控制 $\\alpha$再减小$\\beta$（增大 n）",
+    "贝叶斯决策不同框架",
+    "p 值是最小 $\\alpha$使拒绝"
+  ],
+  "formulas": [
+    "$\\alpha=P(\\text{I 型错误})$",
+    "$\\beta=P(\\text{II 型错误})$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$\\alpha=0.05, \\\\ \\beta=0.2$含义？",
+      "approach": "两类错误概率。",
+      "solution": "真 $H_0$错拒 5%；真$H_1$ 漏检 20%。"
+    },
+    {
+      "question": "如何同时减小 $\\alpha$和$\\beta$？",
+      "approach": "增大样本量。",
+      "solution": "增加 n。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$\\alpha+\\beta=1$",
+      "reason": "一般不成立"
+    },
+    {
+      "mistake": "p 值是 $H_0$ 成立概率",
+      "reason": "是在 $H_0$ 下至少如此极端的概率"
+    }
+  ]
+}

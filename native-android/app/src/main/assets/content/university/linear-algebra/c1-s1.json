@@ -1,0 +1,62 @@
+{
+  "id": "uni-la-c1-s1",
+  "title": "§1 二阶与三阶行列式",
+  "level": "topic",
+  "parentSection": "uni-la-c1-s1",
+  "relatedTopics": [
+    "uni-la-c1-s2",
+    "uni-la-c1-s3",
+    "uni-la-c1-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握二阶、三阶行列式的定义、对角线法则与展开计算。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "二阶行列式",
+      "definition": "$\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}$=ad-bc。",
+      "intuition": "主对角线乘积减副对角线乘积。",
+      "example": "$\\begin{vmatrix}1&2\\\\3&4\\end{vmatrix}$=-2。",
+      "counterexample": "三阶以上不能用对角线法则。",
+      "formula": "$\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc$"
+    },
+    {
+      "name": "三阶行列式",
+      "definition": "按第一行展开：$a_{11}M_{11}-a_{12}M_{12}+a_{13}M_{13}$，或萨鲁斯法则（仅三阶）。",
+      "intuition": "代数余子式展开。",
+      "example": "$\\begin{vmatrix}1&0&0\\\\0&2&0\\\\0&0&3\\end{vmatrix}$=6。",
+      "counterexample": "萨鲁斯法则不能推广到四阶。"
+    }
+  ],
+  "keyPoints": [
+    "展开按行（列）选零多的行",
+    "符号 $(-1)^{i+j}$",
+    "二阶、三阶是 n 阶特例"
+  ],
+  "formulas": [
+    "$\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$",
+    "$a_{ij}M_{ij}\\text{ 展开}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 $\\begin{vmatrix}2&1\\\\-1&3\\end{vmatrix}$。",
+      "approach": "公式 ad-bc。",
+      "solution": "$6+1=7$。"
+    },
+    {
+      "question": "计算 $\\begin{vmatrix}1&2&3\\\\0&1&4\\\\5&6&0\\end{vmatrix}$。",
+      "approach": "按第一行展开或化零。",
+      "solution": "按第三列展开较简，得 -$5\\cdot\\begin{vmatrix}2&3\\\\1&4\\end{vmatrix}+0=25$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "四阶用对角线法则",
+      "reason": "仅三阶可用萨鲁斯"
+    },
+    {
+      "mistake": "余子式符号错",
+      "reason": "$(-1)^{i+j}$"
+    }
+  ]
+}

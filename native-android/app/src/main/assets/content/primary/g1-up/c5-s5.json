@@ -1,0 +1,63 @@
+{
+  "id": "primary-g1-up-c5-s5",
+  "title": "逆向用加法解决问题",
+  "level": "topic",
+  "parentSection": "primary-g1-up-c5-s5",
+  "relatedTopics": [
+    "primary-g1-up-c5-s4",
+    "primary-g1-up-c5-s6",
+    "primary-g1-up-c5-s3"
+  ],
+  "difficulty": 1,
+  "summary": "解决逆向加法问题：已知和一个加数，求另一个加数，如（ ）+$6=14$。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "逆向思维",
+      "definition": "知道和与一个加数，求另一个加数，想“几加6等于14”。加法反过来想：从和中去掉已知的加数。（ ）+$9=17$，想$17-9=8$，填8。相关公式：(\\;)+$6=14 \\Rightarrow 14-6=8$",
+      "intuition": "加法反过来想：从和中去掉已知的加数。",
+      "example": "（ ）+$9=17$，想$17-9=8$，填8。",
+      "counterexample": "不是用加法算，而是用减法求未知加数。",
+      "formula": "$(\\;)+6=14 \\Rightarrow 14-6=8$"
+    },
+    {
+      "name": "加减互逆",
+      "definition": "加法算式中，和减去一个加数等于另一个加数。$3+5=8$，那么$8-5=3$，8-3=5$。$7+$（ ）=15，15-7=8$。",
+      "intuition": "$3+5=8$，那么$8-5=3$，8-3=5$。",
+      "example": "$7+$（ ）=15，15-7=8$。",
+      "counterexample": "用加法算未知加数"
+    }
+  ],
+  "keyPoints": [
+    "求未知加数用减法",
+    "和-已知加数=未知加数",
+    "可以想凑十或组成",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "（ ）+$8=15$",
+      "approach": "$15-8=7$。",
+      "solution": "填7。"
+    },
+    {
+      "question": "$9+$（ ）=16",
+      "approach": "$16-9=7$。",
+      "solution": "填7。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "用加法算未知加数",
+      "reason": "应该用和减去已知加数。"
+    },
+    {
+      "mistake": "减数和被减数搞反",
+      "reason": "和是被减数，已知加数是减数。"
+    }
+  ],
+  "formulas": [
+    "$14-6=8$",
+    "$17-9=8$"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "junior-g8-down-c19-s2",
+  "title": "19.2 一次函数",
+  "level": "topic",
+  "parentSection": "junior-g8-down-c19-s2",
+  "relatedTopics": [
+    "junior-g8-down-c19-s1",
+    "junior-g8-down-c19-s3"
+  ],
+  "difficulty": 3,
+  "summary": "理解一次函数 $y=kx+b$ 的概念与图象性质，掌握 k、b 对图象位置与增减性的影响及求解析式方法。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "一次函数与正比例函数",
+      "definition": "形如 $y=kx+b$（k、b 常数，k≠0$）的函数叫一次函数；$k≠0$且$b=0$时$y=kx$ 叫正比例函数，图象过原点。",
+      "intuition": "k 决定“倾斜程度与方向”，b 决定“整体上移或下移”。",
+      "formula": "$y=kx+b\\ (k\\neq0)$",
+      "example": "$y=$−$2x+3$中$k=$−$2<0$，函数值随 x 增大而减小。",
+      "counterexample": "$y=5$ 不是一次函数（$k=0$），是常值函数。"
+    },
+    {
+      "name": "一次函数图象性质",
+      "definition": "图象是一条直线；$k>0$ 时 y 随 x 增大而增大，k<0$ 时 y 随 x 增大而减小；与 y 轴交点 (0,b)，与 x 轴交点 (−$b/k,0)$。",
+      "intuition": "画两点定直线——常取 (0,b) 和 (−$b/k,0)$。",
+      "formula": "$k>0\\Rightarrow\\text{递增};\\quad \\quad k<0\\Rightarrow\\text{递减}$",
+      "example": "$y=2x$−4 过 (0,−4)、(2,0)，k=2>0$ 递增。"
+    }
+  ],
+  "keyPoints": [
+    "一次函数图象必为直线，两点确定一条直线",
+    "k 的符号决定增减性，|k| 决定倾斜程度",
+    "求解析式常用待定系数法",
+    "正比例函数是一次函数的特例"
+  ],
+  "formulas": [
+    "$y=kx+b\\ (k\\neq0)$",
+    "$y=kx\\ (k\\neq0，b=0)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "一次函数过 (1,5)、(−1,1)，求解析式。",
+      "approach": "待定系数法列方程组。",
+      "solution": "$k+b=5$，−$k+b=1$，解得$k=2$，b=3$，y=2x+3$。"
+    },
+    {
+      "question": "比较 $y=$−$3x+2$与$y=$−3x−1 图象位置关系。",
+      "approach": "k 相同则平行；比较 b 大小看上下。",
+      "solution": "k 均为 −3，两直线平行；前者在后者上方（截距 $2>$−1）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把 b 当成 x 轴截距直接写 b",
+      "reason": "y 轴截距是 b，x 轴截距是 −$b/k$（$k≠0$）。"
+    },
+    {
+      "mistake": "$k<0$ 时仍说 y 随 x 增大而增大",
+      "reason": "k 的符号与增减性相反：$k<0$ 递减。"
+    }
+  ]
+}

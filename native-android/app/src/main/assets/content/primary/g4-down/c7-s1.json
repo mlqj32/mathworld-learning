@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-down-c7-s1",
+  "title": "轴对称",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c7-s1",
+  "relatedTopics": [
+    "primary-g4-down-c7-s2",
+    "primary-g4-down-c6-s1",
+    "primary-g4-down-c6-s2"
+  ],
+  "difficulty": 2,
+  "summary": "认识轴对称现象，理解对称轴。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "轴对称",
+      "definition": "如果一个图形沿一条直线对折，直线两旁的部分能完全重合，这个图形是轴对称图形，这条直线是对称轴。对折能完全重合。蝴蝶、汉字\"中\"。",
+      "intuition": "对折能完全重合。",
+      "example": "蝴蝶、汉字\"中\"。"
+    },
+    {
+      "name": "对称轴",
+      "definition": "对称轴是对折的折痕所在直线。长方形有2条，正方形有4条，圆有无数条。折痕就是对称轴。等腰三角形1条对称轴。",
+      "intuition": "折痕就是对称轴。",
+      "example": "等腰三角形1条对称轴。"
+    }
+  ],
+  "keyPoints": [
+    "对折完全重合",
+    "认识对称轴",
+    "找对称轴条数",
+    "画简单轴对称图形"
+  ],
+  "typicalProblems": [
+    {
+      "question": "圆有几条对称轴？",
+      "approach": "任意直径。",
+      "solution": "无数条。"
+    },
+    {
+      "question": "平行四边形是轴对称吗？",
+      "approach": "对折能否重合。",
+      "solution": "一般不是。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "对角线都是对称轴",
+      "reason": "平行四边形对角线不是。"
+    },
+    {
+      "mistake": "对称轴是线段",
+      "reason": "对称轴是直线。"
+    }
+  ]
+}

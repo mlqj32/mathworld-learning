@@ -1,0 +1,62 @@
+{
+  "id": "uni-la-c1-s4",
+  "title": "§4 行列式的性质",
+  "level": "topic",
+  "parentSection": "uni-la-c1-s4",
+  "relatedTopics": [
+    "uni-la-c1-s3",
+    "uni-la-c1-s5",
+    "uni-la-c1-s2"
+  ],
+  "difficulty": 5,
+  "summary": "掌握行列式的性质：转置、行交换、倍加、数乘行及拆分。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "基本性质",
+      "definition": "$D^T=D$；交换两行变号；某行全零则$D=0$；行倍加不变；某行公因子可提出。",
+      "intuition": "行变换与列变换对称。",
+      "example": "上三角化求值。",
+      "counterexample": "行倍加不改变行列式是化简关键。"
+    },
+    {
+      "name": "推论",
+      "definition": "两行成比例则 $D=0$；|$AB|=|A||B|$（方阵）。",
+      "intuition": "线性相关行导致行列式为零。",
+      "example": "|$2A|=2^n|A|$（n 阶）。",
+      "counterexample": "乘法公式需方阵。",
+      "formula": "$|AB|=|A||B|$"
+    }
+  ],
+  "keyPoints": [
+    "化三角形：倍加消元",
+    "提取公因子",
+    "拆行（列）仅当便于计算"
+  ],
+  "formulas": [
+    "$|AB|=|A||B|$",
+    "$|kA|=k^n|A|$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 $\\begin{vmatrix}1&1&1\\\\1&2&3\\\\1&4&9\\end{vmatrix}$（范德蒙德型）。",
+      "approach": "行倍加消元。",
+      "solution": "化为上三角得 2。"
+    },
+    {
+      "question": "已知 |$A|=2$，求 |2A|（A 为三阶）。",
+      "approach": "|$2A|=2^3|A|=16$。",
+      "solution": "16。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "行倍加时忘记不改变行列式",
+      "reason": "与矩阵秩变换混淆"
+    },
+    {
+      "mistake": "$|A+B|\\neq|A|+|B|$",
+      "reason": "无此公式"
+    }
+  ]
+}

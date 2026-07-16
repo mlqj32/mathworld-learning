@@ -1,0 +1,56 @@
+{
+  "id": "primary-g6-up-c4-s3",
+  "title": "比的应用（困难）",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c4-s3",
+  "relatedTopics": [
+    "primary-g6-up-c4-s2",
+    "primary-g6-up-c4-s4",
+    "primary-g6-up-c4-s1"
+  ],
+  "difficulty": 2,
+  "summary": "运用比解决实际问题：分配、求份数等。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "按比分配",
+      "definition": "已知总量和两个量的比，求各量。总量÷总份数=每份量，再乘各自份数。比转化为份数。120按3:2分，每份24，得72和48。",
+      "intuition": "比转化为份数。",
+      "example": "120按3:2分，每份24，得72和48。"
+    },
+    {
+      "name": "比与分数",
+      "definition": "甲:乙=2:3，甲占总数的$\\frac{2}{5}$，乙占$\\frac{3}{5}$。份数对应分数。2:3共5份，甲2份。",
+      "intuition": "份数对应分数。",
+      "example": "2:3共5份，甲2份。"
+    }
+  ],
+  "keyPoints": [
+    "按比分配",
+    "求总份数",
+    "比与分数转化",
+    "写完整答语"
+  ],
+  "typicalProblems": [
+    {
+      "question": "80按1:3分？",
+      "approach": "总份4。",
+      "solution": "20和60。"
+    },
+    {
+      "question": "男生女生2:3，男生占总数？",
+      "approach": "$2/(2+3)$。",
+      "solution": "$\\frac{2}{5}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "总份数算错",
+      "reason": "比各项相加。"
+    },
+    {
+      "mistake": "用差分配",
+      "reason": "按比分配用总量。"
+    }
+  ]
+}

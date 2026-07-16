@@ -1,0 +1,60 @@
+{
+  "id": "uni-calc-up-c7-s3",
+  "title": "第三节 齐次方程",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c7-s3",
+  "relatedTopics": [
+    "uni-calc-up-c7-s2",
+    "uni-calc-up-c7-s4",
+    "uni-calc-up-c7-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握齐次方程 $y'=\\varphi(y/x)$的解法（换元$u=y/x$）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "齐次方程",
+      "definition": "$y'=\\varphi(y/x)$或$M(x,y)dx+N(x,y)dy=0$ 且 M,N 同次齐次函数。",
+      "intuition": "右端只依赖 $y/x$ 比值。",
+      "example": "$y'=\\frac{y}{x}+\\tan\\frac{y}{x}$令$u=y/x$。",
+      "counterexample": "与线性齐次方程不同，此处指变量齐次。"
+    },
+    {
+      "name": "换元法",
+      "definition": "令 $u=y/x$，y=ux$，y'=u+xu'$，代入化为 u 的可分离方程。",
+      "intuition": "降阶为一阶可分离。",
+      "example": "$y'=\\frac{x+y}{x}=1+\\frac{y}{x}，u'=1/u$。",
+      "counterexample": "换元后须回代 $u=y/x$。"
+    }
+  ],
+  "keyPoints": [
+    "识别 $\\varphi(y/x)$形式",
+    "也可令 $u=x/y$ 视情形",
+    "齐次函数次数判断"
+  ],
+  "formulas": [
+    "$u=y/x，y'=u+xu'$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $y'=\\frac{y}{x}+\\frac{x}{y}$（$x>0$）。",
+      "approach": "令 $u=y/x$。",
+      "solution": "$u+xu'=u+1/u，uu'=1/x，$u^2=2$\\ln|x|+C$，$y^2=2x^2\\ln|x|+Cx^2$。"
+    },
+    {
+      "question": "求 $(x^2+y^2)dx-2xy\\,dy=0$。",
+      "approach": "验证齐次，令 $y=ux$。",
+      "solution": "化为可分离求 u。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "与 $y'+P(x)y=0$ 线性齐次混淆",
+      "reason": "概念不同"
+    },
+    {
+      "mistake": "换元后忘记 $y'=u+xu'$",
+      "reason": "链式法则"
+    }
+  ]
+}

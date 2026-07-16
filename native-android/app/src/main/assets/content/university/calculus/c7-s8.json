@@ -1,0 +1,60 @@
+{
+  "id": "uni-calc-up-c7-s8",
+  "title": "第八节 常系数非齐次线性微分方程（困难）",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c7-s8",
+  "relatedTopics": [
+    "uni-calc-up-c7-s7",
+    "uni-calc-up-c7-s9",
+    "uni-calc-up-c7-s6"
+  ],
+  "difficulty": 4,
+  "summary": "掌握常系数非齐次方程待定系数法与常数变易法求特解。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "待定系数法",
+      "definition": "若 $f(x)=P_m(x)e^{\\alpha x}$或$P_m(x)e^{\\alpha x}\\cos/\\sin\\beta x$，设$y_p$为同类形式乘$x^k$（k 为特征根重数）。",
+      "intuition": "按右端形式猜特解再定系数。",
+      "example": "$y''+y=\\sin x$设$y_p=Ax\\cos x+Bx\\sin x$（共振）。",
+      "counterexample": "右端不在标准族时需变易法。"
+    },
+    {
+      "name": "共振",
+      "definition": "若 $\\alpha$是特征根，特解设式乘 x；重根 k 则乘$x^k$。",
+      "intuition": "否则代入会矛盾。",
+      "example": "$y''+y=\\cos x$设$y_p=x(A\\cos x+B\\sin x)$。",
+      "counterexample": "漏乘 x 无法定系数。"
+    }
+  ],
+  "keyPoints": [
+    "先求齐次通解",
+    "待定系数代入原方程",
+    "常数变易：$y_p=\\sum y_i\\int\\frac{W_i}{W}f\\,dx$"
+  ],
+  "formulas": [
+    "$y_p\\text{ 形式随 }f(x)\\text{ 与特征根而定}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $y''-2y'+y=x e^x$ 的通解。",
+      "approach": "特征重根 1，设 $y_p=x^3(Ax+B)e^x$。",
+      "solution": "齐次 $(C_1+C_2 x)e^x$，特解待定。"
+    },
+    {
+      "question": "求 $y''+y=x$ 的通解。",
+      "approach": "设 $y_p=Ax+B$。",
+      "solution": "$y=C_1\\cos x+C_2\\sin x+x$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "共振未乘 x",
+      "reason": "特征根与指数因子相同"
+    },
+    {
+      "mistake": "设式次数不够",
+      "reason": "$P_m$ 为 m 次多项式"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-up-c1-s10",
+  "title": "第十节 闭区间上连续函数的性质",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c1-s10",
+  "relatedTopics": [
+    "uni-calc-up-c1-s9",
+    "uni-calc-up-c1-s8",
+    "uni-calc-up-c1-s7"
+  ],
+  "difficulty": 4,
+  "summary": "掌握闭区间上连续函数的零点定理、介值定理与最值定理及其证明思路。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "最值定理",
+      "definition": "若 $f\\in C$[a,b]，则 f 在 [a,b] 上必取得最大值与最小值。",
+      "intuition": "闭区间上连续函数不会\"跑飞\"，必有界且能取到界。",
+      "example": "$f(x)=x^2$在 [0,1] 上$min=0$，max=1$。",
+      "counterexample": "开区间上不一定有最值，如 $1/x$ 在 (0,1)。",
+      "formula": "$\\exists\\,\\xi,\\eta\\in[a,b]，f(\\xi)=\\min f，f(\\eta)=\\max f$"
+    },
+    {
+      "name": "零点定理",
+      "definition": "若 $f\\in C$[a,b] 且$f(a)f(b)<0$，则$\\exists\\,c\\in(a,b)$使$f(c)=0$。",
+      "intuition": "连续曲线从负到正必过横轴。",
+      "example": "证 $\\cos x=0$在$(0,\\pi/2)$有根。",
+      "counterexample": "需端点异号；$f(a)=f(b)=0$ 不能直接用。"
+    }
+  ],
+  "keyPoints": [
+    "介值定理：介于 $f(a)$与$f(b)$ 的每个值都能取到",
+    "零点定理是介值特例",
+    "证明存在性常用不动点/介值"
+  ],
+  "formulas": [
+    "$f\\in C[a,b]\\Rightarrow f\\text{ 有界且取到最值}$",
+    "$f(a)f(b)<0\\Rightarrow\\exists c\\in(a,b)，f(c)=0$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "证明方程 $x^3+x-1=0$ 在 (0,1) 有唯一实根。",
+      "approach": "令 $f(x)=x^3+x-1$，f(0)=-1$，f(1)=1$，用零点定理。",
+      "solution": "f 连续且严格增，由零点定理存在根，唯一性由单调性。"
+    },
+    {
+      "question": "设 $f\\in C$[0,1]，f(0)=f(1)，证$\\exists\\,c\\in[0,1/2]$使$f(c)=f(c+1/2)$。",
+      "approach": "构造 $g(x)=f(x)-f(x+1/2)$。",
+      "solution": "$g(0)+g(1/2)=0$，由介值定理存在零点。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "在非闭或非连续区间用最值定理",
+      "reason": "条件 C[a,b] 不可省"
+    },
+    {
+      "mistake": "零点定理要求严格异号",
+      "reason": "$f(a)=0$ 时根在端点"
+    }
+  ]
+}

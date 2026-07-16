@@ -1,0 +1,60 @@
+{
+  "id": "senior-xx3-c8-s3",
+  "title": "8.3 列联表与独立性检验（极难）",
+  "level": "topic",
+  "parentSection": "senior-xx3-c8-s3",
+  "relatedTopics": [
+    "senior-xx3-c8-s2",
+    "senior-xx3-c8-s1"
+  ],
+  "difficulty": 5,
+  "summary": "理解 $2\\times2$列联表与卡方独立性检验$\\chi^2$，掌握检验步骤，会判断两分类变量是否独立。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "列联表",
+      "definition": "两个分类变量交叉分类的频数表；行合计、列合计与总合计。",
+      "intuition": "把数据按两个类别维度制表。",
+      "example": "性别×是否吸烟的频数表。"
+    },
+    {
+      "name": "独立性检验",
+      "definition": "卡方统计量 $\\chi^2=\\sum\\dfrac{(O-E)^2}{E}$；期望频数$E=\\dfrac{R\\times C}{N}$（R=行合计，C=列合计，N=总计）。$\\chi^2$ 越大越倾向拒绝独立假设。",
+      "intuition": "观测与“独立时期望”差越大，越不独立。",
+      "formula": "$\\chi^2=\\sum\\dfrac{(O-E)^2}{E}$",
+      "example": "检验性别与是否吸烟是否独立，计算 $\\chi^2$ 并与临界值比较。"
+    }
+  ],
+  "keyPoints": [
+    "零假设 $H_0$：两变量独立",
+    "期望频数 $E=\\dfrac{n_{i\\cdot}n_{\\cdot j}}{n}$",
+    "小样本时检验可能不可靠"
+  ],
+  "formulas": [
+    "$\\chi^2=\\sum\\dfrac{(O-E)^2}{E}$",
+    "$E=\\dfrac{n_{i\\cdot}n_{\\cdot j}}{n}$",
+    "$df=(r-1)(c-1)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "2×2 列联表总计 100，某格观测 20，行合计 40、列合计 50，期望频数？",
+      "approach": "$E=40\\times50/100$。",
+      "solution": "$E=20$。"
+    },
+    {
+      "question": "$\\chi^2$很大说明什么？",
+      "approach": "与临界值比较。",
+      "solution": "拒绝独立假设，两变量可能有关联。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "期望频数用观测值代替",
+      "reason": "独立假设下 $E=\\dfrac{n_{i\\cdot}n_{\\cdot j}}{n}$。"
+    },
+    {
+      "mistake": "拒绝 $H_0$ 就证明因果",
+      "reason": "仅说明有关联，非因果关系。"
+    }
+  ]
+}

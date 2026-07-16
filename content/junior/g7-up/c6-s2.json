@@ -1,0 +1,60 @@
+{
+  "id": "junior-g7-up-c6-s2",
+  "title": "6.2 直线、射线、线段",
+  "level": "topic",
+  "parentSection": "junior-g7-up-c6-s2",
+  "relatedTopics": [
+    "junior-g7-up-c6-s1",
+    "junior-g7-up-c6-s3"
+  ],
+  "difficulty": 2,
+  "summary": "理解直线、射线、线段的概念与表示，掌握两点间距离和线段的中点。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "直线、射线、线段",
+      "definition": "直线向两端无限延伸；射线有一个端点向一端无限延伸；线段有两个端点，长度有限。",
+      "intuition": "直线像无限长的路，射线像手电筒的光，线段像一根固定长度的绳。",
+      "formula": "$AB \\text{ 表示线段；射线 } \\overrightarrow{AB}$",
+      "example": "手电筒射出的光可抽象为射线，有两个端点的桌边是线段。",
+      "counterexample": "射线 BA 与射线 AB 端点不同，方向不同，不是同一条射线。"
+    },
+    {
+      "name": "两点间距离",
+      "definition": "连接两点间的线段的长度，叫两点间的距离；两点之间线段最短。",
+      "intuition": "走直线最近，绕弯会更长——这是线段最短的生活经验。",
+      "formula": "$AB = |a-b| \\text{（数轴上）}$",
+      "example": "数轴上 A(-2)、$B(3)$，AB=|3-(-2)|=5$。"
+    }
+  ],
+  "keyPoints": [
+    "线段可度量，直线和射线不可度量长度",
+    "中点将线段分成相等的两部分",
+    "两点确定一条直线"
+  ],
+  "formulas": [
+    "$AM=MB=\\dfrac{1}{2}AB \\text{（M 为中点）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "线段 $AB=8 cm$，M 为 AB 中点，求 AM。",
+      "approach": "中点平分线段。",
+      "solution": "$AM=4 cm$。"
+    },
+    {
+      "question": "数轴上 P 在 -3，Q 在 5，求 PQ 的长度。",
+      "approach": "大数减小数或取绝对值。",
+      "solution": "$PQ=8$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "射线 AB 与射线 BA 混为一谈",
+      "reason": "端点和方向都决定射线，顺序不能颠倒。"
+    },
+    {
+      "mistake": "线段 AB 与 BA 认为不同",
+      "reason": "线段没有方向，AB 与 BA 表示同一条线段。"
+    }
+  ]
+}

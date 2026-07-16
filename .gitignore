@@ -1,0 +1,23 @@
+node_modules/
+dist/
+web/dist/
+*.local
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+web/android/
+web/ios/
+*.tsbuildinfo
+coverage/
+scripts/_tmp.js
+
+# Android 构建产物与发布包（源码在 native-android/，APK 用 build-native-apk.bat 生成）
+*.apk
+native-android/.gradle/
+native-android/**/build/
+native-android/local.properties
+native-android/.idea/

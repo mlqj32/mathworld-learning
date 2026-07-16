@@ -1,0 +1,55 @@
+{
+  "id": "primary-g3-down-c7-s1",
+  "title": "认识小数",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c7-s1",
+  "relatedTopics": [
+    "primary-g3-down-c7-s2",
+    "primary-g3-down-c7-s3"
+  ],
+  "difficulty": 2,
+  "summary": "初步认识小数，读写一位、两位小数。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "小数的意义",
+      "definition": "把整数1平均分成10份、100份…，其中的一份或几份用小数表示。0.1是十分之一，0.01是百分之一。",
+      "intuition": "小数是分数的另一种形式。",
+      "example": "0.3表示3个0.1。"
+    },
+    {
+      "name": "读写",
+      "definition": "读小数：整数部分按整数读，小数点读\"点\"，小数部分依次读。写小数：点左边整数，点右边小数部分。小数点分隔整数和小数部分。3.25读三点二五。",
+      "intuition": "小数点分隔整数和小数部分。",
+      "example": "3.25读三点二五。"
+    }
+  ],
+  "keyPoints": [
+    "理解小数意义",
+    "会读写小数",
+    "知道小数点作用",
+    "一位两位小数"
+  ],
+  "typicalProblems": [
+    {
+      "question": "0.7表示什么？",
+      "approach": "7个0.1。",
+      "solution": "十分之七。"
+    },
+    {
+      "question": "写出五点零八。",
+      "approach": "整数5小数08。",
+      "solution": "5.08。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "读成五点八当5.8",
+      "reason": "五点零八是5.08。"
+    },
+    {
+      "mistake": "小数部分按整十读",
+      "reason": "依次读每个数字。"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "primary-g3-up-c5-s4",
+  "title": "有关0的乘法",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c5-s4",
+  "relatedTopics": [
+    "primary-g3-up-c5-s3",
+    "primary-g3-up-c5-s5",
+    "primary-g3-up-c5-s2"
+  ],
+  "difficulty": 2,
+  "summary": "理解0乘任何数得0，任何数乘0得0，以及因数中间或末尾有0的乘法。",
+  "readingTimeMinutes": 8,
+  "concepts": [
+    {
+      "name": "0的乘法",
+      "definition": "0乘任何数都得0，任何数乘0也都得0。",
+      "intuition": "0个5是0，5个0加起来也是0。",
+      "formula": "$0\\times 8=0,\\quad 15\\times 0=0$",
+      "example": "$0\\times 100=0$。",
+      "counterexample": "$0\\times 0=0$，不是1。"
+    },
+    {
+      "name": "末尾有0的乘法",
+      "definition": "如$200\\times 3$，先算$2\\times 3=6$，再在末尾加两个0得600。",
+      "intuition": "2个百乘3得6个百。",
+      "formula": "$150\\times 2=300$",
+      "example": "$40\\times 5=200$，先$4\\times 5=20$，加0得200。"
+    }
+  ],
+  "keyPoints": [
+    "0乘任何数得0",
+    "末尾0先不算，算完再加",
+    "中间有0按正常笔算"
+  ],
+  "formulas": [
+    "$0\\times n=0$",
+    "$300\\times 2=600$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$0\\times 47=?$",
+      "approach": "0乘任何数得0。",
+      "solution": "$0\\times 47=0$。"
+    },
+    {
+      "question": "$120\\times 4=?$",
+      "approach": "$12\\times 4=48$，加0得480。",
+      "solution": "$120\\times 4=480$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "0乘几得几",
+      "reason": "0乘任何数都得0。"
+    },
+    {
+      "mistake": "末尾0漏加",
+      "reason": "$200\\times 3=600$不是60。"
+    }
+  ]
+}

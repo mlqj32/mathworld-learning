@@ -1,0 +1,62 @@
+{
+  "id": "uni-la-c6-s3",
+  "title": "§3 基变换与坐标变换",
+  "level": "topic",
+  "parentSection": "uni-la-c6-s3",
+  "relatedTopics": [
+    "uni-la-c6-s2",
+    "uni-la-c6-s4",
+    "uni-la-c6-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握基变换与坐标变换公式。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "基变换",
+      "definition": "两组基 $\\{\\mathbf\\alpha_i\\}$与$\\{\\mathbf\\beta_j\\}$，过渡矩阵 C 使$(\\mathbf\\beta_1,\\ldots,\\mathbf\\beta_n)=(\\mathbf\\alpha_1,\\ldots,\\mathbf\\alpha_n)C$；坐标变换$\\mathbf x=C\\mathbf y$（旧基坐标$\\mathbf x$，新基$\\mathbf y$）。",
+      "intuition": "换基改变坐标。",
+      "example": "标准基到新基的 C 列是新基在标准基下坐标。",
+      "counterexample": "C 可逆。",
+      "formula": "$(\\mathbf\\beta)= (\\mathbf\\alpha)C$"
+    },
+    {
+      "name": "坐标公式",
+      "definition": "向量在同一基下坐标唯一；换基 $\\mathbf x=C\\mathbf y$，C 第 j 列是$\\mathbf\\beta_j$在$\\{\\mathbf\\alpha_i\\}$ 下坐标。",
+      "intuition": "理解过渡矩阵列的含义。",
+      "example": "二维换基。",
+      "counterexample": "公式方向易混。"
+    }
+  ],
+  "keyPoints": [
+    "求过渡矩阵：将新基向量用旧基表示排成列",
+    "坐标变换与基变换互逆关系",
+    "正交基间过渡矩阵为正交矩阵"
+  ],
+  "formulas": [
+    "$(\\mathbf\\beta)=(\\mathbf\\alpha)C$",
+    "$\\mathbf x=C\\mathbf y$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "从基 $\\mathbf e_1,\\mathbf e_2$到$\\mathbf\\beta_1=(1,1), \\\\ \\mathbf\\beta_2=(-1,1)$的过渡矩阵。",
+      "approach": "列是 $\\mathbf\\beta_j$坐标。",
+      "solution": "$C=\\begin{pmatrix}1&-1\\\\1&1\\end{pmatrix}$。"
+    },
+    {
+      "question": "若 $\\mathbf x=(1,0)^T$在基$\\{\\mathbf\\alpha_i\\}$ 下，C=$\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$，求在$\\{\\mathbf\\beta_j\\}$下坐标$\\mathbf y$。",
+      "approach": "$\\mathbf x=C\\mathbf y$。",
+      "solution": "$\\mathbf y=C^{-1}\\mathbf x$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "过渡矩阵行列表述反",
+      "reason": "列是新基在旧基下坐标"
+    },
+    {
+      "mistake": "$\\mathbf x=C\\mathbf y$与$\\mathbf y=C\\mathbf x$混淆",
+      "reason": "看清定义"
+    }
+  ]
+}

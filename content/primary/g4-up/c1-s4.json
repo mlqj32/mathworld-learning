@@ -1,0 +1,57 @@
+{
+  "id": "primary-g4-up-c1-s4",
+  "title": "计算工具的认识",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c1-s4",
+  "relatedTopics": [
+    "primary-g4-up-c1-s3",
+    "primary-g4-up-c1-s5",
+    "primary-g4-up-c1-s2"
+  ],
+  "difficulty": 2,
+  "summary": "了解算盘、计算器，会用计算器简单运算。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "算盘",
+      "definition": "算盘用档位表示数位，上珠5下珠1，拨珠表示数并进行加减。体现位值思想。上珠5下珠1。个位拨上下珠各一表示6。",
+      "intuition": "上珠5下珠1。",
+      "example": "个位拨上下珠各一表示6。"
+    },
+    {
+      "name": "计算器",
+      "definition": "计算器有数字键、运算符键。先输入算式再按=得结果。可用于验算，但不能代替算理理解。工具不能代替思考。125×$8=1000$。",
+      "intuition": "工具不能代替思考。",
+      "example": "125×$8=1000$。",
+      "counterexample": "运算顺序输入错。"
+    }
+  ],
+  "keyPoints": [
+    "认识算盘各部分",
+    "会用算盘表示数",
+    "掌握计算器按键",
+    "知道何时用计算器"
+  ],
+  "typicalProblems": [
+    {
+      "question": "算盘个位表示23？",
+      "approach": "十位2个位3。",
+      "solution": "十位2颗下珠个位3颗。"
+    },
+    {
+      "question": "360÷12用计算器？",
+      "approach": "依次输入。",
+      "solution": "30。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "上下珠值记反",
+      "reason": "上5下1。"
+    },
+    {
+      "mistake": "计算器代替笔算",
+      "reason": "先理解再验算。"
+    }
+  ]
+}

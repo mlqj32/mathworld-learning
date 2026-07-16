@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-down-c1-s3",
+  "title": "括号",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c1-s3",
+  "relatedTopics": [
+    "primary-g4-down-c1-s2",
+    "primary-g4-down-c1-s4",
+    "primary-g4-down-c1-s1"
+  ],
+  "difficulty": 2,
+  "summary": "认识小括号，理解改变运算顺序的作用。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "小括号",
+      "definition": "小括号()改变运算顺序，先算括号里面的。如($3+4)×5=7×5=35$，不加括号则$3+4×5=23$。",
+      "intuition": "括号像\"优先通行证\"。",
+      "example": "($10-2)$÷$4=2$。"
+    },
+    {
+      "name": "运算顺序",
+      "definition": "有括号先括号，无括号先乘除后加减，同级从左到右。括号>乘除>加减。$20-(5+3)=12$。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "括号>乘除>加减。",
+      "example": "$20-(5+3)=12$。"
+    }
+  ],
+  "keyPoints": [
+    "有括号先算括号",
+    "括号改变结果",
+    "会添括号使运算合理",
+    "与混合运算结合"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$30÷(5+5)=?$",
+      "approach": "先算括号。",
+      "solution": "3。"
+    },
+    {
+      "question": "要使先算减法怎么添括号？",
+      "approach": "减号两侧。",
+      "solution": "如(8-3)×2。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "有括号仍先乘除",
+      "reason": "括号最优先。"
+    },
+    {
+      "mistake": "括号位置随意",
+      "reason": "位置决定运算。"
+    }
+  ]
+}

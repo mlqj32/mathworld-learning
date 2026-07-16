@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-up-c5-s2",
+  "title": "方程的意义和性质",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c5-s2",
+  "relatedTopics": [
+    "primary-g5-up-c5-s1",
+    "primary-g5-up-c5-s3",
+    "primary-g5-up-c5-s4"
+  ],
+  "difficulty": 2,
+  "summary": "理解方程意义，掌握等式性质。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "方程意义",
+      "definition": "含有未知数的等式叫方程。如$x+5=12$、$2y=8$。方程是含有未知量的等量关系。必须是等式且有未知数。$3x+1=10$是方程；$3x+1$不是。",
+      "intuition": "必须是等式且有未知数。",
+      "example": "$3x+1=10$是方程；$3x+1$不是。"
+    },
+    {
+      "name": "等式性质",
+      "definition": "等式两边同时加（减）、乘（除）同一个数（除数不为0），等式仍成立。这是解方程的依据。两边同样操作，天平仍平衡。$x+3=7$两边减3得$x=4$。相关公式：$a=b\\Rightarrow a\\pm c=b\\pm c$",
+      "intuition": "两边同样操作，天平仍平衡。",
+      "example": "$x+3=7$两边减3得$x=4$。",
+      "formula": "$a=b\\Rightarrow a\\pm c=b\\pm c$"
+    }
+  ],
+  "keyPoints": [
+    "方程是含未知数的等式",
+    "等式性质",
+    "会判断是否为方程",
+    "理解解方程依据"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$5+ x=9$是方程吗？",
+      "approach": "等式+未知数。",
+      "solution": "是。"
+    },
+    {
+      "question": "$x=4$是方程吗？",
+      "approach": "含未知数等式。",
+      "solution": "是。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "有未知数就是方程",
+      "reason": "必须是等式。"
+    },
+    {
+      "mistake": "两边除0",
+      "reason": "除数不能为0。"
+    }
+  ]
+}

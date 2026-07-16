@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c3-s2",
+  "title": "§2 边缘分布",
+  "level": "topic",
+  "parentSection": "uni-prob-c3-s2",
+  "relatedTopics": [
+    "uni-prob-c3-s1",
+    "uni-prob-c3-s3",
+    "uni-prob-c3-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握边缘分布：离散求和、连续积分；由联合求边缘。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "边缘分布律",
+      "definition": "$p_{i\\cdot}=\\sum_j p_{ij}$，$p_{\\cdot j}=\\sum_i p_{ij}$。",
+      "intuition": "忽略另一变量。",
+      "example": "表格行和、列和。",
+      "counterexample": "边缘不能反推联合（缺依赖信息）。"
+    },
+    {
+      "name": "边缘密度",
+      "definition": "$f_X(x)=\\int_{-\\infty}^{+\\infty}f(x,y)dy$，$f_Y(y)=\\int f(x,y)dx$。",
+      "intuition": "连续型边缘。",
+      "example": "二元正态的边缘仍正态。",
+      "counterexample": "积分限需正确。",
+      "formula": "$f_X(x)=\\int f(x,y)dy$"
+    }
+  ],
+  "keyPoints": [
+    "联合→边缘：对另一变量求和/积分",
+    "边缘分布函数 $F_X(x)=\\lim_{y\\to+\\infty}F(x,y)$",
+    "独立时 $f(x,y)=f_X(x)f_Y(y)$"
+  ],
+  "formulas": [
+    "$f_X(x)=\\int f(x,y)dy$",
+    "$p_{i\\cdot}=\\sum_j p_{ij}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "联合密度 $f(x,y)=e^{-y}$（$0<x<y<+\\infty$），求$f_X,f_Y$。",
+      "approach": "积分确定范围。",
+      "solution": "$f_X=e^{-x}$（$x>0$）等（需完整计算）。"
+    },
+    {
+      "question": "离散表格求 X 边缘分布。",
+      "approach": "行和。",
+      "solution": "对各 $x_i$求和$p_{ij}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "边缘积分限错",
+      "reason": "画区域"
+    },
+    {
+      "mistake": "认为边缘确定联合",
+      "reason": "一般不能"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "primary-g2-up-c3-s1",
+  "title": "角的初步认识",
+  "level": "topic",
+  "parentSection": "primary-g2-up-c3-s1",
+  "relatedTopics": [
+    "primary-g2-up-c3-s2",
+    "primary-g2-up-c3-s3"
+  ],
+  "difficulty": 1,
+  "summary": "掌握「角的初步认识」的核心方法：初步认识角，会用实物和图形感知角。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "认识角",
+      "definition": "角是由一个顶点和从这个顶点引出的两条直直的边组成的。生活中的角：剪刀、时钟指针等。找图形中的角。红领巾有一个角。",
+      "intuition": "找图形中的角。",
+      "example": "红领巾有一个角。"
+    },
+    {
+      "name": "比较角",
+      "definition": "可以用重叠法比较两个角的大小。角的大小看两条边张开的程度。张开越大角越大。3点整时针分针成直角。张开越大角越大。3点整时针分针成直角。",
+      "intuition": "张开越大角越大。",
+      "example": "3点整时针分针成直角。",
+      "counterexample": "角有一个顶点一条边"
+    }
+  ],
+  "keyPoints": [
+    "找生活中的角",
+    "认识顶点和边",
+    "比较角的大小",
+    "用重叠法"
+  ],
+  "typicalProblems": [
+    {
+      "question": "角有几条边？",
+      "approach": "两条射线。",
+      "solution": "2条。"
+    },
+    {
+      "question": "放大镜看角会变大吗？",
+      "approach": "边长变化。",
+      "solution": "不会，看张开程度。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "角有一个顶点一条边",
+      "reason": "两条边。"
+    },
+    {
+      "mistake": "圆上有角",
+      "reason": "角是射线组成。"
+    }
+  ]
+}

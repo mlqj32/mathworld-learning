@@ -1,0 +1,60 @@
+{
+  "id": "senior-xx2-c4-s2",
+  "title": "4.2 等差数列",
+  "level": "topic",
+  "parentSection": "senior-xx2-c4-s2",
+  "relatedTopics": [
+    "senior-xx2-c4-s1",
+    "senior-xx2-c4-s3",
+    "senior-xx2-c4-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握等差数列的定义、通项公式 $a_n=a_1+(n-1)d$与前 n 项和$S_n=\\dfrac{n(a_1+a_n)}{2}$，会解决基本问题。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "等差数列",
+      "definition": "从第二项起每一项与前一项的差为常数 d（公差）；$a_n=a_1+(n-1)d$；$S_n=\\dfrac{n(a_1+a_n)}{2}=na_1+\\dfrac{n(n-1)d}{2}$。",
+      "intuition": "均匀增减，像楼梯等间距。",
+      "formula": "$a_n=a_1+(n-1)d$",
+      "example": "$3,5,7,9,\\ldots$公差$d=2$。"
+    },
+    {
+      "name": "等差中项",
+      "definition": "a,A,b 成等差 $\\Leftrightarrow A=\\dfrac{a+b}{2}$。",
+      "intuition": "中间项是两邻项的平均。"
+    }
+  ],
+  "keyPoints": [
+    "等差数列 $a_n$ 关于 n 是一次函数",
+    "已知任意两项可求 $a_1,d$",
+    "$S_n$ 公式两式选用看已知条件"
+  ],
+  "formulas": [
+    "$a_n=a_1+(n-1)d$",
+    "$S_n=\\dfrac{n(a_1+a_n)}{2}$",
+    "$2a_{n+1}=a_n+a_{n+2}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "等差数列 $a_1=2,d=3$，求$a_{10}$与$S_{10}$。",
+      "approach": "通项与求和公式。",
+      "solution": "$a_{10}=29$；$S_{10}=155$。"
+    },
+    {
+      "question": "等差数列中 $a_3+a_7=20$，求$a_5$。",
+      "approach": "等差性质 $a_3+a_7=2a_5$。",
+      "solution": "$a_5=10$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "通项公式用 $a_n=a_1+nd$",
+      "reason": "应为 $a_1+(n-1)d$。"
+    },
+    {
+      "mistake": "公差 d 符号搞错",
+      "reason": "递减数列 $d<0$。"
+    }
+  ]
+}

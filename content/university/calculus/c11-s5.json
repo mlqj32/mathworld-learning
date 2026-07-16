@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c11-s5",
+  "title": "第五节 对坐标的曲面积分（困难）",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c11-s5",
+  "relatedTopics": [
+    "uni-calc-down-c11-s4",
+    "uni-calc-down-c11-s6",
+    "uni-calc-down-c11-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握对坐标的曲面积分（第二类）及侧的概念。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "第二类曲面积分",
+      "definition": "$\\iint_\\Sigma P\\,dydz+Q\\,dzdx+R\\,dxdy$；表示通量$\\iint\\vec F\\cdot\\vec n\\,dS$。",
+      "intuition": "与曲面侧（法向）有关。",
+      "example": "流体通过曲面的流量。",
+      "counterexample": "封闭曲面通常取外侧。"
+    },
+    {
+      "name": "计算法",
+      "definition": "若 $z=z(x,y)$，$\\iint_\\Sigma R\\,dxdy=\\pm\\iint_D R(x,y,z(x,y))\\,dxdy$（上侧取+）。",
+      "intuition": "投影到坐标面。",
+      "example": "平面 $z=0$上侧$\\iint R\\,dxdy$。",
+      "counterexample": "三个分量分别投影。",
+      "formula": "$\\iint_\\Sigma\\vec F\\cdot\\vec n\\,dS$"
+    }
+  ],
+  "keyPoints": [
+    "统一侧：上/外/前",
+    "化为三个投影积分",
+    "与高斯公式联系"
+  ],
+  "formulas": [
+    "$\\Phi=\\iint_\\Sigma\\vec F\\cdot\\vec n\\,dS$",
+    "$\\iint_\\Sigma R\\,dxdy=\\pm\\iint_D R\\,dxdy$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\iint_\\Sigma z\\,dxdy$，$\\Sigma$为$z=x+y$在$x^2+y^2\\leq 1$上侧。",
+      "approach": "代入 $z=x+y$。",
+      "solution": "$\\iint_{x^2+y^2\\leq 1}(x+y)dxdy=0$（对称）。"
+    },
+    {
+      "question": "求 $\\iint_\\Sigma x\\,dydz$，$\\Sigma$为$x=1$前侧$0\\leq y,z\\leq 1$。",
+      "approach": "直接积分。",
+      "solution": "$\\int_0^1\\int_0^1 1\\,dzdy=1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "侧选错符号",
+      "reason": "上侧/外侧为正"
+    },
+    {
+      "mistake": "只算一个投影分量",
+      "reason": "通量需三分量或统一公式"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c11-s7",
+  "title": "第七节 斯托克斯公式 环流量与旋度（极难）",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c11-s7",
+  "relatedTopics": [
+    "uni-calc-down-c11-s6",
+    "uni-calc-down-c11-s5",
+    "uni-calc-down-c11-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握斯托克斯公式（旋度定理）及环流量与旋度。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "斯托克斯公式",
+      "definition": "$\\oint_L\\vec F\\cdot d\\vec r=\\iint_\\Sigma(\\nabla\\times\\vec F)\\cdot\\vec n\\,dS$；L 为$\\Sigma$正向边界。",
+      "intuition": "环流量等于旋度通量。",
+      "example": "与格林公式是斯托克斯特例。",
+      "counterexample": "需 L 与 $\\Sigma$定向一致。",
+      "formula": "$\\oint_L\\vec F\\cdot d\\vec r=\\iint_\\Sigma(\\nabla\\times\\vec F)\\cdot\\vec n\\,dS$"
+    },
+    {
+      "name": "旋度",
+      "definition": "$\\nabla\\times\\vec F=\\begin{vmatrix}\\vec i&\\vec j&\\vec k \\\\ \\partial_x&\\partial_y&\\partial_z\\\\P&Q&R\\end{vmatrix}$。",
+      "intuition": "向量场旋转强度。",
+      "example": "$\\nabla\\times(x\\vec i)=\\vec 0$。",
+      "counterexample": "保守场旋度为零（单连通）。"
+    }
+  ],
+  "keyPoints": [
+    "右手定则：四指沿 L，拇指为 $\\vec n$",
+    "计算旋度行列式",
+    "应用：法拉第感应定律形式"
+  ],
+  "formulas": [
+    "$\\oint_L\\vec F\\cdot d\\vec r=\\iint_\\Sigma(\\nabla\\times\\vec F)\\cdot\\vec n\\,dS$",
+    "$\\nabla\\times\\vec F=\\text{curl}\\,\\vec F$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\nabla\\times(2y\\vec i+3z\\vec j+x\\vec k)$。",
+      "approach": "行列式展开。",
+      "solution": "(-3,-1,-2)。"
+    },
+    {
+      "question": "用斯托克斯验证 $\\oint_L y\\,dx+z\\,dy+x\\,dz$，L 为$x^2+y^2=1$ 逆时针（$z=0$）。",
+      "approach": "算旋度点乘 dS。",
+      "solution": "可化为二重积分计算。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "L 与 $\\Sigma$定向不匹配",
+      "reason": "右手定则"
+    },
+    {
+      "mistake": "旋度行列式符号错",
+      "reason": "按标准公式"
+    }
+  ]
+}

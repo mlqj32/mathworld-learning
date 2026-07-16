@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-up-c5-s1",
+  "title": "圆的认识",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c5-s1",
+  "relatedTopics": [
+    "primary-g6-up-c5-s2",
+    "primary-g6-up-c5-s3",
+    "primary-g6-up-c5-s4"
+  ],
+  "difficulty": 2,
+  "summary": "认识圆心、半径、直径，同圆半径相等，直径是半径2倍。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "圆的各部分",
+      "definition": "圆心O是圆的中心；半径r是从圆心到圆上任意点的线段；直径d是通过圆心且两端在圆上的线段，$d=2r$。同圆所有半径相等。",
+      "intuition": "圆心决定位置，半径决定大小。",
+      "example": "$r=4cm$则$d=8cm$。",
+      "formula": "$d=2r$"
+    },
+    {
+      "name": "画圆与性质",
+      "definition": "圆规：针尖定圆心，两脚距离为半径。圆是轴对称图形，有无数条对称轴。圆规两脚间距离不变。用圆规画$r=3cm$的圆。",
+      "intuition": "圆规两脚间距离不变。",
+      "example": "用圆规画$r=3cm$的圆。"
+    }
+  ],
+  "keyPoints": [
+    "认识圆心半径直径",
+    "$d=2r$",
+    "同圆半径相等",
+    "会用圆规画圆"
+  ],
+  "typicalProblems": [
+    {
+      "question": "半径5cm，直径？",
+      "approach": "×2。",
+      "solution": "10cm。"
+    },
+    {
+      "question": "圆有几条对称轴？",
+      "approach": "过圆心任意直线。",
+      "solution": "无数条。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "直径不是半径2倍",
+      "reason": "$d=2r$。"
+    },
+    {
+      "mistake": "半径可不相等",
+      "reason": "同圆半径必相等。"
+    }
+  ],
+  "formulas": [
+    "$d=2r$"
+  ]
+}

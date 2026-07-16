@@ -1,0 +1,65 @@
+{
+  "id": "junior-g9-up-c24-s4",
+  "title": "24.4 弧长和扇形面积",
+  "level": "topic",
+  "parentSection": "junior-g9-up-c24-s4",
+  "relatedTopics": [
+    "junior-g9-up-c24-s3",
+    "junior-g9-up-c24-s2",
+    "junior-g9-up-c24-s1"
+  ],
+  "difficulty": 3,
+  "summary": "掌握弧长与扇形面积公式，能求弓形面积，并解决与圆锥侧面展开图相关的计算问题。",
+  "readingTimeMinutes": 13,
+  "concepts": [
+    {
+      "name": "弧长公式",
+      "definition": "半径为 R、圆心角为 n° 的弧长 $l=\\dfrac{n\\pi R}{180}$。",
+      "intuition": "弧长是圆周长的一部分，按圆心角占 360° 的比例截取。",
+      "formula": "$l=\\dfrac{n\\pi R}{180}$",
+      "example": "半径 6、圆心角 60° 的弧长 $l=\\dfrac{60\\pi\\cdot6}{180}=2\\pi$。",
+      "counterexample": "圆心角必须用度为单位代入 n，弧度制公式不在本章范围。"
+    },
+    {
+      "name": "扇形与弓形面积",
+      "definition": "扇形面积 $S=\\dfrac{n\\pi R^2}{360}$；弓形面积=扇形面积−对应三角形面积。",
+      "intuition": "扇形像“披萨一片”；弓形是扇形去掉三角形后剩下的“月牙”。",
+      "formula": "$S_{\\text{扇}}=\\dfrac{n\\pi R^2}{360},\\quad S_{\\text{弓}}=S_{\\text{扇}}-S_{\\triangle}$",
+      "example": "半径 2、圆心角 90° 的扇形面积 =$\\dfrac{90\\pi\\cdot4}{360}=\\pi$。",
+      "counterexample": "圆锥侧面展开图的扇形半径是圆锥母线长，不是底面半径。"
+    }
+  ],
+  "keyPoints": [
+    "弧长 $l=\\dfrac{n\\pi R}{180}$",
+    "扇形面积 $S=\\dfrac{n\\pi R^2}{360}$",
+    "弓形=扇形−三角形",
+    "圆锥侧面展开：扇形弧长=底面周长"
+  ],
+  "formulas": [
+    "$l=\\dfrac{n\\pi R}{180}$",
+    "$S=\\dfrac{n\\pi R^2}{360}$",
+    "$2\\pi r=\\dfrac{n\\pi l}{180}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "半径 9 的圆中，60° 弧的弧长与扇形面积。",
+      "approach": "直接代入公式。",
+      "solution": "$l=3\\pi$，$S=\\dfrac{60\\pi\\cdot81}{360}=\\dfrac{27\\pi}{2}$。"
+    },
+    {
+      "question": "圆锥底面半径 3，母线 5，求侧面展开扇形的圆心角。",
+      "approach": "底面周长 $2\\pi\\cdot3$等于扇形弧长。",
+      "solution": "$6\\pi=\\dfrac{n\\pi\\cdot5}{180}，n=216°$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "圆锥展开图半径用底面半径",
+      "reason": "展开扇形半径是母线长 l，弧长才是底面周长。"
+    },
+    {
+      "mistake": "弓形面积只算扇形",
+      "reason": "弓形需减去以两条半径为腰的三角形面积。"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "primary-g6-down-c2-s2",
+  "title": "成数",
+  "level": "topic",
+  "parentSection": "primary-g6-down-c2-s2",
+  "relatedTopics": [
+    "primary-g6-down-c2-s1",
+    "primary-g6-down-c2-s3",
+    "primary-g6-down-c2-s4"
+  ],
+  "difficulty": 2,
+  "summary": "理解成数意义，解决成数实际问题。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "成数意义",
+      "definition": "成数表示一个数是另一个数的十分之几。几成就是十分之几，如三成=$\\frac{3}{10}=30$%。成数常用于农业产量、经济增长描述。",
+      "intuition": "成数用\"十\"作分母。",
+      "example": "增产二成即增产20%。",
+      "formula": "$\\text{几成}=\\frac{几}{10}$"
+    },
+    {
+      "name": "成数计算",
+      "definition": "已知原量和成数求变化量：原量×成数。如今年产量是去年的一成二，即去年×1.2。一成二=120%。500kg增产三成=500×$0.3=150kg$。",
+      "intuition": "一成二=120%。",
+      "example": "500kg增产三成=500×$0.3=150kg$。"
+    }
+  ],
+  "keyPoints": [
+    "几成=十分之几",
+    "成数化百分数",
+    "列乘法算式",
+    "理解增产减产"
+  ],
+  "typicalProblems": [
+    {
+      "question": "二成是多少？",
+      "approach": "$2/10$。",
+      "solution": "20%或0.2。"
+    },
+    {
+      "question": "800元增加一成五？",
+      "approach": "800×1.15。",
+      "solution": "920元。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "成数当百分数直接加",
+      "reason": "增产要×(1+成数)。"
+    },
+    {
+      "mistake": "二成=2%",
+      "reason": "二成=20%。"
+    }
+  ]
+}

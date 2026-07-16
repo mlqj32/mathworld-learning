@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-up-c3-s1",
+  "title": "倒数的认识",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c3-s1",
+  "relatedTopics": [
+    "primary-g6-up-c3-s2",
+    "primary-g6-up-c3-s3",
+    "primary-g6-up-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "理解倒数的意义，会求一个数的倒数，知道0没有倒数。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "倒数的意义",
+      "definition": "乘积是1的两个数互为倒数。如$\\frac{2}{3}$×$\\frac{3}{2}=1$，$\\frac{2}{3}$与$\\frac{3}{2}$互为倒数。1的倒数是1，0没有倒数。",
+      "intuition": "倒数就是\"乘起来等于1\"的配对。",
+      "example": "5的倒数是$\\frac{1}{5}$；$\\frac{4}{7}$的倒数是$\\frac{7}{4}$。",
+      "formula": "$a\\times\\frac{1}{a}=1\\ (a\\neq0)$"
+    },
+    {
+      "name": "求倒数",
+      "definition": "求一个数的倒数，把分子分母颠倒（分数），或写成$\\frac{1}{n}$（整数n）。带分数先化为假分数再颠倒。",
+      "intuition": "分数倒数：上下交换。",
+      "example": "$3\\frac{1}{2}=\\frac{7}{2}$，倒数$\\frac{2}{7}$。"
+    }
+  ],
+  "keyPoints": [
+    "理解互为倒数的意义",
+    "会求分数、整数的倒数",
+    "0没有倒数",
+    "利用倒数做除法"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求$\\frac{5}{8}$的倒数。",
+      "approach": "分子分母颠倒。",
+      "solution": "$\\frac{8}{5}$。"
+    },
+    {
+      "question": "0.25的倒数？",
+      "approach": "$0.25=\\frac{1}{4}$。",
+      "solution": "4。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "1的倒数写2",
+      "reason": "1×$1=1$。"
+    },
+    {
+      "mistake": "0的倒数是0",
+      "reason": "0不能作除数。"
+    }
+  ],
+  "formulas": [
+    "$a\\times\\frac{1}{a}=1$"
+  ]
+}

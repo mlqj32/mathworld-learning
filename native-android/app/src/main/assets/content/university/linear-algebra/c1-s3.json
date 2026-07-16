@@ -1,0 +1,58 @@
+{
+  "id": "uni-la-c1-s3",
+  "title": "§3 n阶行列式的定义（困难）",
+  "level": "topic",
+  "parentSection": "uni-la-c1-s3",
+  "relatedTopics": [
+    "uni-la-c1-s2",
+    "uni-la-c1-s4",
+    "uni-la-c1-s1"
+  ],
+  "difficulty": 5,
+  "summary": "掌握 n 阶行列式的严格定义及按行（列）展开定理。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "n 阶行列式",
+      "definition": "$D=\\sum_{j_1\\cdots j_n}(-1)^{\\tau(j_1\\cdots j_n)}a_{1j_1}\\cdots a_{nj_n}$；或归纳定义按第一行展开。",
+      "intuition": "所有排列项带符号求和。",
+      "example": "对角行列式 =$\\prod a_{ii}$。",
+      "counterexample": "定义不依赖展开行选择（需证）。",
+      "formula": "$D=\\sum_P \\text{sgn}(P)\\prod a_{i,p_i}$"
+    },
+    {
+      "name": "按行展开",
+      "definition": "$D=\\sum_{j=1}^n a_{ij}A_{ij}，A_{ij}=(-1)^{i+j}M_{ij}$ 为代数余子式。",
+      "intuition": "降阶计算。",
+      "example": "四阶行列式按行展开降为三阶。",
+      "counterexample": "必须整行（列）展开。"
+    }
+  ],
+  "keyPoints": [
+    "异变零：行倍加不改变行列式",
+    "某行全零则 $D=0$",
+    "三角行列式 = 对角线乘积"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用定义或展开计算 $\\begin{vmatrix}1&0&0&0\\\\2&3&0&0\\\\4&5&6&0\\\\7&8&9&1\\end{vmatrix}$。",
+      "approach": "下三角行列式。",
+      "solution": "$D=1\\cdot 3\\cdot 6\\cdot 1=18$。"
+    },
+    {
+      "question": "按第二列展开 $\\begin{vmatrix}0&1&2\\\\3&0&1\\\\2&1&0\\end{vmatrix}$。",
+      "approach": "选有 0 的列。",
+      "solution": "计算得 3。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只展开部分元素",
+      "reason": "必须整行或整列"
+    },
+    {
+      "mistake": "代数余子式符号错",
+      "reason": "$A_{ij}=(-1)^{i+j}M_{ij}$"
+    }
+  ]
+}

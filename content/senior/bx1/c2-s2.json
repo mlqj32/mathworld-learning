@@ -1,0 +1,61 @@
+{
+  "id": "senior-bx1-c2-s2",
+  "title": "2.2 基本不等式",
+  "level": "topic",
+  "parentSection": "senior-bx1-c2-s2",
+  "relatedTopics": [
+    "senior-bx1-c2-s1",
+    "senior-bx1-c1-s1",
+    "senior-bx1-c1-s2"
+  ],
+  "difficulty": 3,
+  "summary": "理解算术平均数与几何平均数的关系，掌握基本不等式 $a+b\\geq2\\sqrt{ab}$（$a,b>0$）及其应用，会求最值。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "基本不等式",
+      "definition": "若 $a,b>0$，则$\\dfrac{a+b}{2}\\geq\\sqrt{ab}$，当且仅当$a=b$ 时取等号。",
+      "intuition": "两个正数的算术平均不小于几何平均，“和定积最大，积定和最小”。",
+      "formula": "$a+b\\geq2\\sqrt{ab}\\quad(a,b>0)$",
+      "example": "$x+\\dfrac1x\\geq2\\sqrt{x\\cdot\\frac1x}=2$（$x>0$），当$x=1$ 取等。",
+      "counterexample": "a,b 不都为正时不能直接套用，需先变形或讨论。"
+    },
+    {
+      "name": "最值应用",
+      "definition": "积定求和最小：若 $ab=P$定，则$a+b\\geq2\\sqrt P$；和定求积最大：若$a+b=S$定，则$ab\\leq\\left(\\dfrac S2\\right)^2$。",
+      "intuition": "先凑“定值”，再看不等式能否取等。"
+    }
+  ],
+  "keyPoints": [
+    "使用前提：一正、二定、三相等",
+    "配凑定值是技巧关键",
+    "多次使用时每次都要验证取等条件能否同时满足"
+  ],
+  "formulas": [
+    "$a+b\\geq2\\sqrt{ab}$",
+    "$ab\\leq\\left(\\dfrac{a+b}{2}\\right)^2$",
+    "$\\dfrac{a+b}{2}\\geq\\sqrt{ab}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "已知 $x>0$，求$x+\\dfrac{4}{x}$的最小值。",
+      "approach": "积定 $x\\cdot\\frac4x=4$。",
+      "solution": "$x+\\dfrac4x\\geq2\\sqrt{4}=4$，当$x=2$ 取等，最小值为 4。"
+    },
+    {
+      "question": "已知 $x,y>0$，x+y=1$，求 xy 最大值。",
+      "approach": "和定求积。",
+      "solution": "$xy\\leq\\left(\\dfrac{x+y}{2}\\right)^2=\\dfrac14$，当$x=y=\\dfrac12$取等。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忽略 $a,b>0$ 的前提",
+      "reason": "如 $x+\\dfrac1x$需$x>0$ 才能用基本不等式。"
+    },
+    {
+      "mistake": "未验证取等条件",
+      "reason": "最值题必须说明等号何时成立。"
+    }
+  ]
+}

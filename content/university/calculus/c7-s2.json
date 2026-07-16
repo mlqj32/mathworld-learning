@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-up-c7-s2",
+  "title": "第二节 可分离变量的微分方程",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c7-s2",
+  "relatedTopics": [
+    "uni-calc-up-c7-s1",
+    "uni-calc-up-c7-s3",
+    "uni-calc-up-c7-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握可分离变量方程 $\\frac{dy}{dx}=f(x)g(y)$的解法。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "可分离变量",
+      "definition": "若方程可化为 $\\frac{dy}{g(y)}=f(x)dx$，两边积分得隐式通解。",
+      "intuition": "将 x,y 分到等式两侧再积分。",
+      "example": "$y'=xy$化为$\\frac{dy}{y}=x\\,dx$。",
+      "counterexample": "$g(y)=0$ 的常数解可能丢失需单独检验。",
+      "formula": "$y'=f(x)g(y)\\Rightarrow\\int\\frac{dy}{g(y)}=\\int f(x)dx$"
+    },
+    {
+      "name": "齐次型（下节详述）",
+      "definition": "可化为 $y'=\\varphi(y/x)$的方程用换元$u=y/x$。",
+      "intuition": "本节仅识别可分离型。",
+      "example": "$y'=y^2$分离$\\frac{dy}{y^2}=dx$。",
+      "counterexample": "并非所有一阶方程可分离。"
+    }
+  ],
+  "keyPoints": [
+    "分离时注意 $g(y)=0$ 的特解",
+    "积分后尽量解出 $y(x)$",
+    "代入初值定 C"
+  ],
+  "formulas": [
+    "$\\int\\frac{dy}{g(y)}=\\int f(x)dx$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $y'=y\\sin x$的通解。",
+      "approach": "分离 $\\frac{dy}{y}=\\sin x\\,dx$。",
+      "solution": "$\\ln|y|=-\\cos x+C$，$y=\\pm e^C e^{-\\cos x}$。"
+    },
+    {
+      "question": "解 $y'=y^2, \\\\ y(0)=1$。",
+      "approach": "分离积分。",
+      "solution": "$y=1/(1-x)$，在$x<1$ 有效。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "分离时除以 y 丢解 $y=0$",
+      "reason": "需讨论"
+    },
+    {
+      "mistake": "积分常数合并错误",
+      "reason": "$\\ln|y|=F(x)+C\\Rightarrow y=\\pm e^C e^{F(x)}$"
+    }
+  ]
+}

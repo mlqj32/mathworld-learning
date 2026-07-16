@@ -1,0 +1,62 @@
+{
+  "id": "senior-bx1-c1-s2",
+  "title": "1.2 集合间的基本关系",
+  "level": "topic",
+  "parentSection": "senior-bx1-c1-s2",
+  "relatedTopics": [
+    "senior-bx1-c1-s1",
+    "senior-bx1-c1-s3",
+    "senior-bx1-c1-s4"
+  ],
+  "difficulty": 3,
+  "summary": "掌握子集、真子集、集合相等的定义与符号，理解空集的特殊性质，会用 Venn 图判断集合间的包含关系。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "子集与真子集",
+      "definition": "若任意 $x\\in A$都有$x\\in B$，则$A\\subseteq B$；若$A\\subseteq B$且$A\\neq B$，则$A\\subsetneqq B$。",
+      "intuition": "子集像“小圈在大圈里”；真子集是“小圈在大圈里但不重合”。",
+      "formula": "$A\\subseteq B \\Leftrightarrow (\\forall x)(x\\in A \\Rightarrow x\\in B)$",
+      "example": "$\\{1,2\\} \\subsetneqq \\{1,2,3\\}$。",
+      "counterexample": "任何集合都是自身的子集，但不是自身的真子集。"
+    },
+    {
+      "name": "空集的性质",
+      "definition": "不含任何元素的集合 $\\varnothing$是任何集合的子集，是任何非空集合的真子集。",
+      "intuition": "空集是“最小的子集”，处处可包含却无可包含者。",
+      "example": "$\\varnothing \\subseteq \\{1\\}$，$\\varnothing \\subsetneqq\\{1\\}$。"
+    }
+  ],
+  "keyPoints": [
+    "n 元集合有 $2^n$个子集，其中$2^n-1$ 个真子集",
+    "空集是任何集合的子集",
+    "集合相等需双向包含：$A=B\\Leftrightarrow A\\subseteq B$且$B\\subseteq A$"
+  ],
+  "formulas": [
+    "$\\varnothing\\subseteq A$",
+    "$A=B \\Leftrightarrow A\\subseteq B \\land B\\subseteq A$",
+    "$n\\text{ 元集子集个数 }=2^n$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "集合 $\\{a,b\\}$ 有多少个子集？",
+      "approach": "用 $2^n$ 公式或逐一列举。",
+      "solution": "$2^2=4$ 个：$\\varnothing,\\ \\{a\\},\\ \\{b\\},\\ \\{a,b\\}$。"
+    },
+    {
+      "question": "若 $A\\subsetneqq B$且$B\\subsetneqq A$能否成立？",
+      "approach": "分析真子集定义。",
+      "solution": "不能，否则 $A=B$，与真子集矛盾。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为空集没有子集",
+      "reason": "空集有且仅有一个子集——它自身。"
+    },
+    {
+      "mistake": "真子集与不等号方向记反",
+      "reason": "子集符号开口朝向“更大的”集合。"
+    }
+  ]
+}

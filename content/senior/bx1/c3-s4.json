@@ -1,0 +1,59 @@
+{
+  "id": "senior-bx1-c3-s4",
+  "title": "3.4 函数的应用（一）",
+  "level": "topic",
+  "parentSection": "senior-bx1-c3-s4",
+  "relatedTopics": [
+    "senior-bx1-c3-s3",
+    "senior-bx1-c3-s2",
+    "senior-bx1-c3-s1"
+  ],
+  "difficulty": 3,
+  "summary": "学会建立函数模型解决实际增长、分段计费等问题，理解函数思想在求最值与方案比较中的应用。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "函数建模",
+      "definition": "将实际问题中的变量关系抽象为函数 $y=f(x)$，用定义域、单调性、最值等工具求解。",
+      "intuition": "先找自变量与因变量，再写关系式，最后按数学方法求解。",
+      "example": "矩形周长 20，设一边为 x，面积 $S=x(10-x)=-x^2+10x$，求最大面积。"
+    },
+    {
+      "name": "分段函数",
+      "definition": "自变量在不同区间对应不同解析式的函数，需逐段讨论。",
+      "intuition": "像阶梯电价：用量不同，单价规则不同。",
+      "example": "出租车费：起步 10 元（3 km 内），超出每 km 2 元，需分段写函数。"
+    }
+  ],
+  "keyPoints": [
+    "建模步骤：审题→设元→建函数→求定义域→求最值/解方程",
+    "分段函数求值先判 x 所在区间",
+    "实际答案需检验合理性（整数、正数等）"
+  ],
+  "formulas": [
+    "$S=x(10-x)$",
+    "$f(x)=\\begin{cases}g_1(x),&x\\in I_1\\\\g_2(x),&x\\in I_2\\end{cases}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用 40 m 篱笆围矩形菜园，一边靠墙，求最大面积。",
+      "approach": "设宽 x，长 $40-2x$，求$S(x)$ 最大值。",
+      "solution": "$S=x(40-2x)=-2x^2+40x$，当$x=10$时$S_{\\max}=200\\text{ m}^2$。"
+    },
+    {
+      "question": "某商品进价 20 元，售价 p 元时销量 $100-2p$ 件，求利润最大时的售价。",
+      "approach": "利润 $L=(p-20)(100-2p)$。",
+      "solution": "$L=-2p^2+140p-2000$，顶点$p=35$，最大利润 450 元。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "忽略实际定义域（如长度为正）",
+      "reason": "数学解需与实际情况取交集。"
+    },
+    {
+      "mistake": "分段函数写漏区间端点",
+      "reason": "各段区间应覆盖整个定义域且不重叠。"
+    }
+  ]
+}

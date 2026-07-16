@@ -1,0 +1,62 @@
+{
+  "id": "uni-la-c5-s7",
+  "title": "§7 正定二次型",
+  "level": "topic",
+  "parentSection": "uni-la-c5-s7",
+  "relatedTopics": [
+    "uni-la-c5-s6",
+    "uni-la-c5-s5",
+    "uni-la-c5-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握正定、负定二次型的定义及顺序主子式判别法。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "正定",
+      "definition": "对任意 $\\mathbf x\\neq\\mathbf 0$，$f(\\mathbf x)=\\mathbf x^TA\\mathbf x>0$；等价于 A 的特征值全正、顺序主子式全正。",
+      "intuition": "图形为\"碗形\"。",
+      "example": "$f=x^2+y^2$ 正定。",
+      "counterexample": "$f=x^2$在$\\mathbb{R}^2$半正定非正定。"
+    },
+    {
+      "name": "顺序主子式",
+      "definition": "$\\Delta_1=a_{11}, \\\\ \\Delta_2=\\begin{vmatrix}a_{11}&a_{12}\\\\a_{21}&a_{22}\\end{vmatrix}, \\\\ \\ldots$全 >0 则正定（对称 A）。",
+      "intuition": "西尔维斯特准则。",
+      "example": "三阶对称阵逐阶主子式。",
+      "counterexample": "负定：$(-1)^k\\Delta_k>0$。",
+      "formula": "$\\Delta_k>0\\Rightarrow\\text{ 正定}$"
+    }
+  ],
+  "keyPoints": [
+    "正定 $\\Leftrightarrow$标准形系数全正",
+    "正定矩阵可逆",
+    "应用：多元函数极小充分条件"
+  ],
+  "formulas": [
+    "$\\Delta_k>0\\ (k=1,\\ldots,n)\\Rightarrow A\\text{ 正定}$",
+    "$f>0\\ \\forall\\mathbf x\\neq\\mathbf 0$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "判断 $A=\\begin{pmatrix}2&-1\\\\-1&2\\end{pmatrix}$是否正定。",
+      "approach": "顺序主子式 $2>0, \\\\ 3>0$。",
+      "solution": "正定。"
+    },
+    {
+      "question": "$f=x^2+xy+y^2$ 是否正定？",
+      "approach": "矩阵 $\\begin{pmatrix}1&1/2 \\\\ 1/2&1\\end{pmatrix}$，$\\Delta_1=1, \\\\ \\Delta_2=3/4$。",
+      "solution": "正定。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "顺序主子式只对对称阵",
+      "reason": "需 $A^T=A$"
+    },
+    {
+      "mistake": "半正定当正定",
+      "reason": "$\\geq 0 vs >0$"
+    }
+  ]
+}

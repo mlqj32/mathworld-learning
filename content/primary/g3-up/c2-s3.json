@@ -1,0 +1,62 @@
+{
+  "id": "primary-g3-up-c2-s3",
+  "title": "整理和复习",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c2-s3",
+  "relatedTopics": [
+    "primary-g3-up-c2-s2",
+    "primary-g3-up-c2-s1"
+  ],
+  "difficulty": 2,
+  "summary": "回顾「混合运算」：不含括号的混合运算、含括号的混合运算。区分有无括号，掌握同级运算从左到右的顺序。",
+  "readingTimeMinutes": 12,
+  "concepts": [
+    {
+      "name": "「混合运算」知识串讲",
+      "definition": "本单元共 2 节：1. 不含括号的混合运算；2. 含括号的混合运算。复习时按顺序回忆每节的核心概念、公式与典型题型，再画思维导图串联。",
+      "intuition": "混合运算像交通规则：括号优先，再乘除后加减，同级从左到右——顺序错了结果就错。",
+      "example": "以「混合运算」为中心画思维导图，每个分支写一节标题、核心公式或方法，并各举一个数字例子。",
+      "counterexample": "只翻课本不做题，无法发现哪一节还薄弱。"
+    },
+    {
+      "name": "运算顺序",
+      "definition": "有括号先算括号内；无括号先乘除后加减；同级从左到右。",
+      "intuition": "括号像“VIP通道”，先算里面。",
+      "example": "($20-8)$÷$3=12$÷$3=4$；24÷4×$2=6×2=12$。",
+      "counterexample": "无括号时不能先算加法再算减法。"
+    }
+  ],
+  "keyPoints": [
+    "「不含括号的混合运算」：能说出核心方法并各做1题",
+    "「含括号的混合运算」：能说出核心方法并各做1题",
+    "先观察有无括号",
+    "分步计算便于检查",
+    "混合运算写中间过程"
+  ],
+  "formulas": [
+    "$(a+b)\\times c$",
+    "$a+b-c\\text{ 从左到右}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "综合：($36-12)$÷$6=$?",
+      "approach": "先括号内。",
+      "solution": "4。"
+    },
+    {
+      "question": "综合：$18+12$÷$3=$?",
+      "approach": "先除后加。",
+      "solution": "22。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "无括号不按左到右",
+      "reason": "同级运算从左往右。"
+    },
+    {
+      "mistake": "括号内外顺序混",
+      "reason": "先算括号内全部。"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-up-c5-s3",
+  "title": "第三节 定积分的换元法和分部积分法",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c5-s3",
+  "relatedTopics": [
+    "uni-calc-up-c5-s2",
+    "uni-calc-up-c5-s4",
+    "uni-calc-up-c5-s1"
+  ],
+  "difficulty": 4,
+  "summary": "定积分的换元法（须换限）与分部积分法。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "定积分换元",
+      "definition": "令 $x=\\varphi(t)$，$\\int_a^b f(x)dx=\\int_\\alpha^\\beta f(\\varphi(t))\\varphi'(t)dt$，其中$\\varphi(\\alpha)=a, \\\\ \\varphi(\\beta)=b$。",
+      "intuition": "换元必换积分限，不必回代。",
+      "example": "$\\int_0^1\\sqrt{1-x^2}dx$令$x=\\sin t$，$t\\in[0,\\pi/2]$。",
+      "counterexample": "新限对应错误会得负值或错值。"
+    },
+    {
+      "name": "定积分分部",
+      "definition": "$\\int_a^b u\\,dv=[uv]_a^b-\\int_a^b v\\,du$。",
+      "intuition": "边界项必须代入上下限。",
+      "example": "$\\int_0^1 x e^x dx=[x e^x]_0^1-\\int_0^1 e^x dx=e-1-(e-1)=0$？ 重算：$e-1-(e-1)=0$错，应为$e-(e-1)=1$。",
+      "counterexample": "边界项计算易错。"
+    }
+  ],
+  "keyPoints": [
+    "奇偶函数在对称区间：偶函数 $\\int_{-a}^a=2\\int_0^a$，奇函数积分为 0",
+    "周期函数在一个周期上积分",
+    "换元注意单调性保证限对应"
+  ],
+  "formulas": [
+    "$\\int_a^b f(x)dx=\\int_\\alpha^\\beta f(\\varphi(t))\\varphi'(t)dt$",
+    "$\\int_a^b u\\,dv=[uv]_a^b-\\int_a^b v\\,du$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\int_0^{\\pi/2}\\sin^2 x\\,dx$。",
+      "approach": "倍角或递推。",
+      "solution": "$\\frac\\pi4$。"
+    },
+    {
+      "question": "求 $\\int_0^1\\arcsin x\\,dx$。",
+      "approach": "分部 $u=\\arcsin x$。",
+      "solution": "$\\frac\\pi4-\\frac12$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "定积分换元不换限",
+      "reason": "应直接用 t 的限"
+    },
+    {
+      "mistake": "分部边界项符号错",
+      "reason": "注意 $[uv]_a^b=u(b)v(b)-u(a)v(a)$"
+    }
+  ]
+}

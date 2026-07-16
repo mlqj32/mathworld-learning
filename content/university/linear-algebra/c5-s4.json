@@ -1,0 +1,62 @@
+{
+  "id": "uni-la-c5-s4",
+  "title": "§4 对称矩阵的对角化（极难）",
+  "level": "topic",
+  "parentSection": "uni-la-c5-s4",
+  "relatedTopics": [
+    "uni-la-c5-s3",
+    "uni-la-c5-s5",
+    "uni-la-c5-s2"
+  ],
+  "difficulty": 5,
+  "summary": "掌握实对称矩阵的特征值性质及正交对角化。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "实对称矩阵性质",
+      "definition": "$A^T=A$ 则特征值全为实数；不同特征值对应的特征向量正交。",
+      "intuition": "谱定理保证正交基。",
+      "example": "$A=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$对称。",
+      "counterexample": "非对称矩阵特征向量不一定正交。"
+    },
+    {
+      "name": "正交对角化",
+      "definition": "实对称 A 存在正交 Q 使 $Q^TAQ=\\Lambda$；步骤：求特征值→求特征向量→正交化→单位化。",
+      "intuition": "$Q^{-1}=Q^T$。",
+      "example": "对称矩阵必可正交对角化。",
+      "counterexample": "Q 列是标准正交特征向量。",
+      "formula": "$Q^TAQ=\\Lambda$"
+    }
+  ],
+  "keyPoints": [
+    "正交矩阵 $Q^TQ=E$",
+    "对称矩阵必可对角化",
+    "应用：二次型化标准形"
+  ],
+  "formulas": [
+    "$Q^TAQ=\\Lambda，Q^TQ=E$",
+    "$A^T=A\\Rightarrow\\lambda\\in\\mathbb{R}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "正交对角化 $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$。",
+      "approach": "特征值 3,1。",
+      "solution": "$Q=\\frac1{\\sqrt{2}}\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$。"
+    },
+    {
+      "question": "证明对称矩阵不同特征值的特征向量正交。",
+      "approach": "设 $A\\mathbf x=\\lambda\\mathbf x, \\\\ A\\mathbf y=\\mu\\mathbf y$。",
+      "solution": "$\\lambda\\mathbf x^T\\mathbf y=\\mu\\mathbf x^T\\mathbf y$，$\\lambda\\neq\\mu$则正交。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "未正交化就拼 Q",
+      "reason": "需施密特+单位化"
+    },
+    {
+      "mistake": "认为所有矩阵可正交对角化",
+      "reason": "仅实对称"
+    }
+  ]
+}

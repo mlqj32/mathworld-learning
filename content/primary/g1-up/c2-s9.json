@@ -1,0 +1,63 @@
+{
+  "id": "primary-g1-up-c2-s9",
+  "title": "10的认识",
+  "level": "topic",
+  "parentSection": "primary-g1-up-c2-s9",
+  "relatedTopics": [
+    "primary-g1-up-c2-s8",
+    "primary-g1-up-c2-s10",
+    "primary-g1-up-c2-s7"
+  ],
+  "difficulty": 1,
+  "summary": "认识10这个数，理解10是9加1的结果，也是两个5组成，学会读写10。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "10的含义",
+      "definition": "10表示十个物体的数量，是9后面紧接着的数，也是目前学过的最大的一位数。双手十指张开，正好十个，就是10。一捆10根小棒，表示10。",
+      "intuition": "双手十指张开，正好十个，就是10。",
+      "example": "一捆10根小棒，表示10。",
+      "counterexample": "10不是两个数字分开写，而是写成一个数10。"
+    },
+    {
+      "name": "10的组成",
+      "definition": "10可以分成1和9、2和8……9和1，也可以看成两个5合成10。10像满格了，9再加1就满成10；也可以左手5右手5合起来是10。10分成5和5，5和5合成10。相关公式：$10=5+5,\\quad 10=1+9=2+8=\\cdots=9+1$",
+      "intuition": "10像满格了，9再加1就满成10；也可以左手5右手5合起来是10。",
+      "example": "10分成5和5，5和5合成10。",
+      "formula": "$10=5+5,\\quad 10=1+9=2+8=\\cdots=9+1$",
+      "counterexample": "把10写成01或1和0分开"
+    }
+  ],
+  "keyPoints": [
+    "10是9的下一个数",
+    "10可以看成两个5",
+    "10的写法是1和0",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "9再添1是几？",
+      "approach": "9的后一个数。",
+      "solution": "9再添1是10。"
+    },
+    {
+      "question": "10可以分成5和几？",
+      "approach": "想10的组成。",
+      "solution": "10分成5和5。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把10写成01或1和0分开",
+      "reason": "10是一个两位数，先写1再写0。"
+    },
+    {
+      "mistake": "认为10比9小",
+      "reason": "10在9的后面，比9大。"
+    }
+  ],
+  "formulas": [
+    "$10=5+5$",
+    "$9+1=10$"
+  ]
+}

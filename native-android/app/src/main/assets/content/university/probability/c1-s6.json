@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c1-s6",
+  "title": "§6 独立性",
+  "level": "topic",
+  "parentSection": "uni-prob-c1-s6",
+  "relatedTopics": [
+    "uni-prob-c1-s5",
+    "uni-prob-c1-s4",
+    "uni-prob-c1-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握事件独立性的定义 $P(AB)=P(A)P(B)$ 及多事件独立。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "两事件独立",
+      "definition": "$P(AB)=P(A)P(B)$；等价于$P(B|A)=P(B)$（$P(A)>0$）。",
+      "intuition": "一事件是否发生不影响另一事件概率。",
+      "example": "有放回抽样的两次结果独立。",
+      "counterexample": "互斥且 $P(A),P(B)>0$ 则不独立。",
+      "formula": "$P(AB)=P(A)P(B)$"
+    },
+    {
+      "name": "多事件独立",
+      "definition": "$A_1,\\ldots,A_n$两两独立且$P(A_{i_1}\\cdots A_{i_k})=\\prod P(A_{i_j})$对任意子集；两两独立不一定相互独立。",
+      "intuition": "多个事件同时独立。",
+      "example": "抛两硬币：$H_1,H_2$ 独立。",
+      "counterexample": "两两独立 $\\nRightarrow$相互独立。"
+    }
+  ],
+  "keyPoints": [
+    "独立与互斥不同",
+    "独立试验重复",
+    "独立时乘法公式简化"
+  ],
+  "formulas": [
+    "$P(AB)=P(A)P(B)$",
+    "$P(\\bigcap A_i)=\\prod P(A_i)\\text{（相互独立）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "抛两枚公平硬币，A=$第一枚正面，B=$第二枚正面，证独立。",
+      "approach": "算 $P(AB)=1/4=P(A)P(B)$。",
+      "solution": "独立。"
+    },
+    {
+      "question": "设 $P(A)=0.4,P(B)=0.5,P(AB)=0.2$，是否独立？",
+      "approach": "比较 $P(A)P(B)=0.2$。",
+      "solution": "独立。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "互斥当独立",
+      "reason": "互斥且正概率则相关"
+    },
+    {
+      "mistake": "两两独立即相互独立",
+      "reason": "需验证高阶交"
+    }
+  ]
+}

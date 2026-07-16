@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-up-c6-s3",
+  "title": "笔算除法（商是两位数）",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c6-s3",
+  "relatedTopics": [
+    "primary-g4-up-c6-s2",
+    "primary-g4-up-c6-s4",
+    "primary-g4-up-c6-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握商是两位数的除法竖式。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "商是两位数",
+      "definition": "被除数前两位够除，商的最高位在十位。如756÷18：75÷18商4在十位。前两位够除则商两位。576÷$24=24$。",
+      "intuition": "前两位够除则商两位。",
+      "example": "576÷$24=24$。"
+    },
+    {
+      "name": "逐位除",
+      "definition": "十位商后余数与个位合，再除得个位商。分两步除。936÷$26=36$。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "分两步除。",
+      "example": "936÷$26=36$。"
+    }
+  ],
+  "keyPoints": [
+    "前两位够除",
+    "十位商后除个位",
+    "每步余数<除数",
+    "验算"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$384÷16=?$",
+      "approach": "38÷16商2。",
+      "solution": "24。"
+    },
+    {
+      "question": "$702÷18=?$",
+      "approach": "70÷18商3。",
+      "solution": "39。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "商只有一位",
+      "reason": "前两位够除写两位。"
+    },
+    {
+      "mistake": "十位余数忘带",
+      "reason": "与个位合再除。"
+    }
+  ]
+}

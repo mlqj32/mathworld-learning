@@ -1,0 +1,65 @@
+{
+  "id": "junior-g8-up-c18-s4",
+  "title": "18.4 整数指数幂",
+  "level": "topic",
+  "parentSection": "junior-g8-up-c18-s4",
+  "relatedTopics": [
+    "junior-g8-up-c18-s3",
+    "junior-g8-up-c18-s5",
+    "junior-g8-up-c18-s2"
+  ],
+  "difficulty": 3,
+  "summary": "理解零指数幂与负整数指数幂的意义，掌握 $a^0=1$与$a^{−n}=1/a^n$ 的运算法则及科学记数法拓展。",
+  "readingTimeMinutes": 13,
+  "concepts": [
+    {
+      "name": "零指数幂",
+      "definition": "任何不等于 0 的数的 0 次幂都等于 1，即 $a^0=1$（$a\\neq0$）；$0^0$ 无意义。",
+      "intuition": "指数律 $a^m$÷$a^n=a^{m−n}$，当$m=n$时左边为 1，右边为$a^0$。",
+      "formula": "$a^0=1\\ (a\\neq0)$",
+      "example": "$(-5)^0=1$，(3x^2y)^0=1$（$3x^2y≠0$）。",
+      "counterexample": "$0^0$ 在初中范围内视为无意义，不能等于 1。"
+    },
+    {
+      "name": "负整数指数幂",
+      "definition": "一般地，a^{−n}=$\\dfrac{1}{a^n}$（$a\\neq0$，n 为正整数）；负指数表示倒数关系。",
+      "intuition": "指数“借位”到分母——负几次就是分母上几次。",
+      "formula": "$a^{-n}=\\dfrac{1}{a^n}\\ (a\\neq0)$",
+      "example": "$2^{−3}=1/8$；$\\left(\\dfrac{2}{3}\\right)^{−2}=\\left(\\dfrac{3}{2}\\right)^2=\\dfrac{9}{4}$。",
+      "counterexample": "−$2^{−2}=$−$1/4$，但 (−$2)^{−2}=1/4$，底数括号影响结果。"
+    }
+  ],
+  "keyPoints": [
+    "$a≠0$ 是零指数与负指数的前提",
+    "负指数幂运算仍满足同底数幂法则",
+    "结果通常化为正指数或最简分式",
+    "科学记数法 a×$10^n$中$1≤|a|<10$"
+  ],
+  "formulas": [
+    "$a^0=1\\ (a\\neq0)$",
+    "$a^{-n}=\\dfrac{1}{a^n}$",
+    "$a^m\\cdot a^n=a^{m+n}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算 $3^{-2}\\times3^5\\div3^{-1}$。",
+      "approach": "同底数幂，指数相加再减。",
+      "solution": "$3^{−2+5−(−1)}=3^4=81$。"
+    },
+    {
+      "question": "将 0.0000067 用科学记数法表示。",
+      "approach": "小数点右移到 6.7，数移动位数为指数绝对值。",
+      "solution": "6.7×$10^{−6}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "认为 $a^0=0$",
+      "reason": "$a≠0$时$a^0=1$，不是 0。"
+    },
+    {
+      "mistake": "负指数只变符号不改倒数",
+      "reason": "$a^{−n}$ 要把底数取倒数再乘 n 次，不是 −$a^n$。"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-down-c3-s2",
+  "title": "圆柱的表面积",
+  "level": "topic",
+  "parentSection": "primary-g6-down-c3-s2",
+  "relatedTopics": [
+    "primary-g6-down-c3-s1",
+    "primary-g6-down-c3-s3",
+    "primary-g6-down-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握圆柱表面积=两个底面积+侧面积。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "表面积组成",
+      "definition": "圆柱表面积=侧面积+2个底面积。侧面积=底面周长×高=2πrh。底面积=πr²。侧面展开是长方形。$r=2,h=5,$侧面积=20π,表面积=20π+8π=28π。相关公式：$S=2\\pi rh+2\\pi r^2$",
+      "intuition": "侧面展开是长方形。",
+      "example": "$r=2,h=5,$侧面积=20π,表面积=20π+8π=28π。",
+      "formula": "$S=2\\pi rh+2\\pi r^2$"
+    },
+    {
+      "name": "实际应用",
+      "definition": "无盖水桶只算一个底面加侧面。通风管无底面只算侧面积。解题时先看实际物体有几个底面再列式。无盖：$S=$πr²+2πrh。",
+      "intuition": "看实际有几个底面。",
+      "example": "无盖：$S=$πr²+2πrh。"
+    }
+  ],
+  "keyPoints": [
+    "侧面积=Ch",
+    "表面积=侧面积+2底面积",
+    "无盖物体减底面",
+    "单位平方"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$r=3,h=4,$求表面积。",
+      "approach": "2π×3×4+2π×9。",
+      "solution": "66π≈207.4。"
+    },
+    {
+      "question": "只要侧面，$r=1,h=10$？",
+      "approach": "2πrh。",
+      "solution": "20π。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "侧面积用πr²h",
+      "reason": "侧面是2πrh。"
+    },
+    {
+      "mistake": "只加一个底面",
+      "reason": "完整圆柱两个底。"
+    }
+  ],
+  "formulas": [
+    "$S=2\\pi rh+2\\pi r^2$"
+  ]
+}

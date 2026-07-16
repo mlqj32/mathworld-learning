@@ -1,0 +1,61 @@
+{
+  "id": "senior-xx1-c3-s1",
+  "title": "3.1 椭圆（极难）",
+  "level": "topic",
+  "parentSection": "senior-xx1-c3-s1",
+  "relatedTopics": [
+    "senior-xx1-c3-s2",
+    "senior-xx1-c3-s3"
+  ],
+  "difficulty": 4,
+  "summary": "理解椭圆的定义、标准方程、焦点与离心率，掌握 a,b,c 关系及椭圆的几何性质。",
+  "readingTimeMinutes": 17,
+  "concepts": [
+    {
+      "name": "椭圆定义",
+      "definition": "平面内到两定点 $F_1,F_2$ 距离之和等于常数 2a（$2a>|F_1F_2|$）的点的轨迹；$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）。",
+      "intuition": "拉紧绳子画椭圆，两焦点在绳两端。",
+      "formula": "$|PF_1|+|PF_2|=2a，c^2=a^2-b^2$",
+      "example": "$a=5,b=3$则$c=4$。"
+    },
+    {
+      "name": "离心率",
+      "definition": "$e=\\dfrac{c}{a}\\in(0,1)$，e 越大椭圆越扁。",
+      "intuition": "离心率衡量“扁的程度”。",
+      "formula": "$e=\\dfrac{c}{a}$"
+    }
+  ],
+  "keyPoints": [
+    "焦点在 x 轴：$a^2$ 在 x 下；焦点在 y 轴：$a^2$ 在 y 下",
+    "a 为半长轴，c 为半焦距",
+    "椭圆上点满足 |$PF_1|+|PF_2|=2a$"
+  ],
+  "formulas": [
+    "$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$",
+    "$c^2=a^2-b^2$",
+    "$e=\\dfrac{c}{a}$",
+    "$|PF_1|+|PF_2|=2a$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "椭圆 $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$的焦点坐标？",
+      "approach": "$a=5,b=3,c=4$。",
+      "solution": "$F_1(-4,0),F_2(4,0)$。"
+    },
+    {
+      "question": "已知 $F_1(-3,0),F_2(3,0)$，|$PF_1|+|PF_2|=10$，求椭圆方程。",
+      "approach": "$2a=10,a=5,c=3,b=4$。",
+      "solution": "$\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "a,b,c 关系用 $a^2+b^2=c^2$",
+      "reason": "椭圆是 $a^2=b^2+c^2$（a 最大）。"
+    },
+    {
+      "mistake": "焦点位置看 $b^2$ 分母",
+      "reason": "看 $a^2$ 在哪个变量下。"
+    }
+  ]
+}

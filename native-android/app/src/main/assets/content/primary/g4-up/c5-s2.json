@@ -1,0 +1,55 @@
+{
+  "id": "primary-g4-up-c5-s2",
+  "title": "平行四边形和梯形",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c5-s2",
+  "relatedTopics": [
+    "primary-g4-up-c5-s1",
+    "primary-g4-up-c5-s3"
+  ],
+  "difficulty": 2,
+  "summary": "认识平行四边形和梯形的特征。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "平行四边形",
+      "definition": "两组对边分别平行的四边形。对边相等，对角相等，有无数条高。长方形、正方形是特殊平行四边形。两组对边都平行。推拉成平行四边形对边仍平行。",
+      "intuition": "两组对边都平行。",
+      "example": "推拉成平行四边形对边仍平行。"
+    },
+    {
+      "name": "梯形",
+      "definition": "只有一组对边平行的四边形。平行的两边叫上底和下底，不平行的叫腰。等腰梯形两腰相等。只有一组平行。堤坝截面常是梯形。",
+      "intuition": "只有一组平行。",
+      "example": "堤坝截面常是梯形。"
+    }
+  ],
+  "keyPoints": [
+    "平行四边形两组对边平行",
+    "梯形一组对边平行",
+    "会画高",
+    "认识各边名称"
+  ],
+  "typicalProblems": [
+    {
+      "question": "长方形是平行四边形吗？",
+      "approach": "两组对边平行。",
+      "solution": "是特殊的。"
+    },
+    {
+      "question": "梯形有几组平行？",
+      "approach": "定义。",
+      "solution": "一组。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "梯形两组平行",
+      "reason": "只有一组。"
+    },
+    {
+      "mistake": "平行四边形四边都平行",
+      "reason": "两组对边分别平行。"
+    }
+  ]
+}

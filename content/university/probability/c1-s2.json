@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c1-s2",
+  "title": "§2 样本空间、随机事件",
+  "level": "topic",
+  "parentSection": "uni-prob-c1-s2",
+  "relatedTopics": [
+    "uni-prob-c1-s1",
+    "uni-prob-c1-s3",
+    "uni-prob-c1-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握样本空间、随机事件、事件的关系与运算（和、积、差、对立）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "随机事件",
+      "definition": "样本空间 $\\Omega$ 的子集；单点集为基本事件；$\\Omega$ 为必然事件，$\\varnothing$ 为不可能事件。",
+      "intuition": "可能发生的结果集合。",
+      "example": "掷骰子「点数为偶数」$A=\\{2,4,6\\}$。",
+      "counterexample": "事件是集合，可进行集合运算。"
+    },
+    {
+      "name": "事件运算",
+      "definition": "$A\\cup B$（和，至少一个发生）；$A\\cap B$（积，同时发生）；$\\overline{A}$（对立，A 不发生）；$A-B=A\\cap\\overline{B}$。",
+      "intuition": "集合语言描述逻辑关系。",
+      "example": "De Morgan：$\\overline{A\\cup B}=\\overline{A}\\cap\\overline{B}$。",
+      "counterexample": "互斥（不相容）：$AB=\\varnothing$。",
+      "formula": "$A\\cup B,\\ AB,\\ \\overline{A}$"
+    }
+  ],
+  "keyPoints": [
+    "事件关系：包含、相等、互斥、对立（互斥且并=Ω）",
+    "用韦恩图辅助",
+    "完备事件组：两两互斥且并=Ω"
+  ],
+  "formulas": [
+    "$\\overline{A\\cup B}=\\overline{A}\\cap\\overline{B}$",
+    "$A\\text{ 与 }B\\text{ 对立}\\Leftrightarrow AB=\\varnothing,\\ A\\cup B=\\Omega$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 $A=$ 掷骰子得偶数，B= 得点数>4，求 AB，A$\\cup B$。",
+      "approach": "写出集合。",
+      "solution": "$AB=\\{6\\}，A\\cup B=\\{2,4,5,6\\}$。"
+    },
+    {
+      "question": "证明 $A=B\\Leftrightarrow AB=\\overline{A}\\,\\overline{B}$。",
+      "approach": "集合恒等变形。",
+      "solution": "两边等价于 A,B 互为补集在 $\\Omega$ 中。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "互斥与对立混淆",
+      "reason": "对立更强：并=Ω"
+    },
+    {
+      "mistake": "事件运算未化简",
+      "reason": "用集合律"
+    }
+  ]
+}

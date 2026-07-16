@@ -1,0 +1,61 @@
+{
+  "id": "senior-xx1-c2-s1",
+  "title": "2.1 直线的倾斜角与斜率",
+  "level": "topic",
+  "parentSection": "senior-xx1-c2-s1",
+  "relatedTopics": [
+    "senior-xx1-c2-s2",
+    "senior-xx1-c2-s3",
+    "senior-xx1-c2-s4"
+  ],
+  "difficulty": 4,
+  "summary": "理解直线倾斜角与斜率的概念，掌握斜率公式 $k=\\dfrac{y_2-y_1}{x_2-x_1}$，会求倾斜角与斜率。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "倾斜角与斜率",
+      "definition": "倾斜角 $\\alpha\\in[0,\\pi)为直线与 x 轴正向夹角；斜率 k=\\tan\\alpha（\\alpha\\neq\\dfrac\\pi2）；k=\\dfrac{y_2-y_1}{x_2-x_1}。$",
+      "intuition": "斜率衡量“陡峭程度”，正为上斜，负为下斜。",
+      "formula": "$k=\\tan\\alpha=\\dfrac{y_2-y_1}{x_2-x_1}$",
+      "example": "过 (1,2),(3,6) 的直线 $k=\\dfrac{6-2}{3-1}=2$。",
+      "counterexample": "垂直线斜率不存在。"
+    },
+    {
+      "name": "斜率与方向",
+      "definition": "$k>0$ 直线上升；$k<0$ 下降；$k=0$ 水平；斜率不存在则垂直。",
+      "intuition": "斜率符号看走向。"
+    }
+  ],
+  "keyPoints": [
+    "倾斜角范围 [$0,\\pi)$",
+    "斜率公式要求 $x_1\\neq x_2$",
+    "平行直线斜率相等（或均不存在）"
+  ],
+  "formulas": [
+    "$k=\\dfrac{y_2-y_1}{x_2-x_1}$",
+    "$k=\\tan\\alpha$",
+    "$k_1=k_2 \\Leftrightarrow l_1\\parallel l_2$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "过 (0,1),(2,5) 求斜率与倾斜角。",
+      "approach": "斜率公式。",
+      "solution": "$k=2$，$\\alpha=\\arctan2$。"
+    },
+    {
+      "question": "倾斜角 $135^\\circ$的斜率？",
+      "approach": "$k=\\tan135^\\circ$。",
+      "solution": "$k=-1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "倾斜角取 [0,180^\\circ] 含 $180^\\circ$",
+      "reason": "定义 [$0,\\pi)$，$180^\\circ$等价 0。"
+    },
+    {
+      "mistake": "斜率不存在说斜率为 0",
+      "reason": "垂直线斜率不存在，水平线 $k=0$。"
+    }
+  ]
+}

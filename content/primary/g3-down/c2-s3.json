@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-down-c2-s3",
+  "title": "笔算除法（一位数除三位数）",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c2-s3",
+  "relatedTopics": [
+    "primary-g3-down-c2-s2",
+    "primary-g3-down-c2-s4",
+    "primary-g3-down-c2-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握一位数除三位数的竖式除法。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "除法竖式",
+      "definition": "从被除数高位除起，除到哪位商写哪位。每次除后余数要比除数小。高位不够商时要看下一位。456÷$3=152$。",
+      "intuition": "高位不够看低位。",
+      "example": "456÷$3=152$。"
+    },
+    {
+      "name": "中间有0",
+      "definition": "某一位不够除商0占位，继续除下一位。如508÷$5=101.6$。不够除商0。306÷$3=102$。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "不够除商0。",
+      "example": "306÷$3=102$。"
+    }
+  ],
+  "keyPoints": [
+    "从高位除起",
+    "余数小于除数",
+    "商的位置对齐",
+    "中间0占位"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$648÷4=?$",
+      "approach": "竖式逐位除。",
+      "solution": "162。"
+    },
+    {
+      "question": "$505÷5=?$",
+      "approach": "中间商0。",
+      "solution": "101。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "商的位置错",
+      "reason": "除到哪位写哪位。"
+    },
+    {
+      "mistake": "余数比除数大",
+      "reason": "继续商。"
+    }
+  ]
+}

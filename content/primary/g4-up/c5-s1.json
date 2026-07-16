@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-up-c5-s1",
+  "title": "平行与垂直",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c5-s1",
+  "relatedTopics": [
+    "primary-g4-up-c5-s2",
+    "primary-g4-up-c5-s3"
+  ],
+  "difficulty": 2,
+  "summary": "认识平行线和互相垂直，会用三角尺检验。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "平行",
+      "definition": "同一平面内不相交的两条直线互相平行。记作a∥b。平行线间距离处处相等。永不相交的两条线。铁轨两条轨平行。",
+      "intuition": "永不相交的两条线。",
+      "example": "铁轨两条轨平行。"
+    },
+    {
+      "name": "垂直",
+      "definition": "两条直线相交成直角时互相垂直。记作a⊥b。垂直是特殊的相交。相交成90°。十字交叉的边互相垂直。相关公式：$a\\perp b\\Leftrightarrow90°$",
+      "intuition": "相交成90°。",
+      "example": "十字交叉的边互相垂直。",
+      "formula": "$a\\perp b\\Leftrightarrow90°$"
+    }
+  ],
+  "keyPoints": [
+    "认识平行垂直",
+    "会用三角尺检验",
+    "同一平面内",
+    "记法∥和⊥"
+  ],
+  "typicalProblems": [
+    {
+      "question": "长方形对边关系？",
+      "approach": "对边平行。",
+      "solution": "互相平行且相等。"
+    },
+    {
+      "question": "垂直一定相交吗？",
+      "approach": "垂直定义。",
+      "solution": "一定相交成直角。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "平行线会相交",
+      "reason": "同一平面内不相交。"
+    },
+    {
+      "mistake": "斜交也叫垂直",
+      "reason": "必须90°。"
+    }
+  ]
+}

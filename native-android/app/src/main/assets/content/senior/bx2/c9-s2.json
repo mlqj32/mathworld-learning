@@ -1,0 +1,60 @@
+{
+  "id": "senior-bx2-c9-s2",
+  "title": "9.2 用样本估计总体",
+  "level": "topic",
+  "parentSection": "senior-bx2-c9-s2",
+  "relatedTopics": [
+    "senior-bx2-c9-s1",
+    "senior-bx2-c9-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握频率分布表与直方图、百分位数、集中趋势（均值、中位数、众数）与离散程度（方差、标准差）的估计。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "频率分布",
+      "definition": "频率 =$\\dfrac{\\text{频数}}{\\text{样本容量}}$；直方图纵轴为频率/组距，面积表示频率。",
+      "intuition": "直方图面积之和为 1。",
+      "formula": "$\\text{频率}=\\dfrac{\\text{频数}}{n}$",
+      "example": "组距 10，频率 0.2，矩形高 0.02。"
+    },
+    {
+      "name": "数字特征",
+      "definition": "均值 $\\bar x=\\dfrac1n\\sum x_i$；方差$s^2=\\dfrac1n\\sum(x_i-\\bar x)^2$；标准差$s=\\sqrt{s^2}$。",
+      "intuition": "均值看中心，方差看波动大小。",
+      "formula": "$s^2=\\dfrac1n\\sum_{i=1}^n(x_i-\\bar x)^2$"
+    }
+  ],
+  "keyPoints": [
+    "直方图：面积=频率",
+    "百分位数将数据按从小到大分位",
+    "标准差越大波动越大"
+  ],
+  "formulas": [
+    "$\\bar x=\\dfrac1n\\sum x_i$",
+    "$s^2=\\dfrac1n\\sum(x_i-\\bar x)^2$",
+    "$s=\\sqrt{s^2}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "样本 5,7,7,8,10 求均值与中位数。",
+      "approach": "定义计算。",
+      "solution": "均值 7.4，中位数 7。"
+    },
+    {
+      "question": "频率分布直方图某组频率 0.15、组距 5，矩形高？",
+      "approach": "高=频率/组距。",
+      "solution": "0.03。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "直方图纵轴用频率而非频率/组距",
+      "reason": "面积才代表频率。"
+    },
+    {
+      "mistake": "方差开方得标准差时忘开方",
+      "reason": "$s=\\sqrt{s^2}$。"
+    }
+  ]
+}

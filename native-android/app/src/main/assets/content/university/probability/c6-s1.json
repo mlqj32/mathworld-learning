@@ -1,0 +1,59 @@
+{
+  "id": "uni-prob-c6-s1",
+  "title": "§1 随机样本",
+  "level": "topic",
+  "parentSection": "uni-prob-c6-s1",
+  "relatedTopics": [
+    "uni-prob-c6-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握总体、样本、简单随机样本及统计量概念。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "总体与样本",
+      "definition": "总体 X 的分布 F；样本 $X_1,\\ldots,X_n$来自总体；简单随机样本：i.i.d. 同 F。",
+      "intuition": "推断的基础。",
+      "example": "测量值 $x_1,\\ldots,x_n$是样本观测。",
+      "counterexample": "有限总体无放回抽样近似独立需条件。"
+    },
+    {
+      "name": "统计量",
+      "definition": "不含未知参数的样本函数 $g(X_1,\\ldots,X_n)$；如$\\bar X,S^2$。",
+      "intuition": "用于推断。",
+      "example": "样本均值、方差、顺序统计量。",
+      "counterexample": "统计量本身是随机变量。"
+    }
+  ],
+  "keyPoints": [
+    "样本反映总体",
+    "大样本推断更可靠",
+    "抽样方法影响独立性"
+  ],
+  "formulas": [
+    "$\\bar X=\\frac1n\\sum X_i$",
+    "$S^2=\\frac1{n-1}\\sum(X_i-\\bar X)^2$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "说明 $\\bar X$是$\\mu$的无偏估计。",
+      "approach": "$E(\\bar X)=\\mu$。",
+      "solution": "期望等于总体均值。"
+    },
+    {
+      "question": "$(X_1,X_2)$来自$N(\\mu,\\sigma^2)，X_1+X_2$ 是统计量吗？",
+      "approach": "不含未知参数。",
+      "solution": "是统计量。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "样本=总体",
+      "reason": "样本是随机"
+    },
+    {
+      "mistake": "含未知参数的函数是统计量",
+      "reason": "如 $X_1-\\mu$不是"
+    }
+  ]
+}

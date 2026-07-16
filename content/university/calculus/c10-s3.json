@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c10-s3",
+  "title": "第三节 三重积分（困难）",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c10-s3",
+  "relatedTopics": [
+    "uni-calc-down-c10-s2",
+    "uni-calc-down-c10-s4",
+    "uni-calc-down-c10-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握三重积分直角坐标、柱面坐标、球面坐标下的计算。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "三重积分",
+      "definition": "$\\iiint_\\Omega f\\,dv$；体积$V=\\iiint_\\Omega dv$。",
+      "intuition": "三元函数在空间区域的积分。",
+      "example": "球 $x^2+y^2+z^2\\leq R^2$的体积。",
+      "counterexample": "积分限需准确描述 $\\Omega$。"
+    },
+    {
+      "name": "球坐标",
+      "definition": "$x=\\rho\\sin\\varphi\\cos\\theta, \\\\ y=\\rho\\sin\\varphi\\sin\\theta, \\\\ z=\\rho\\cos\\varphi$，$dv=\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta$。",
+      "intuition": "球对称区域常用。",
+      "example": "球体 $0\\leq\\rho\\leq R$。",
+      "counterexample": "柱坐标 $x=r\\cos\\theta,y=r\\sin\\theta,z=z$，$dv=r\\,dr\\,d\\theta\\,dz$。"
+    }
+  ],
+  "keyPoints": [
+    "先画区域投影再定限",
+    "对称性",
+    "被积函数形式决定坐标系"
+  ],
+  "formulas": [
+    "$dv=r\\,dr\\,d\\theta\\,dz\\text{（柱）}$",
+    "$dv=\\rho^2\\sin\\varphi\\,d\\rho\\,d\\varphi\\,d\\theta\\text{（球）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求球 $x^2+y^2+z^2\\leq R^2$的体积。",
+      "approach": "球坐标。",
+      "solution": "$\\int_0^{2\\pi}d\\theta\\int_0^\\pi\\sin\\varphi\\,d\\varphi\\int_0^R\\rho^2 d\\rho=\\frac{4\\pi R^3}{3}$。"
+    },
+    {
+      "question": "求 $\\iiint_\\Omega z\\,dv$，$\\Omega$为$x^2+y^2+z^2\\leq 1,z\\geq 0$。",
+      "approach": "球坐标或柱坐标。",
+      "solution": "对称性+积分计算得 $\\pi/4$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "球坐标 dv 漏 $\\rho^2\\sin\\varphi$",
+      "reason": "完整雅可比"
+    },
+    {
+      "mistake": "积分限描述不全",
+      "reason": "上下曲面"
+    }
+  ]
+}

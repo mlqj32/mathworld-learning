@@ -1,0 +1,63 @@
+{
+  "id": "primary-g1-down-c3-s2",
+  "title": "数的顺序、比较大小",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c3-s2",
+  "relatedTopics": [
+    "primary-g1-down-c3-s1",
+    "primary-g1-down-c3-s3",
+    "primary-g1-down-c3-s4"
+  ],
+  "difficulty": 1,
+  "summary": "掌握100以内数的顺序和大小比较，先比十位再比个位，会用符号表示。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "数的顺序",
+      "definition": "100以内按0～99排列，后一个数比前一个大1，相邻两个数相差1。像数轴，越往右数越大。67后面是68，67前面是66。",
+      "intuition": "像数轴，越往右数越大。",
+      "example": "67后面是68，67前面是66。"
+    },
+    {
+      "name": "比较大小",
+      "definition": "先比十位，十位大的数大；十位相同比个位，个位大的数大。比十位数就像比有几捆，捆多的大。52和48比，十位$5>4$，所以$52>48$。相关公式：$45 > 38$",
+      "intuition": "比十位数就像比有几捆，捆多的大。",
+      "example": "52和48比，十位$5>4$，所以$52>48$。",
+      "counterexample": "38和45比，38<45$，不能写$38>45$。",
+      "formula": "$45 > 38$"
+    }
+  ],
+  "keyPoints": [
+    "先比十位再比个位",
+    "开口朝向大数",
+    "相邻数相差1",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "比较73和68的大小。",
+      "approach": "十位$7>6$。",
+      "solution": "$73>68$。"
+    },
+    {
+      "question": "比59大1的数是几？",
+      "approach": "$59+1=60$。",
+      "solution": "60。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只比个位",
+      "reason": "必须先比十位。"
+    },
+    {
+      "mistake": "大小符号方向错",
+      "reason": "开口朝大数。"
+    }
+  ],
+  "formulas": [
+    "$>$",
+    "$<$",
+    "$=$"
+  ]
+}

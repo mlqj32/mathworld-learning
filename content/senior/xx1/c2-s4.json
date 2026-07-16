@@ -1,0 +1,61 @@
+{
+  "id": "senior-xx1-c2-s4",
+  "title": "2.4 圆的方程",
+  "level": "topic",
+  "parentSection": "senior-xx1-c2-s4",
+  "relatedTopics": [
+    "senior-xx1-c2-s3",
+    "senior-xx1-c2-s5",
+    "senior-xx1-c2-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握圆的标准方程与一般方程，会根据条件求圆的方程，理解圆心、半径与方程的关系。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "圆的方程",
+      "definition": "标准式 $(x-a)^2+(y-b)^2=r^2$，圆心 (a,b)，半径 r；一般式$x^2+y^2+Dx+Ey+F=0$，配方得标准式。",
+      "intuition": "到定点距离等于定长的点的轨迹。",
+      "formula": "$(x-a)^2+(y-b)^2=r^2$",
+      "example": "圆心 (0,0) 半径 3：$x^2+y^2=9$。"
+    },
+    {
+      "name": "一般式条件",
+      "definition": "$D^2+E^2-4F>0$ 表示圆；=0 点；<0 无轨迹。",
+      "intuition": "配方后 $r^2$ 须为正。",
+      "formula": "$r=\\dfrac12\\sqrt{D^2+E^2-4F}$"
+    }
+  ],
+  "keyPoints": [
+    "求圆方程：几何法（圆心+半径）或代数法（待定系数）",
+    "配方时 x,y 系数均为 1",
+    "圆心 $(-\\dfrac D2,-\\dfrac E2)$"
+  ],
+  "formulas": [
+    "$(x-a)^2+(y-b)^2=r^2$",
+    "$x^2+y^2+Dx+Ey+F=0$",
+    "$D^2+E^2-4F>0$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求过 (0,0),(4,0),(0,3) 的圆的方程。",
+      "approach": "设一般式或求圆心半径。",
+      "solution": "圆心 $(2,\\dfrac32)$，$r=\\dfrac52$，$(x-2)^2+(y-\\dfrac32)^2=\\dfrac{25}{4}$。"
+    },
+    {
+      "question": "$x^2+y^2-4x+6y+9=0$ 的圆心与半径？",
+      "approach": "配方。",
+      "solution": "$(x-2)^2+(y+3)^2=4$，圆心 (2,-3)，r=2$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "一般式直接读圆心为 (D,E)",
+      "reason": "需配方，圆心 $(-\\dfrac D2,-\\dfrac E2)$。"
+    },
+    {
+      "mistake": "三点共线仍求圆",
+      "reason": "不共线三点确定唯一圆。"
+    }
+  ]
+}

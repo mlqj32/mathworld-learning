@@ -1,0 +1,58 @@
+{
+  "id": "primary-g2-up-c6-s2",
+  "title": "8的乘法口诀",
+  "level": "topic",
+  "parentSection": "primary-g2-up-c6-s2",
+  "relatedTopics": [
+    "primary-g2-up-c6-s1",
+    "primary-g2-up-c6-s3",
+    "primary-g2-up-c6-s4"
+  ],
+  "difficulty": 1,
+  "summary": "掌握「8的乘法口诀」的核心方法：熟记8的乘法口诀，理解8的倍数特点。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "8的口诀",
+      "definition": "8的乘法口诀从\"一八得八\"到\"八八六十四\"共8句。8×$9=72$。8的倍数个位按8、6、4、2、0循环。8是2的倍数，也是4的倍数。8×$7=56$；8×$6=48$。",
+      "intuition": "8是2的倍数，也是4的倍数。",
+      "example": "8×$7=56$；8×$6=48$。"
+    },
+    {
+      "name": "与4、2的关系",
+      "definition": "8×$n=4$×$(2n)=2$×(4n)，可拆成已学口诀组合。如8×$6=8$×3×$2=24×2=48$。大口诀可拆成小口诀。8×$5=40$，也是4×10。相关公式：$8\\times n=2\\times(4\\times n)$",
+      "intuition": "大口诀可拆成小口诀。",
+      "example": "8×$5=40$，也是4×10。",
+      "formula": "$8\\times n=2\\times(4\\times n)$",
+      "counterexample": "8×7算成54"
+    }
+  ],
+  "keyPoints": [
+    "背诵8的乘法口诀",
+    "快速口算8的乘法",
+    "利用$8=2$×4拆分计算",
+    "会逆求因数"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$8×9=?$",
+      "approach": "\"八九七十二\"。",
+      "solution": "72。"
+    },
+    {
+      "question": "8×（ ）=64",
+      "approach": "\"八八六十四\"。",
+      "solution": "8。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "8×7算成54",
+      "reason": "应为56。"
+    },
+    {
+      "mistake": "8×0得8",
+      "reason": "任何数乘0得0。"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "senior-bx1-c1-s5",
+  "title": "1.5 全称量词与存在量词",
+  "level": "topic",
+  "parentSection": "senior-bx1-c1-s5",
+  "relatedTopics": [
+    "senior-bx1-c1-s4",
+    "senior-bx1-c1-s3",
+    "senior-bx1-c1-s2"
+  ],
+  "difficulty": 3,
+  "summary": "掌握全称量词 $\\forall$与存在量词$\\exists$的命题结构，理解命题的否定规则，能写出含一个量词的命题的否定。",
+  "readingTimeMinutes": 13,
+  "concepts": [
+    {
+      "name": "全称量词命题",
+      "definition": "形如 $\\forall x\\in M, \\\\ p(x)$ 的命题，意为对 M 中每个 x，p(x)$ 都成立。",
+      "intuition": "“所有的都满足”——一个反例即可否定。",
+      "formula": "$\\forall x\\in M，p(x)$",
+      "example": "$\\forall x\\in\\mathbb{R}, \\\\ x^2\\geq0$为真命题。",
+      "counterexample": "$\\forall x\\in\\mathbb{R}, \\\\ x^2>0$ 为假（$x=0$ 反例）。"
+    },
+    {
+      "name": "命题的否定",
+      "definition": "$\\neg(\\forall x\\in M, \\\\ p(x))\\Leftrightarrow \\exists x\\in M, \\\\ \\neg p(x)$；$\\neg(\\exists x\\in M, \\\\ p(x))\\Leftrightarrow \\forall x\\in M, \\\\ \\neg p(x)$。",
+      "intuition": "否定“全部”变“存在一个不满足”；否定“存在”变“全部不满足”。",
+      "formula": "$\\neg(\\forall x,p(x))\\equiv\\exists x,\\neg p(x)$"
+    }
+  ],
+  "keyPoints": [
+    "量词否定：互换 $\\forall$与$\\exists$，再否定谓词",
+    "写否定时论域不变",
+    "区分命题否定与命题的否命题"
+  ],
+  "formulas": [
+    "$\\neg(\\forall x,p(x))\\Leftrightarrow\\exists x,\\neg p(x)$",
+    "$\\neg(\\exists x,p(x))\\Leftrightarrow\\forall x,\\neg p(x)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "写出“$\\forall x\\in\\mathbb{R}, \\\\ x^2\\geq x$”的否定。",
+      "approach": "全称改存在，再否定谓词。",
+      "solution": "$\\exists x\\in\\mathbb{R}, \\\\ x^2<x$。"
+    },
+    {
+      "question": "判断“$\\exists x\\in\\mathbb{Z}, \\\\ x^2=2$”的真假。",
+      "approach": "检验是否存在整数解。",
+      "solution": "假命题，$\\sqrt{2}$不是整数。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "否定全称命题时仍用 $\\forall$",
+      "reason": "应改为 $\\exists$并否定$p(x)$。"
+    },
+    {
+      "mistake": "只否定谓词不换量词",
+      "reason": "量词与谓词需同时按规则变换。"
+    }
+  ]
+}

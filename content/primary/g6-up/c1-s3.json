@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-up-c1-s3",
+  "title": "分数乘分数",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c1-s3",
+  "relatedTopics": [
+    "primary-g6-up-c1-s2",
+    "primary-g6-up-c1-s4",
+    "primary-g6-up-c1-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握分数乘分数的计算：分子乘分子，分母乘分母，能约分先约分。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "计算法则",
+      "definition": "分数乘分数，用分子相乘的积作分子，分母相乘的积作分母。$\\frac{2}{3}$×$\\frac{4}{5}=\\frac{8}{15}$。计算前可先约分简化。",
+      "intuition": "分子找分子，分母找分母。",
+      "example": "$\\frac{3}{4}$×$\\frac{2}{9}=\\frac{1}{6}$（先约分）。",
+      "formula": "$\\frac{a}{b}\\times\\frac{c}{d}=\\frac{ac}{bd}$"
+    },
+    {
+      "name": "意义",
+      "definition": "分数乘分数表示求一个数的几分之几的几分之几。如$\\frac{2}{3}$×$\\frac{1}{2}$表示$\\frac{2}{3}$的$\\frac{1}{2}$是$\\frac{1}{3}$。",
+      "intuition": "连续\"取一部分\"。",
+      "example": "一根绳用去$\\frac{1}{2}$，又用去余下的$\\frac{1}{3}$。"
+    }
+  ],
+  "keyPoints": [
+    "分子乘分子分母乘分母",
+    "先约分再乘",
+    "结果化最简",
+    "理解连续取几分之几"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$\\frac{5}{6}×\\frac{3}{10}=?$",
+      "approach": "5与10约，3与6约。",
+      "solution": "$\\frac{1}{4}$。"
+    },
+    {
+      "question": "$\\frac{2}{5}×\\frac{5}{8}=?$",
+      "approach": "5约掉。",
+      "solution": "$\\frac{1}{4}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "分子分母交叉乘错",
+      "reason": "同位相乘。"
+    },
+    {
+      "mistake": "忘记约分",
+      "reason": "能约的先约。"
+    }
+  ],
+  "formulas": [
+    "$\\frac{a}{b}\\times\\frac{c}{d}=\\frac{ac}{bd}$"
+  ]
+}

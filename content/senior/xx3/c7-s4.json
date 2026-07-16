@@ -1,0 +1,61 @@
+{
+  "id": "senior-xx3-c7-s4",
+  "title": "7.4 二项分布与超几何分布",
+  "level": "topic",
+  "parentSection": "senior-xx3-c7-s4",
+  "relatedTopics": [
+    "senior-xx3-c7-s3",
+    "senior-xx3-c7-s5",
+    "senior-xx3-c7-s2"
+  ],
+  "difficulty": 5,
+  "summary": "理解二项分布 $X\\sim B(n,p)$与超几何分布，掌握其概率公式、期望与方差，会识别适用场景。",
+  "readingTimeMinutes": 17,
+  "concepts": [
+    {
+      "name": "二项分布",
+      "definition": "n 次独立重复试验中成功次数 $X\\sim B(n,p)，P(X=k)=C_n^k p^k(1-p)^{n-k}$；$E(X)=np，D(X)=np(1-p)$。",
+      "intuition": "固定次数、固定成功概率、独立。",
+      "formula": "$P(X=k)=C_n^k p^k(1-p)^{n-k}$",
+      "example": "掷硬币 10 次正面次数 $X\\sim B(10,0.5)$。"
+    },
+    {
+      "name": "超几何分布",
+      "definition": "不放回抽样，N 件中 M 件成功，取 n 件，成功 X 件：$P(X=k)=\\dfrac{C_M^k C_{N-M}^{n-k}}{C_N^n}$。",
+      "intuition": "不放回导致各次不独立。",
+      "formula": "$P(X=k)=\\dfrac{C_M^k C_{N-M}^{n-k}}{C_N^n}$"
+    }
+  ],
+  "keyPoints": [
+    "二项：有放回/独立；超几何：不放回",
+    "二项期望 np",
+    "超几何期望 $n\\dfrac{M}{N}$"
+  ],
+  "formulas": [
+    "$P(X=k)=C_n^k p^k(1-p)^{n-k}$",
+    "$E(X)=np$",
+    "$P(X=k)=\\dfrac{C_M^k C_{N-M}^{n-k}}{C_N^n}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "射击 5 次命中率 0.8，恰中 3 次概率？",
+      "approach": "二项分布。",
+      "solution": "$P=C_5^3\\cdot0.8^3\\cdot0.2^2=0.2048$。"
+    },
+    {
+      "question": "10 件中 3 次品，取 2 件恰 1 次品？",
+      "approach": "超几何。",
+      "solution": "$P=\\dfrac{C_3^1C_7^1}{C_{10}^2}=\\dfrac{7}{15}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "不放回仍用二项分布",
+      "reason": "不放回用超几何。"
+    },
+    {
+      "mistake": "二项公式中 p 与 1-p 位置错",
+      "reason": "k 次成功 $p^k$，n-k 次失败$(1-p)^{n-k}$。"
+    }
+  ]
+}

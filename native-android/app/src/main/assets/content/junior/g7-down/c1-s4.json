@@ -1,0 +1,62 @@
+{
+  "id": "junior-g7-down-c1-s4",
+  "title": "7.4 平移",
+  "level": "topic",
+  "parentSection": "junior-g7-down-c1-s4",
+  "relatedTopics": [
+    "junior-g7-down-c1-s3",
+    "junior-g7-down-c1-s2",
+    "junior-g7-down-c1-s1"
+  ],
+  "difficulty": 2,
+  "summary": "理解图形平移的概念与性质，会在方格纸或坐标系中按给定方向和距离作平移，并应用平移解决简单几何问题。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "平移",
+      "definition": "在平面内，将一个图形沿某个方向移动一定距离，这样的图形运动叫平移；平移后图形的形状、大小不变。",
+      "intuition": "像把一本书在桌面上“推”过去，书还是那本书，只是位置变了。",
+      "formula": "$A \\xrightarrow{\\text{平移}} A',\\quad AA' \\text{ 平行且相等}$",
+      "example": "三角形 ABC 向右平移 3 cm 得到 △A'B'C'，对应边平行且相等。",
+      "counterexample": "平移会改变方向或大小——错误，平移不改变形状与大小，只改变位置。"
+    },
+    {
+      "name": "平移的性质",
+      "definition": "平移前后对应点连线平行（或在同一直线上）且相等；对应线段平行且相等，对应角相等。",
+      "intuition": "图形整体“搬家”，每个点移动的距离和方向都一样。",
+      "formula": "$AA' \\parallel BB',\\quad AA' = BB' = d$",
+      "example": "点 A 平移到 A'，B 平移到 B'，则 AA'∥BB' 且 $AA'=BB'$。"
+    }
+  ],
+  "keyPoints": [
+    "平移由方向和距离确定",
+    "对应点连线平行且相等",
+    "平移不改变图形的形状与大小",
+    "在方格纸中数格确定平移向量"
+  ],
+  "formulas": [
+    "$(x,y) \\xrightarrow{+a,+b} (x+a,，y+b)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "△ABC 向右平移 4 格、向上平移 2 格，$A(1,1)$ 对应点 A' 坐标是多少？",
+      "approach": "横坐标加 4，纵坐标加 2。",
+      "solution": "A'(5,3)。"
+    },
+    {
+      "question": "平移后对应线段有什么关系？",
+      "approach": "回忆平移性质。",
+      "solution": "对应线段平行且相等，对应角相等。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "平移方向或距离搞反",
+      "reason": "“向右 3 格”是 x 加 3；“向下 2 格”是 y 减 2，方向要一致。"
+    },
+    {
+      "mistake": "各点移动距离不一致",
+      "reason": "同一图形平移时，所有对应点移动距离相同、方向相同。"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "primary-g1-down-c1-s3",
+  "title": "解决问题",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c1-s3",
+  "relatedTopics": [
+    "primary-g1-down-c1-s2",
+    "primary-g1-down-c1-s1"
+  ],
+  "difficulty": 1,
+  "summary": "运用平面图形知识解决辨认、拼组和选择问题，从图案中找出基本图形。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "图形解决问题",
+      "definition": "根据图形特征选择合适图形完成任务，如缺一块用什么形状补。看缺口的边和角，找匹配的图形。缺一个三角形的地方，用三角形补上。",
+      "intuition": "看缺口的边和角，找匹配的图形。",
+      "example": "缺一个三角形的地方，用三角形补上。"
+    },
+    {
+      "name": "观察与推理",
+      "definition": "从复杂图案中找出基本图形，数出某种图形的个数。把图案拆开看，由哪些基本图形组成。一个房子图案可能由1个正方形和2个三角形组成。",
+      "intuition": "把图案拆开看，由哪些基本图形组成。",
+      "example": "一个房子图案可能由1个正方形和2个三角形组成。",
+      "counterexample": "数图形重复或遗漏"
+    }
+  ],
+  "keyPoints": [
+    "根据特征选图形",
+    "复杂图案可分解",
+    "边对边拼才合适",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "缺角是直角，用什么图形补？",
+      "approach": "看缺口的形状。",
+      "solution": "可能用正方形或长方形。"
+    },
+    {
+      "question": "图案中有几个三角形？",
+      "approach": "逐个找出数清。",
+      "solution": "按实际图案数。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "数图形重复或遗漏",
+      "reason": "按顺序数，重叠的要分清。"
+    },
+    {
+      "mistake": "选错补块",
+      "reason": "要看缺口的边数和形状。"
+    }
+  ]
+}

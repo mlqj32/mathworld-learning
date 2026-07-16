@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-up-c3-s3",
+  "title": "商的近似数",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c3-s3",
+  "relatedTopics": [
+    "primary-g5-up-c3-s2",
+    "primary-g5-up-c3-s4",
+    "primary-g5-up-c3-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握用\"四舍五入\"法求商的近似数。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "四舍五入求商",
+      "definition": "除法商可能是无限小数，按要求保留几位小数，对保留位数的下一位四舍五入。如3.45÷1.7≈2.03（保留两位）。",
+      "intuition": "看下一位决定进不进。",
+      "example": "1÷3≈0.333（保留三位）。",
+      "formula": "$\\text{商}\\approx\\text{四舍五入到指定数位}$"
+    },
+    {
+      "name": "保留位数",
+      "definition": "题目要求保留几位小数或精确到哪一位，计算时多除一位再四舍五入。注意末尾0在近似数中有意义。多算一位再舍入。2.495保留两位≈2.50。",
+      "intuition": "多算一位再舍入。",
+      "example": "2.495保留两位≈2.50。"
+    }
+  ],
+  "keyPoints": [
+    "除到保留位下一位",
+    "四舍五入规则",
+    "末尾0不能随意删",
+    "理解精确度"
+  ],
+  "typicalProblems": [
+    {
+      "question": "3.8÷1.3保留一位小数。",
+      "approach": "除到第二位。",
+      "solution": "2.9。"
+    },
+    {
+      "question": "7÷6保留两位。",
+      "approach": "1.166…≈1.17。",
+      "solution": "1.17。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "保留位下一位看错",
+      "reason": "看紧邻下一位。"
+    },
+    {
+      "mistake": "过早停止除法",
+      "reason": "需多除一位。"
+    }
+  ]
+}

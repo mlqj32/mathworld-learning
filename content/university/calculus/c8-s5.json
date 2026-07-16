@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-down-c8-s5",
+  "title": "第五节 曲面及其方程",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c8-s5",
+  "relatedTopics": [
+    "uni-calc-down-c8-s4",
+    "uni-calc-down-c8-s6",
+    "uni-calc-down-c8-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握球面、柱面、旋转抛物面等常见曲面方程。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "球面",
+      "definition": "球心 $(x_0,y_0,z_0)$ 半径 R：$(x-x_0)^2+(y-y_0)^2+(z-z_0)^2=R^2$。",
+      "intuition": "到定点距离恒为 R 的点集。",
+      "example": "$x^2+y^2+z^2=1$ 单位球。",
+      "counterexample": "一般二次型需配方。"
+    },
+    {
+      "name": "柱面与旋转面",
+      "definition": "柱面：母线平行某轴，准线为平面曲线，如 $x^2+y^2=R^2$（圆柱）；旋转抛物面$z=x^2+y^2$。",
+      "intuition": "沿直线平移或绕轴旋转生成。",
+      "example": "$y^2=2px$ 抛物柱面。",
+      "counterexample": "区分柱面与二次曲面。"
+    }
+  ],
+  "keyPoints": [
+    "椭球 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}+\\frac{z^2}{c^2}=1$",
+    "单/双叶双曲面",
+    "锥面 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=\\frac{z^2}{c^2}$"
+  ],
+  "formulas": [
+    "$(x-x_0)^2+(y-y_0)^2+(z-z_0)^2=R^2$",
+    "$z=x^2+y^2\\text{（旋转抛物面）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求球心 (1,-2,2) 半径 3 的球面方程。",
+      "approach": "标准式。",
+      "solution": "$(x-1)^2+(y+2)^2+(z-2)^2=9$。"
+    },
+    {
+      "question": "识别 $z=x^2+y^2$ 的曲面类型。",
+      "approach": "旋转抛物面，开口沿 z 正方向。",
+      "solution": "顶点在原点，绕 z 轴旋转抛物线 $z=x^2$ 得到。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "球面方程漏平方",
+      "reason": "距离平方"
+    },
+    {
+      "mistake": "柱面方程误认为独立变量",
+      "reason": "z 任意时 $x^2+y^2=R^2$ 是圆柱"
+    }
+  ]
+}

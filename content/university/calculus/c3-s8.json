@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-up-c3-s8",
+  "title": "第八节 方程的近似解",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c3-s8",
+  "relatedTopics": [
+    "uni-calc-up-c3-s7",
+    "uni-calc-up-c3-s6",
+    "uni-calc-up-c3-s5"
+  ],
+  "difficulty": 4,
+  "summary": "了解牛顿迭代法求方程近似根的原理与迭代格式。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "牛顿迭代法",
+      "definition": "求 $f(x)=0$的根，迭代$\\displaystyle x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}$（$f'(x_n)\\neq 0$）。",
+      "intuition": "用切线代替曲线，逐步逼近根。",
+      "example": "求 $\\sqrt{2}$：$f(x)=x^2-2，x_{n+1}=\\frac{x_n+2/x_n}{2}$。",
+      "counterexample": "初值不好或 $f'=0$ 可能不收敛。",
+      "formula": "$x_{n+1}=x_n-f(x_n)/f'(x_n)$"
+    },
+    {
+      "name": "收敛条件（概要）",
+      "definition": "若 f 在根附近二阶连续可导，$f'(\\xi)\\neq 0$，且初值充分接近单根，则二次收敛。",
+      "intuition": "接近根时误差平方级减小。",
+      "example": "求 $\\sqrt{2}$从$x_0=1.5$ 快速收敛。",
+      "counterexample": "重根处收敛变慢。"
+    }
+  ],
+  "keyPoints": [
+    "几何意义：切线与 x 轴交点",
+    "每步需计算 $f(x_n)$与$f'(x_n)$",
+    "结合零点定理先确定根所在区间"
+  ],
+  "formulas": [
+    "$x_{n+1}=x_n-\\frac{f(x_n)}{f'(x_n)}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用牛顿法求 $\\sqrt{3}$（$f(x)=x^2-3，x_0=2$），算两步。",
+      "approach": "代入 $x_{n+1}=(x_n+3/x_n)/2$。",
+      "solution": "$x_1=1.75，x_2\\approx 1.73214$。"
+    },
+    {
+      "question": "说明 $f(x)=x^3-x$在$x=0$ 附近牛顿法为何不适用。",
+      "approach": "根处 $f'(0)=-1\\neq 0$但有多根；初值不当可能收敛到其他根。",
+      "solution": "需选初值使迭代进入正确分支。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$f'(x_n)=0$ 仍迭代",
+      "reason": "分母为零"
+    },
+    {
+      "mistake": "认为一定收敛",
+      "reason": "需初值接近根"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "primary-g6-up-c5-s3",
+  "title": "圆的面积（困难）",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c5-s3",
+  "relatedTopics": [
+    "primary-g6-up-c5-s2",
+    "primary-g6-up-c5-s4",
+    "primary-g6-up-c5-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握圆的面积公式 $S=$πr²，能计算已知半径或直径的圆的面积，并解决实际问题。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "圆的面积公式",
+      "definition": "圆的面积等于圆周率π乘以半径的平方，$S=$πr²。",
+      "intuition": "把圆分成很多小扇形拼成近似长方形，面积与r²有关。",
+      "formula": "$S=\\pi r^2$",
+      "example": "$r=3cm$，S=3.14$×9≈28.26cm²。"
+    },
+    {
+      "name": "已知直径求面积",
+      "definition": "先由$d=2r$求半径，再代入$S=$πr²。",
+      "intuition": "公式用的是半径，给直径要先换算。",
+      "formula": "$S=\\pi\\left(\\frac{d}{2}\\right)^2$",
+      "example": "$d=10cm$，r=5cm$，S=78.5cm$²。"
+    }
+  ],
+  "keyPoints": [
+    "$S=πr²$",
+    "直径要先除以2得半径",
+    "面积单位是平方单位"
+  ],
+  "formulas": [
+    "$S=\\pi r^2$",
+    "$d=2r$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$r=4dm$，求圆的面积。",
+      "approach": "$S=$π×16。",
+      "solution": "约50.24dm²。"
+    },
+    {
+      "question": "圆形花坛直径20m，面积多少？",
+      "approach": "$r=10$，S=$π×100。",
+      "solution": "约314m²。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "用直径直接代入r²",
+      "reason": "公式中的r是半径。"
+    },
+    {
+      "mistake": "π取值和结果单位混乱",
+      "reason": "统一取3.14或π，面积用平方单位。"
+    }
+  ]
+}

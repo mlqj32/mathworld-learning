@@ -1,0 +1,57 @@
+{
+  "id": "uni-la-c6-s1",
+  "title": "§1 线性空间的定义与性质",
+  "level": "topic",
+  "parentSection": "uni-la-c6-s1",
+  "relatedTopics": [
+    "uni-la-c6-s2",
+    "uni-la-c6-s3",
+    "uni-la-c6-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握线性空间的公理化定义（八条公理）及子空间判定。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "线性空间",
+      "definition": "集合 V 上定义加法和数乘满足封闭、结合、交换、零元、负元、数乘结合、分配律等八条公理。",
+      "intuition": "向量空间的抽象定义。",
+      "example": "$\\mathbb{R}^n$、矩阵空间、多项式空间 P[x]。",
+      "counterexample": "需验证全部公理。"
+    },
+    {
+      "name": "子空间",
+      "definition": "$W\\subset V$非空且对加法和数乘封闭$\\Leftrightarrow$对任意线性组合封闭。",
+      "intuition": "子空间本身也是线性空间。",
+      "example": "$P_n$[x] 是 P[x] 的子空间。",
+      "counterexample": "空集不是子空间。"
+    }
+  ],
+  "keyPoints": [
+    "线性空间\"元素\"可以是矩阵、函数、多项式",
+    "子空间过零元",
+    "交与和仍是子空间"
+  ],
+  "typicalProblems": [
+    {
+      "question": "证明 $P_2$[x]（次数$\\leq 2$多项式）是线性空间。",
+      "approach": "验证八条公理。",
+      "solution": "对加数乘封闭，满足公理。"
+    },
+    {
+      "question": "判断 $W = \\{p \\in P[x] \\mid p(1)=1\\}$ 是否为子空间。",
+      "approach": "加法封闭？",
+      "solution": "不是（和不在 W 中）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "未验证零元在子集中",
+      "reason": "子空间必含零"
+    },
+    {
+      "mistake": "对公理验证不完整",
+      "reason": "八条缺一不可"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c9-s8",
+  "title": "第八节 多元函数的极值及其求法",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c9-s8",
+  "relatedTopics": [
+    "uni-calc-down-c9-s7",
+    "uni-calc-down-c9-s9",
+    "uni-calc-down-c9-s6"
+  ],
+  "difficulty": 4,
+  "summary": "掌握无条件极值的必要条件（驻点）与充分条件（Hessian 判别）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "驻点",
+      "definition": "内点极值处 $f_x=f_y=0$（可微时）。",
+      "intuition": "切平面水平。",
+      "example": "$f=x^2+y^2-2x$，驻点 (1,0)。",
+      "counterexample": "驻点不一定是极值。"
+    },
+    {
+      "name": "二阶充分条件",
+      "definition": "设 $f_x=f_y=0，A=f_{xx},B=f_{xy},C=f_{yy}$，$\\Delta=AC-B^2$；$\\Delta>0$且$A>0$ 极小，A<0 极大；$\\Delta<0  saddle$。",
+      "intuition": "Hessian 行列式符号判型。",
+      "example": "$f=x^2-y^2$ 在 (0,0)，$\\Delta<0$鞍点。",
+      "counterexample": "$\\Delta=0$需更高阶判别。",
+      "formula": "$\\Delta=AC-B^2$"
+    }
+  ],
+  "keyPoints": [
+    "闭区域最值：比较驻点、边界",
+    "拉格朗日乘数法处理约束极值",
+    "实际问题建模"
+  ],
+  "formulas": [
+    "$f_x=f_y=0$",
+    "$\\Delta=AC-B^2>0，A>0\\Rightarrow\\text{极小}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $f(x,y)=x^3+y^3-3xy$ 的极值。",
+      "approach": "解 $f_x=f_y=0$。",
+      "solution": "驻点 (0,0) 鞍点，(1,1) 极小 $f=-1$。"
+    },
+    {
+      "question": "求 $f=x^2+y^2$在$x+y=1$ 上的最小值。",
+      "approach": "拉格朗日或代入。",
+      "solution": "最小值 $1/2$于$(1/2,1/2)$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$\\Delta=0$直接判无极值",
+      "reason": "需进一步分析"
+    },
+    {
+      "mistake": "忽略边界上的极值",
+      "reason": "闭区域需比较边界"
+    }
+  ]
+}

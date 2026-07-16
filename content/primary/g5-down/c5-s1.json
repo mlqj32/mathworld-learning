@@ -1,0 +1,56 @@
+{
+  "id": "primary-g5-down-c5-s1",
+  "title": "旋转",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c5-s1",
+  "relatedTopics": [
+    "primary-g5-down-c5-s2",
+    "primary-g5-down-c4-s1",
+    "primary-g5-down-c4-s2"
+  ],
+  "difficulty": 2,
+  "summary": "认识图形旋转，会在方格纸上旋转图形。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "旋转定义",
+      "definition": "图形绕一个定点按一定方向转动一定角度叫旋转。旋转不改变形状和大小，改变方向和位置。绕定点转一定角度。绕O点顺时针90°。",
+      "intuition": "绕定点转一定角度。",
+      "example": "绕O点顺时针90°。"
+    },
+    {
+      "name": "旋转操作",
+      "definition": "确定旋转中心、方向、角度。方格纸上转90°时，对应点行列互换并调整符号。90°旋转有坐标规律。点(2,1)绕原点逆时针90°→(-1,2)。",
+      "intuition": "90°旋转有坐标规律。",
+      "example": "点(2,1)绕原点逆时针90°→(-1,2)。"
+    }
+  ],
+  "keyPoints": [
+    "旋转三要素",
+    "形状大小不变",
+    "方格纸旋转90°",
+    "区分顺时针逆时针"
+  ],
+  "typicalProblems": [
+    {
+      "question": "旋转改变面积吗？",
+      "approach": "看形状。",
+      "solution": "不变。"
+    },
+    {
+      "question": "360°旋转？",
+      "approach": "转一圈。",
+      "solution": "与原图重合。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "旋转中心不明",
+      "reason": "必须指定。"
+    },
+    {
+      "mistake": "方向角度搞混",
+      "reason": "分开说明。"
+    }
+  ]
+}

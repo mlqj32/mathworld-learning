@@ -1,0 +1,61 @@
+{
+  "id": "primary-g1-down-c3-s1",
+  "title": "数数、数的组成",
+  "level": "topic",
+  "parentSection": "primary-g1-down-c3-s1",
+  "relatedTopics": [
+    "primary-g1-down-c3-s2",
+    "primary-g1-down-c3-s3",
+    "primary-g1-down-c3-s4"
+  ],
+  "difficulty": 1,
+  "summary": "认识100以内的数，理解十位和个位含义，会按顺序数、读、写和组成。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "数位",
+      "definition": "从右边起，第一位是个位，第二位是十位；几个十和几个一组成两位数。十位上有几颗珠子表示几个十，个位表示几个一。35是3个十和5个一，读作三十五。",
+      "intuition": "十位上有几颗珠子表示几个十，个位表示几个一。",
+      "example": "35是3个十和5个一，读作三十五。",
+      "counterexample": "35不是3和5，是3个十和5个一。"
+    },
+    {
+      "name": "数数",
+      "definition": "按10、20、30……整十数，再按个位1～9数，可以数到100。一捆一捆数，再数零散的。从20数到30：20、21、22……30。",
+      "intuition": "一捆一捆数，再数零散的。",
+      "example": "从20数到30：20、21、22……30。",
+      "counterexample": "读写颠倒"
+    }
+  ],
+  "keyPoints": [
+    "十位和个位的含义",
+    "几个十几个一组成数",
+    "会读写100以内的数",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "56是由几个十和几个一组成？",
+      "approach": "十位5个十，个位6个一。",
+      "solution": "5个十和6个一。"
+    },
+    {
+      "question": "3个十和8个一组成几？",
+      "approach": "38。",
+      "solution": "38。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "读写颠倒",
+      "reason": "52读五十二，不是五二。"
+    },
+    {
+      "mistake": "组成说错",
+      "reason": "68是6个十8个一，不是8个十6个一。"
+    }
+  ],
+  "formulas": [
+    "$47=4\\text{个十}+7\\text{个一}$"
+  ]
+}

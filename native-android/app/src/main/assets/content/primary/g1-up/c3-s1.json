@@ -1,0 +1,57 @@
+{
+  "id": "primary-g1-up-c3-s1",
+  "title": "认识立体图形",
+  "level": "topic",
+  "parentSection": "primary-g1-up-c3-s1",
+  "relatedTopics": [
+    "primary-g1-up-c3-s2",
+    "primary-g1-up-c3-s3"
+  ],
+  "difficulty": 1,
+  "summary": "认识长方体、正方体、圆柱和球四种立体图形，能辨认并说出名称。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "长方体",
+      "definition": "长长方方的立体图形，面是长方形，如牙膏盒、砖块。摸起来有棱有角，有的面是长长方方的。快递盒、书本都是长方体形状。",
+      "intuition": "摸起来有棱有角，有的面是长长方方的。",
+      "example": "快递盒、书本都是长方体形状。",
+      "counterexample": "皮球是球，不是长方体。"
+    },
+    {
+      "name": "正方体、圆柱、球",
+      "definition": "正方体四四方方各面一样；圆柱上下两个圆面，侧面弯弯的；球圆滚滚能滚动。魔方像正方体，易拉罐像圆柱，篮球像球。骰子是正方体，水杯可以是圆柱，乒乓球是球。",
+      "intuition": "魔方像正方体，易拉罐像圆柱，篮球像球。",
+      "example": "骰子是正方体，水杯可以是圆柱，乒乓球是球。",
+      "counterexample": "把正方体说成方形"
+    }
+  ],
+  "keyPoints": [
+    "会辨认四种立体图形",
+    "能联系生活物品举例",
+    "立体图形是立体的，能摸到的",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "下列哪个是圆柱？（球、罐头盒、积木块）",
+      "approach": "圆柱上下圆、侧面弯。",
+      "solution": "罐头盒是圆柱。"
+    },
+    {
+      "question": "找一找家里哪些东西是长方体。",
+      "approach": "长长方方的盒子类。",
+      "solution": "如书本、盒子等。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把正方体说成方形",
+      "reason": "要说“正方体”，它是立体的。"
+    },
+    {
+      "mistake": "圆柱和球混淆",
+      "reason": "圆柱有平的底面，球整个是圆的。"
+    }
+  ]
+}

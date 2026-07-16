@@ -1,0 +1,61 @@
+{
+  "id": "uni-calc-up-c2-s4",
+  "title": "第四节 隐函数及由参数方程所确定的函数的导数",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c2-s4",
+  "relatedTopics": [
+    "uni-calc-up-c2-s3",
+    "uni-calc-up-c2-s5",
+    "uni-calc-up-c2-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握隐函数求导、参数方程求导及对数求导法。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "隐函数求导",
+      "definition": "由 $F(x,y)=0$确定$y=y(x)$，两边对 x 求导，把 y 视为 x 的函数，解出 y'。",
+      "intuition": "不必显式解出 y，直接对恒等式求导。",
+      "example": "$x^2+y^2=1$求导得$2x+2yy'=0$，y'=-x/y$。",
+      "counterexample": "需 $F_y\\neq 0$保证隐函数存在。"
+    },
+    {
+      "name": "参数方程求导",
+      "definition": "若 $x=\\varphi(t), \\\\ y=\\psi(t)$，则$\\displaystyle\\frac{dy}{dx}=\\frac{\\psi'(t)}{\\varphi'(t)}$；二阶导$\\displaystyle\\frac{d^2y}{dx^2}=\\frac{d}{dt}\\big(\\frac{dy}{dx}\\big)/\\varphi'(t)$。",
+      "intuition": "消去参数 t 的等价求导途径。",
+      "example": "圆 $x=\\cos t, \\\\ y=\\sin t$则$dy/dx=-\\cot t$。",
+      "counterexample": "$\\varphi'(t)=0$处切线可能竖直。"
+    }
+  ],
+  "keyPoints": [
+    "对数求导法适用于 $y=f(x)^{g(x)}$ 型",
+    "隐函数求导注意 y' 的链式法则",
+    "参数方程二阶导数公式勿忘除以 x'(t)"
+  ],
+  "formulas": [
+    "$\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$",
+    "$F(x,y)=0\\Rightarrow F_x+F_y y'=0$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求由 $e^y+xy=e$ 确定的 y'(0)。",
+      "approach": "代入 $x=0$得$y=1$，两边求导。",
+      "solution": "$e^y y'+y+xy'=0$，y'(0)=-1/e$。"
+    },
+    {
+      "question": "曲线 $x=t^2, \\\\ y=t^3$在$t=1$ 的切线方程。",
+      "approach": "求 $dy/dx|_{t=1}=3t/2t|_{t=1}=3/2$。",
+      "solution": "切线 $y-1=\\frac32(x-1)$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "隐函数求导忘记 y 是 x 的函数",
+      "reason": "对 $y^2$ 求导应为 2yy'"
+    },
+    {
+      "mistake": "参数二阶导直接 $\\psi''/\\varphi''$",
+      "reason": "公式错误"
+    }
+  ]
+}

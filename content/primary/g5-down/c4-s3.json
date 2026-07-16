@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-down-c4-s3",
+  "title": "分数的基本性质",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c4-s3",
+  "relatedTopics": [
+    "primary-g5-down-c4-s2",
+    "primary-g5-down-c4-s4",
+    "primary-g5-down-c4-s1"
+  ],
+  "difficulty": 2,
+  "summary": "掌握分数基本性质：分子分母同乘或同除以相同数（0除外），分数大小不变。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "基本性质",
+      "definition": "分数的分子和分母同时乘或除以相同的数（0除外），分数的大小不变。这是通分、约分的依据。$\\frac{2}{3}=\\frac{4}{6}=\\frac{6}{9}$。",
+      "intuition": "扩分缩分不改变大小。",
+      "example": "$\\frac{1}{2}=\\frac{5}{10}$。",
+      "formula": "$\\frac{a}{b}=\\frac{ac}{bc}=\\frac{a\\div c}{b\\div c}$"
+    },
+    {
+      "name": "应用",
+      "definition": "通分：把异分母分数化为同分母；约分：把分数化为最简形式。都利用基本性质同时改变分子分母。通分变大分母，约分变小。$\\frac{4}{6}$约分$\\frac{2}{3}$。",
+      "intuition": "通分变大分母，约分变小。",
+      "example": "$\\frac{4}{6}$约分$\\frac{2}{3}$。"
+    }
+  ],
+  "keyPoints": [
+    "理解分数基本性质",
+    "会通分和约分",
+    "0不能作除数",
+    "最简分数分子分母互质"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$\\frac{3}{5}=\\frac{?}{20}$",
+      "approach": "5×$4=20$，3×4。",
+      "solution": "12。"
+    },
+    {
+      "question": "约分$\\frac{12}{18}$。",
+      "approach": "分子分母同除6。",
+      "solution": "$\\frac{2}{3}$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只乘分子",
+      "reason": "必须同时乘分母。"
+    },
+    {
+      "mistake": "除以0",
+      "reason": "不能除以0。"
+    }
+  ]
+}

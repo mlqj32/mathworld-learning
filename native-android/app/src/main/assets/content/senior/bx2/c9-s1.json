@@ -1,0 +1,60 @@
+{
+  "id": "senior-bx2-c9-s1",
+  "title": "9.1 随机抽样",
+  "level": "topic",
+  "parentSection": "senior-bx2-c9-s1",
+  "relatedTopics": [
+    "senior-bx2-c9-s2",
+    "senior-bx2-c9-s3"
+  ],
+  "difficulty": 4,
+  "summary": "理解简单随机抽样、分层随机抽样与系统抽样的适用场景与实施方法，认识抽样误差。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "简单随机抽样",
+      "definition": "总体中每个个体被抽到的概率相等；常用抽签法、随机数法。",
+      "intuition": "完全公平抽签，适合总体个数不多。",
+      "example": "从 50 人中随机抽 5 人。"
+    },
+    {
+      "name": "分层与系统抽样",
+      "definition": "分层：按差异明显的层分别抽样再合并；系统：按固定间隔 $k=N/n$ 抽取。",
+      "intuition": "分层保证各层比例；系统适合有序总体。",
+      "formula": "$k=\\dfrac{N}{n}$",
+      "example": "调查学生身高按年级分层。"
+    }
+  ],
+  "keyPoints": [
+    "抽样方法选择看总体特点",
+    "分层抽样各层样本量与层大小成比例",
+    "系统抽样起点随机确定"
+  ],
+  "formulas": [
+    "$k=\\dfrac{N}{n}$",
+    "$n_i=N_i\\cdot\\dfrac{n}{N}$",
+    "$P(\\text{被抽到})=\\dfrac{n}{N}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "总体 1200，抽 120，用系统抽样求间隔 k。",
+      "approach": "$k=N/n$。",
+      "solution": "$k=10$。"
+    },
+    {
+      "question": "何时用分层抽样？",
+      "approach": "看总体构成。",
+      "solution": "各层差异明显且需保证代表性时。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "系统抽样间隔计算错误",
+      "reason": "$k=N/n$ 需为整数，有时需调整。"
+    },
+    {
+      "mistake": "简单随机抽样用于明显分层的总体",
+      "reason": "分层差异大时应分层抽样。"
+    }
+  ]
+}

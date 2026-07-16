@@ -1,0 +1,57 @@
+{
+  "id": "primary-g5-up-c2-s1",
+  "title": "位置",
+  "level": "topic",
+  "parentSection": "primary-g5-up-c2-s1",
+  "relatedTopics": [
+    "primary-g5-up-c1-s1",
+    "primary-g5-up-c1-s2",
+    "primary-g5-up-c1-s3"
+  ],
+  "difficulty": 2,
+  "summary": "认识上下、前后、左右等相对位置，建立空间方位感。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "相对位置",
+      "definition": "上下、前后、左右描述物体间的相对位置，参照物不同描述可能不同。面对方向时，左手指左、右手指右，前方是面对的方向。",
+      "intuition": "位置词必须相对于参照物。",
+      "example": "小明在小红前面，小红在小明后面。",
+      "counterexample": "不指明参照物就说\"在前面\"。"
+    },
+    {
+      "name": "行列与坐标初步",
+      "definition": "在网格中可用第几行、第几列确定位置。行通常从下往上或从上往下数，列从左往右，需统一规则。行列像棋盘定位。第3行第2列的棋子。",
+      "intuition": "行列像棋盘定位。",
+      "example": "第3行第2列的棋子。"
+    }
+  ],
+  "keyPoints": [
+    "会用上下前后左右描述",
+    "理解相对性",
+    "能在网格中找位置",
+    "统一行列计数规则"
+  ],
+  "typicalProblems": [
+    {
+      "question": "书在桌子的上面，桌子在书的？",
+      "approach": "位置相对。",
+      "solution": "下面。"
+    },
+    {
+      "question": "从左数第2个是什么？",
+      "approach": "确定左和起点。",
+      "solution": "需看图确定。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "左右与面向有关",
+      "reason": "面向南时左是东。"
+    },
+    {
+      "mistake": "行列顺序颠倒",
+      "reason": "先约定行还是列。"
+    }
+  ]
+}

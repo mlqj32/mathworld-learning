@@ -1,0 +1,57 @@
+{
+  "id": "uni-la-c4-s2",
+  "title": "§2 向量组的线性相关性（极难）",
+  "level": "topic",
+  "parentSection": "uni-la-c4-s2",
+  "relatedTopics": [
+    "uni-la-c4-s1",
+    "uni-la-c4-s3",
+    "uni-la-c4-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握线性相关、线性无关的定义与判定（秩、行列式）。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "线性相关",
+      "definition": "存在不全为零的 $k_1,\\ldots,k_m$使$k_1\\mathbf\\alpha_1+\\cdots+k_m\\mathbf\\alpha_m=\\mathbf 0$。",
+      "intuition": "至少一个向量是其余的组合。",
+      "example": "含零向量的组必相关。",
+      "counterexample": "单个非零向量无关。"
+    },
+    {
+      "name": "判定",
+      "definition": "m 个 n 维向量（$m\\leq n$）组成矩阵 A，列相关$\\Leftrightarrow R(A)<m$；$m=n$时相关$\\Leftrightarrow |A|=0$。",
+      "intuition": "秩与行列式判定。",
+      "example": "三维中两向量相关 $\\Leftrightarrow$共线。",
+      "counterexample": "部分相关则整体相关；整体无关则部分无关。"
+    }
+  ],
+  "keyPoints": [
+    "无关组延长后仍无关（在未增加依赖时）",
+    "相关组缩短后可能无关",
+    "几何：共线、共面"
+  ],
+  "typicalProblems": [
+    {
+      "question": "判断 $\\mathbf\\alpha_1=(1,2,3), \\\\ \\mathbf\\alpha_2=(2,4,6), \\\\ \\mathbf\\alpha_3=(1,0,1)$是否相关。",
+      "approach": "$\\mathbf\\alpha_2=2\\mathbf\\alpha_1$。",
+      "solution": "相关。"
+    },
+    {
+      "question": "证明 n+1 个 n 维向量必线性相关。",
+      "approach": "秩不超过 n。",
+      "solution": "组秩 $\\leq n$小于向量个数。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "两向量成比例仍判无关",
+      "reason": "成比例则相关"
+    },
+    {
+      "mistake": "部分无关推整体无关",
+      "reason": "需全部检验"
+    }
+  ]
+}

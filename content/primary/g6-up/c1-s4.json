@@ -1,0 +1,57 @@
+{
+  "id": "primary-g6-up-c1-s4",
+  "title": "分数乘法的应用",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c1-s4",
+  "relatedTopics": [
+    "primary-g6-up-c1-s3",
+    "primary-g6-up-c1-s5",
+    "primary-g6-up-c1-s2"
+  ],
+  "difficulty": 2,
+  "summary": "用分数乘法解决实际问题：求一个数的几分之几是多少。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "基本数量关系",
+      "definition": "求一个数的几分之几用乘法：单位\"1\"×分率=对应量。如120页的$\\frac{2}{5}$是120×$\\frac{2}{5}=48$页。",
+      "intuition": "几分之几就是乘那个分数。",
+      "example": "80kg的$\\frac{3}{4}$是60kg。",
+      "formula": "$\\text{对应量}=\\text{单位\"1\"}\\times\\text{分率}$"
+    },
+    {
+      "name": "连续求几分之几",
+      "definition": "先求第一次的单位\"1\"的几分之几，再以结果为新的单位\"1\"继续乘。如用去$\\frac{1}{3}$后再用去余下的$\\frac{1}{2}$。",
+      "intuition": "每一步都要找准单位\"1\"。",
+      "example": "100元先花$\\frac{1}{5}$剩80，再花$\\frac{1}{4}$花20元。"
+    }
+  ],
+  "keyPoints": [
+    "找准单位\"1\"",
+    "列乘法算式",
+    "连续问题分步算",
+    "结果带单位"
+  ],
+  "typicalProblems": [
+    {
+      "question": "360人的$\\frac{1}{6}$有多少人？",
+      "approach": "360×$\\frac{1}{6}$。",
+      "solution": "60人。"
+    },
+    {
+      "question": "18m增加$\\frac{1}{3}$是多少？",
+      "approach": "18×$(1+\\frac{1}{3})$。",
+      "solution": "24m。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "单位\"1\"找错",
+      "reason": "\"占总数的\"总量是单位1。"
+    },
+    {
+      "mistake": "增加用减法",
+      "reason": "增加$\\frac{1}{3}$用×$\\frac{4}{3}$。"
+    }
+  ]
+}

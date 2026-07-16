@@ -1,0 +1,61 @@
+{
+  "id": "primary-g3-down-c5-s1",
+  "title": "面积和面积单位",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c5-s1",
+  "relatedTopics": [
+    "primary-g3-down-c5-s2",
+    "primary-g3-down-c5-s3",
+    "primary-g3-down-c5-s4"
+  ],
+  "difficulty": 2,
+  "summary": "认识面积：物体表面或平面图形的大小叫面积，比较面积要用统一单位，不能只看边长。",
+  "readingTimeMinutes": 9,
+  "concepts": [
+    {
+      "name": "面积的含义",
+      "definition": "物体表面或封闭平面图形的大小就是面积。",
+      "intuition": "给桌面铺桌布，桌布要盖住桌面的大小就是面积。",
+      "example": "长方形黑板面比橡皮面大，黑板面积更大。",
+      "counterexample": "周长长不等于面积大，不能只看边长判断。"
+    },
+    {
+      "name": "面积单位",
+      "definition": "平方厘米（cm²）、平方分米（dm²）、平方米（m²）是常用面积单位。",
+      "intuition": "边长1厘米的正方形面积是1平方厘米。",
+      "formula": "$1\\text{dm}^2=100\\text{cm}^2$",
+      "example": "指甲盖约1cm²，课桌面约1m²。"
+    }
+  ],
+  "keyPoints": [
+    "面积表示面的大小",
+    "比较面积要用统一单位",
+    "面积单位带“平方”"
+  ],
+  "formulas": [
+    "$1\\text{dm}^2=100\\text{cm}^2$",
+    "$1\\text{m}^2=100\\text{dm}^2$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用7个1cm²的正方形拼图形，面积是多少？",
+      "approach": "面积与个数有关。",
+      "solution": "7cm²。"
+    },
+    {
+      "question": "周长16cm的正方形和长方形，面积一定相等吗？",
+      "approach": "周长相等面积不一定相等。",
+      "solution": "不一定，举例说明。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "周长和面积混淆",
+      "reason": "周长是一周长度，面积是面的大小。"
+    },
+    {
+      "mistake": "面积单位写错",
+      "reason": "面积用平方单位，长度用厘米、米。"
+    }
+  ]
+}

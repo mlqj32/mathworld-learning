@@ -1,0 +1,909 @@
+{
+  "total": 599,
+  "withIssues": 42,
+  "byType": {
+    "broken_latex": 7,
+    "bare_latex": 114
+  },
+  "items": [
+    {
+      "id": "senior-bx1-c5-s4",
+      "title": "5.4 三角函数的图象与性质",
+      "path": "senior/bx1/c5-s4.json",
+      "issues": [
+        {
+          "type": "broken_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $y=\\cos x$在 [0,\\pi] 上的单调减区间。"
+        },
+        {
+          "type": "broken_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "[0,\\pi] 上单调递减。"
+        }
+      ]
+    },
+    {
+      "id": "senior-bx2-c7-s1",
+      "title": "7.1 复数的概念",
+      "path": "senior/bx2/c7-s1.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "判断 $z=\\sqrt{2}\\,i $的类型。"
+        }
+      ]
+    },
+    {
+      "id": "senior-bx2-c7-s3",
+      "title": "7.3 复数的三角表示",
+      "path": "senior/bx2/c7-s3.json",
+      "issues": [
+        {
+          "type": "broken_latex",
+          "field": "concepts.*.definition",
+          "sample": "$z=r(\\cos\\theta+i\\sin\\theta)$，$r=|z|=\\sqrt{a^2+b^2}$，$\\theta$为辐角；$r_1(\\cos\\theta_1+i\\sin\\theta_1)\\cd"
+        },
+        {
+          "type": "broken_latex",
+          "field": "concepts.*.definition",
+          "sample": "[r(\\cos\\theta+i\\sin\\theta)]^$n=r^n(\\cos n\\theta+i\\sin n\\theta)$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "将 $1+\\sqrt{3}\\,i $化为三角形式。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$(\\sqrt{2}\\,\\operatorname{cis}\\dfrac\\pi4)^4=4\\operatorname{cis}\\pi=-4$。"
+        }
+      ]
+    },
+    {
+      "id": "senior-xx1-c2-s1",
+      "title": "2.1 直线的倾斜角与斜率",
+      "path": "senior/xx1/c2-s1.json",
+      "issues": [
+        {
+          "type": "broken_latex",
+          "field": "commonMistakes.*.mistake",
+          "sample": "倾斜角取 [0,180^\\circ] 含 $180^\\circ$"
+        }
+      ]
+    },
+    {
+      "id": "senior-xx3-c7-s3",
+      "title": "7.3 离散型随机变量的数字特征",
+      "path": "senior/xx3/c7-s3.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "summary",
+          "sample": "掌握期望 $E(X)=\\sum x_ip_i$与方差 $D(X)=E(X^2)-[E(X)]^2$ 的计算及性质，理解其统计意义。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$D(X)=E[(X-E(X))^2]=E(X^2)-[E(X)]^2$；$\\sigma(X)=\\sqrt{D(X)}$为标准差。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c1-s10",
+      "title": "第十节 闭区间上连续函数的性质",
+      "path": "university/calculus/c1-s10.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "若 $f\\in C$[a,b] 且 $f(a)f(b)<0$，则 $\\exists\\,c\\in(a,b)$使 $f(c)=0$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "设 $f\\in C$[0,1]，$f(0)=f(1)$，证 $\\exists\\,c\\in[0,1/2]$ 使 $f(c)=f(c+1/2)$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c1-s6",
+      "title": "第六节 极限存在准则 两个重要极限（困难）",
+      "path": "university/calculus/c1-s6.json",
+      "issues": [
+        {
+          "type": "broken_latex",
+          "field": "typicalProblems.*.approach",
+          "sample": "化为 [(1+\\frac2n)^n]^$3\\to e^3$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c10-s1",
+      "title": "第一节 二重积分的概念与性质",
+      "path": "university/calculus/c10-s1.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\iint_D f(x,y)\\,d\\sigma=\\lim\\sum f(\\xi_i,\\eta_i)\\Delta\\sigma_i$；若 $f\\geq 0$表示曲顶柱体体积。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "X 型：$a\\leq x\\leq b, \\\\ \\varphi_1(x)\\leq y\\leq\\varphi_2(x)$，$\\iint_D f\\,d\\sigma=\\int_a^b dx\\int_{\\var"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$\\iint_D 1\\,d\\sigma$为区域面积。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\iint_D xy\\,d\\sigma$，D 为 $0\\leq x\\leq 1, \\\\ 0\\leq y\\leq x$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.approach",
+          "sample": "$\\iint_D 1\\,d\\sigma$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$\\int_0^1 x\\,dx\\int_0^x y\\,dy=\\int_0^1\\frac{x^3}{2}dx=\\frac18$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c10-s2",
+      "title": "第二节 二重积分的计算法",
+      "path": "university/calculus/c10-s2.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "summary",
+          "sample": "掌握二重积分极坐标变换 $x=r\\cos\\theta, \\\\ y=r\\sin\\theta, \\\\ d\\sigma=r\\,dr\\,d\\theta$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\iint_D f(x,y)\\,dxdy=\\iint_{D'} f(r\\cos\\theta,r\\sin\\theta)\\,r\\,dr\\,d\\theta$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\iint_D \\sqrt{x^2+y^2}\\,d\\sigma$，D:$x^2+y^2\\leq 1$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.approach",
+          "sample": "极坐标 $r\\cdot r\\,dr\\,d\\theta$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$\\int_0^{2\\pi}d\\theta\\int_0^\\infty e^{-r^2}r\\,dr=\\pi$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c10-s3",
+      "title": "第三节 三重积分（困难）",
+      "path": "university/calculus/c10-s3.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\iiint_\\Omega f\\,dv$；体积 $V=\\iiint_\\Omega dv$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$x=\\rho\\sin\\varphi\\cos\\theta, \\\\ y=\\rho\\sin\\varphi\\sin\\theta, \\\\ z=\\rho\\cos\\varphi$，$dv=\\rho^2\\sin\\v"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.counterexample",
+          "sample": "柱坐标 $x=r\\cos\\theta,y=r\\sin\\theta,z=z$，$dv=r\\,dr\\,d\\theta\\,dz$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\iiint_\\Omega z\\,dv$，$\\Omega$为 $x^2+y^2+z^2\\leq 1,z\\geq 0$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$\\int_0^{2\\pi}d\\theta\\int_0^\\pi\\sin\\varphi\\,d\\varphi\\int_0^R\\rho^2 d\\rho=\\frac{4\\pi R^3}{3}$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c10-s4",
+      "title": "第四节 重积分的应用",
+      "path": "university/calculus/c10-s4.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "平面薄片：$\\bar x=\\frac1M\\iint_D x\\rho\\,d\\sigma$，$\\bar y$类似，$M=\\iint_D\\rho\\,d\\sigma$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$I_z=\\iiint_\\Omega (x^2+y^2)\\rho\\,dv $绕 z 轴。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "keyPoints.*",
+          "sample": "质量 $M=\\iiint\\rho\\,dv$"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c10-s5",
+      "title": "第五节 含参变量的积分",
+      "path": "university/calculus/c10-s5.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$F(x)=\\int_a^b f(x,t)\\,dt$ 或 $F(x)=\\int_{\\alpha(x)}^{\\beta(x)}f(x,t)\\,dt$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$F(x)=\\int_0^1 xt\\,dt=x/2$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\frac d{dx}\\int_0^x\\sin(xt)\\,dt$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c11-s1",
+      "title": "第一节 对弧长的曲线积分",
+      "path": "university/calculus/c11-s1.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\int_L f(x,y)\\,ds=\\int_\\alpha^\\beta f(x(t),y(t))\\sqrt{x'^2+y'^2}\\,dt$；$ds=\\sqrt{dx^2+dy^2}$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\int_L f\\,ds=\\int f(x,y,z)\\sqrt{x'^2+y'^2+z'^2}\\,dt$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "求曲线质量 $M=\\int_L\\rho\\,ds$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$\\sqrt{2}\\int_0^1 2t\\,dt=\\sqrt{2}$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c11-s2",
+      "title": "第二节 对坐标的曲线积分（困难）",
+      "path": "university/calculus/c11-s2.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\int_L P\\,dx+Q\\,dy=\\int_\\alpha^\\beta$[Px'+Qy']dt；与方向有关，$\\int_{L^-}=-\\int_L$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$\\int_L y\\,dx+x\\,dy $沿单位圆。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "验证 $\\int_L y\\,dx+x\\,dy $沿 $(0,0)\\to(1,0)\\to(1,1)\\to(0,0)$闭路。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c11-s4",
+      "title": "第四节 对面积的曲面积分",
+      "path": "university/calculus/c11-s4.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\iint_\\Sigma f(x,y,z)\\,dS$；$dS=\\sqrt{1+z_x^2+z_y^2}\\,dxdy$（$z=z(x,y)$）。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.counterexample",
+          "sample": "参数曲面 $dS=|\\vec r_u\\times\\vec r_v|\\,dudv$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\iint_\\Sigma z\\,dS$，$\\Sigma:z=x^2+y^2$被 $z=1$ 截部分。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c11-s5",
+      "title": "第五节 对坐标的曲面积分（困难）",
+      "path": "university/calculus/c11-s5.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\iint_\\Sigma P\\,dydz+Q\\,dzdx+R\\,dxdy$；表示通量 $\\iint\\vec F\\cdot\\vec n\\,dS$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "若 $z=z(x,y)$，$\\iint_\\Sigma R\\,dxdy=\\pm\\iint_D R(x,y,z(x,y))\\,dxdy$（上侧取+）。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "平面 $z=0$ 上侧 $\\iint R\\,dxdy$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\iint_\\Sigma z\\,dxdy$，$\\Sigma$为 $z=x+y$ 在 $x^2+y^2\\leq 1$上侧。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\iint_\\Sigma x\\,dydz$，$\\Sigma$为 $x=1$ 前侧 $0\\leq y,z\\leq 1$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$\\int_0^1\\int_0^1 1\\,dzdy=1$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c11-s6",
+      "title": "第六节 高斯公式 通量与散度（极难）",
+      "path": "university/calculus/c11-s6.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "闭曲面 $\\Sigma$取外侧，$\\Omega$为所围区域，P,Q,R 在 $\\Omega$上连续可偏导，则 $\\oiint_\\Sigma\\vec F\\cdot\\vec n\\,dS=\\iiint_\\O"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\text{div}\\,\\vec F=P_x+Q_y+R_z$；物理意义：源汇强度。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "求 $\\oiint x\\,dydz+y\\,dzdx+z\\,dxdy $球面。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "不可压缩流 $\\text{div}\\,\\vec v=0$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "用高斯公式求 $\\oiint_\\Sigma x^2\\,dydz+y^2\\,dzdx+z^2\\,dxdy$，$\\Sigma$为球 R 外侧面。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c11-s7",
+      "title": "第七节 斯托克斯公式 环流量与旋度（极难）",
+      "path": "university/calculus/c11-s7.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\oint_L\\vec F\\cdot d\\vec r=\\iint_\\Sigma(\\nabla\\times\\vec F)\\cdot\\vec n\\,dS$；L 为 $\\Sigma$正向边界。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "用斯托克斯验证 $\\oint_L y\\,dx+z\\,dy+x\\,dz$，L 为 $x^2+y^2=1$ 逆时针（$z=0$）。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c12-s7",
+      "title": "第七节 傅里叶级数（困难）",
+      "path": "university/calculus/c12-s7.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "f 以 $2\\pi$为周期：$a_n=\\frac1\\pi\\int_{-\\pi}^\\pi f(x)\\cos nx\\,dx$，$b_n=\\frac1\\pi\\int_{-\\pi}^\\pi f(x)\\sin "
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.approach",
+          "sample": "奇函数，$b_n=\\frac2\\pi\\int_0^\\pi x\\sin nx\\,dx$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c2-s5",
+      "title": "第五节 函数的微分",
+      "path": "university/calculus/c2-s5.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$d(x^2)=2x\\,dx$；$d(\\sin x)=\\cos x\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$d(\\sin u)=\\cos u\\,du $对 $u=x^2$ 仍成立。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "验证 $d(uv)=v\\,du+u\\,dv$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$d(uv)=(uv)'dx=u'v\\,dx+uv'dx=v\\,du+u\\,dv$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c3-s1",
+      "title": "第一节 微分中值定理（困难）",
+      "path": "university/calculus/c3-s1.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "若 $f\\in C$[a,b]、(a,b) 内可导且 $f(a)=f(b)$，则 $\\exists\\,\\xi\\in(a,b)$使 $f'(\\xi)=0$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "若 $f\\in C$[a,b]、(a,b) 内可导，则 $\\exists\\,\\xi\\in(a,b)$使 $\\displaystyle f'(\\xi)=\\frac{f(b)-f(a)}{b-a}$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "设 $f(0)=0, \\\\ f(1)=1$，$f'\\geq 1$，证 $\\exists\\,x\\in(0,1)$使 $f(x)=x$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$\\exists\\,\\xi$使 $g'(\\xi)=0$即 $f'(\\xi)=1$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c4-s1",
+      "title": "第一节 不定积分的概念与性质",
+      "path": "university/calculus/c4-s1.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "若 $F'(x)=f(x)$，则 F 为 f 的原函数；全体原函数 F(x)+C 记为 $\\int f(x)\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\int x^n dx=\\frac{x^{n+1}}{n+1}+C$（$n\\neq -1$）；$\\int\\frac{dx}{x}=\\ln|x|+C$；$\\int e^x dx=e^x+C$；$\\in"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$\\int 2x\\,dx=x^2+C$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$\\int\\cos x\\,dx=\\sin x+C$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int(3x^2-2/x+\\cos x)\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int\\frac{1+x^2}{x}\\,dx$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c4-s2",
+      "title": "第二节 换元积分法（困难）",
+      "path": "university/calculus/c4-s2.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\int f(\\varphi(x))\\varphi'(x)\\,dx=\\int f(u)\\,du$（$u=\\varphi(x)$）。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "设 $x=\\varphi(t)$可导且 $\\varphi'\\neq 0$，$\\int f(x)dx=\\int f(\\varphi(t))\\varphi'(t)\\,dt$，积分后回代 t。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int x\\sqrt{1-x^2}\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.approach",
+          "sample": "令 $u=1-x^2$，$du=-2x\\,dx$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c4-s3",
+      "title": "第三节 分部积分法",
+      "path": "university/calculus/c4-s3.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "summary",
+          "sample": "熟练运用分部积分公式 $\\int u\\,dv=uv-\\int v\\,du$，掌握 u 的选取次序 LIATE。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\int u\\,dv=uv-\\int v\\,du$；等价 $\\int u(x)v'(x)dx=u(x)v(x)-\\int v(x)u'(x)dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$\\int x\\ln x\\,dx $取 $u=\\ln x$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "keyPoints.*",
+          "sample": "$\\int e^x\\sin x\\,dx $需两次分部得递推"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int x^2 e^x\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int\\arctan x\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "commonMistakes.*.mistake",
+          "sample": "分部时 v 取错导致 $\\int v\\,du $更复杂"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c4-s4",
+      "title": "第四节 有理函数的积分（困难）",
+      "path": "university/calculus/c4-s4.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int\\frac{2x+3}{x^2-x-2}\\,dx$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c4-s5",
+      "title": "第五节 积分表的使用",
+      "path": "university/calculus/c4-s5.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "查得 $\\int\\tan x\\,dx=-\\ln|\\cos x|+C$，验证 $(-\\ln|\\cos x|)'=\\tan x$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int\\sin^2 x\\,dx$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c5-s1",
+      "title": "第一节 定积分的概念",
+      "path": "university/calculus/c5-s1.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$\\int_0^1 x\\,dx=\\frac12$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "用定义求 $\\int_0^1 x\\,dx（$等距分割）。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$\\int_0^1 x\\,dx=\\frac12$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c5-s2",
+      "title": "第二节 微积分基本公式",
+      "path": "university/calculus/c5-s2.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$\\int_0^\\pi\\sin x\\,dx=-\\cos x|_0^\\pi=2$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\frac d{dx}\\int_x^{x^2}\\ln t\\,dt$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int_0^2|x-1|\\,dx$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c5-s3",
+      "title": "第三节 定积分的换元法和分部积分法",
+      "path": "university/calculus/c5-s3.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$\\int_a^b u\\,dv=[uv]_a^b-\\int_a^b v\\,du$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$\\int_0^1 x e^x dx=[x e^x]_0^1-\\int_0^1 e^x dx=e-1-(e-1)=0$？ 重算：$e-1-(e-1)=0$ 错，应为 $e-(e-1)=1$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int_0^{\\pi/2}\\sin^2 x\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $\\int_0^1\\arcsin x\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "commonMistakes.*.reason",
+          "sample": "注意 $[uv]_a^b=u(b)v(b)-u(a)v(a)$"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c5-s4",
+      "title": "第四节 反常积分（困难）",
+      "path": "university/calculus/c5-s4.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$[-e^{-x}]_0^{+\\infty}=1$，收敛。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$[-1/x]_\\varepsilon^1\\to+\\infty$，发散。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c6-s1",
+      "title": "第一节 定积分在几何学上的应用",
+      "path": "university/calculus/c6-s1.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "绕 x 轴：$V=\\pi\\int_a^b y^2 dx$（盘法）；绕 y 轴：$V=2\\pi\\int_a^b xy\\,dx（$柱壳法）。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.approach",
+          "sample": "盘法 $V=\\pi\\int_0^4 x\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "commonMistakes.*.mistake",
+          "sample": "柱壳法 $2\\pi x y\\,dx $与盘法混用"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c6-s2",
+      "title": "第二节 定积分在物理学上的应用",
+      "path": "university/calculus/c6-s2.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "竖直平板 submerged，深度 h 处压强 $p=\\rho gh$，压力 $P=\\int_a^b \\rho g h(y)\\,w(y)dy（w $为宽度）。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "将弹簧从自然长拉长 0.1\\,$\\text{m}$，$k=200\\,\\text{N/m}$，求做功。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.approach",
+          "sample": "$W=\\int_0^{0.1}kx\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$W=\\frac12\\cdot 200\\cdot 0.01=1\\,\\text{J}$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c7-s2",
+      "title": "第二节 可分离变量的微分方程",
+      "path": "university/calculus/c7-s2.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$y'=xy$ 化为 $\\frac{dy}{y}=x\\,dx$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.approach",
+          "sample": "分离 $\\frac{dy}{y}=\\sin x\\,dx$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c7-s3",
+      "title": "第三节 齐次方程",
+      "path": "university/calculus/c7-s3.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "求 $(x^2+y^2)dx-2xy\\,dy=0$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-up-c7-s8",
+      "title": "第八节 常系数非齐次线性微分方程（困难）",
+      "path": "university/calculus/c7-s8.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "keyPoints.*",
+          "sample": "常数变易：$y_p=\\sum y_i\\int\\frac{W_i}{W}f\\,dx$"
+        }
+      ]
+    },
+    {
+      "id": "uni-calc-down-c9-s3",
+      "title": "第三节 全微分",
+      "path": "university/calculus/c9-s3.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.example",
+          "sample": "$d(x^2+y^2)=2x\\,dx+2y\\,dy$。"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$dz=e^{xy}(y\\,dx+x\\,dy)$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-la-c6-s4",
+      "title": "§4 线性变换",
+      "path": "university/linear-algebra/c6-s4.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "像 $\\text{Im}\\,T=\\{T(\\mathbf\\alpha)\\}$；核 $\\text{Ker}\\,T=\\{\\mathbf\\alpha:T(\\mathbf\\alpha)=\\mathbf 0\\}$"
+        },
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "证明 $\\text{Ker}\\,T $是子空间。"
+        }
+      ]
+    },
+    {
+      "id": "uni-prob-c1-s2",
+      "title": "§2 样本空间、随机事件",
+      "path": "university/probability/c1-s2.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.question",
+          "sample": "证明 $A=B\\Leftrightarrow AB=\\overline A\\,\\overline B$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-prob-c4-s2",
+      "title": "§2 方差",
+      "path": "university/probability/c4-s2.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "$D(X)=E[(X-E(X))^2]=E(X^2)-[E(X)]^2$；$\\sigma(X)=\\sqrt{D(X)}$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-prob-c4-s4",
+      "title": "§4 矩、协方差矩阵",
+      "path": "university/probability/c4-s4.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "concepts.*.definition",
+          "sample": "原点矩 $\\nu_k=E(X^k)$；中心矩 $\\mu_k=E[(X-E(X))^k]$；$\\mu_2=D(X)$。"
+        }
+      ]
+    },
+    {
+      "id": "uni-prob-c7-s3",
+      "title": "§3 区间估计",
+      "path": "university/probability/c7-s3.json",
+      "issues": [
+        {
+          "type": "broken_latex",
+          "field": "concepts.*.definition",
+          "sample": "随机区间 [\\hat\\theta_L,\\hat\\theta_U] 满足 $P(\\hat\\theta_L<\\theta<\\hat\\theta_U)=1-\\alpha$；$1-\\alpha$为置信水平。"
+        }
+      ]
+    },
+    {
+      "id": "uni-prob-c9-s4",
+      "title": "§4 多元线性回归",
+      "path": "university/probability/c9-s4.json",
+      "issues": [
+        {
+          "type": "bare_latex",
+          "field": "typicalProblems.*.solution",
+          "sample": "$\\mathbf X=[\\mathbf 1,\\mathbf x_1,\\mathbf x_2]$。"
+        }
+      ]
+    }
+  ]
+}

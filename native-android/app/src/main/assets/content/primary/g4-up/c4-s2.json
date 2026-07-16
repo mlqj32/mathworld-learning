@@ -1,0 +1,55 @@
+{
+  "id": "primary-g4-up-c4-s2",
+  "title": "笔算乘法",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c4-s2",
+  "relatedTopics": [
+    "primary-g4-up-c4-s1",
+    "primary-g4-up-c4-s3"
+  ],
+  "difficulty": 2,
+  "summary": "掌握多位数乘法的竖式计算方法。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "竖式乘法",
+      "definition": "用第二个因数的个位、十位…依次乘第一个因数，部分积末位与乘数位对齐，再相加。分别乘再相加。23×$12=276$。",
+      "intuition": "分别乘再相加。",
+      "example": "23×$12=276$。"
+    },
+    {
+      "name": "注意对齐",
+      "definition": "部分积末位与相应乘数位对齐。十位乘的积向左移一位。十位乘的结果往左移。145×12：145×2+145×10。",
+      "intuition": "十位乘的结果往左移。",
+      "example": "145×12：145×2+145×10。"
+    }
+  ],
+  "keyPoints": [
+    "竖式正确列式",
+    "部分积对齐",
+    "相加得积",
+    "验算"
+  ],
+  "typicalProblems": [
+    {
+      "question": "34×21竖式？",
+      "approach": "34×1和34×2。",
+      "solution": "714。"
+    },
+    {
+      "question": "$125×4=?$",
+      "approach": "竖式或口算。",
+      "solution": "500。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "部分积对齐错",
+      "reason": "十位乘移一位。"
+    },
+    {
+      "mistake": "漏加部分积",
+      "reason": "各位都要乘。"
+    }
+  ]
+}

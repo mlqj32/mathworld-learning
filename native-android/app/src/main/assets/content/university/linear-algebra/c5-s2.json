@@ -1,0 +1,63 @@
+{
+  "id": "uni-la-c5-s2",
+  "title": "§2 方阵的特征值与特征向量（极难）",
+  "level": "topic",
+  "parentSection": "uni-la-c5-s2",
+  "relatedTopics": [
+    "uni-la-c5-s1",
+    "uni-la-c5-s3",
+    "uni-la-c5-s4"
+  ],
+  "difficulty": 5,
+  "summary": "掌握方阵特征值、特征向量的定义及求法。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "特征值与特征向量",
+      "definition": "若 $A\\mathbf x=\\lambda\\mathbf x$（$\\mathbf x\\neq\\mathbf 0$），则$\\lambda$为特征值，$\\mathbf x$为特征向量。",
+      "intuition": "变换方向不变的向量。",
+      "example": "$A=\\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}$特征值 2,3。",
+      "counterexample": "特征向量非零；特征值满足 |$A-\\lambda E|=0$。",
+      "formula": "$A\\mathbf x=\\lambda\\mathbf x$"
+    },
+    {
+      "name": "特征多项式",
+      "definition": "|$A-\\lambda E|=0$的 n 个根（重数计）为特征值。",
+      "intuition": "解特征方程。",
+      "example": "三阶矩阵特征多项式三次。",
+      "counterexample": "复特征值成对（实矩阵）。",
+      "formula": "$|A-\\lambda E|=0$"
+    }
+  ],
+  "keyPoints": [
+    "不同特征值对应特征向量无关",
+    "求特征向量：解 $(A-\\lambda E)\\mathbf x=\\mathbf 0$",
+    "迹=特征值之和，行列式=积"
+  ],
+  "formulas": [
+    "$|A-\\lambda E|=0$",
+    "$A\\mathbf x=\\lambda\\mathbf x$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $A=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$的特征值与特征向量。",
+      "approach": "特征方程 $\\lambda^2-2\\lambda-3=0$。",
+      "solution": "$\\lambda=3,-1$；对应特征向量$(1,1)^T,(1,-1)^T$。"
+    },
+    {
+      "question": "已知 $\\lambda=2$是 A 的特征值，|$A|=6$，三阶矩阵另一特征值积？",
+      "approach": "积=6，含因子2。",
+      "solution": "需完整特征方程。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "特征向量求零解",
+      "reason": "$\\mathbf x\\neq\\mathbf 0$"
+    },
+    {
+      "mistake": "特征值重数与无关特征向量个数混淆",
+      "reason": "几何重数 $\\leq$代数重数"
+    }
+  ]
+}

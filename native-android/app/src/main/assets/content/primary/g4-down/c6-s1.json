@@ -1,0 +1,55 @@
+{
+  "id": "primary-g4-down-c6-s1",
+  "title": "小数加减法",
+  "level": "topic",
+  "parentSection": "primary-g4-down-c6-s1",
+  "relatedTopics": [
+    "primary-g4-down-c6-s2",
+    "primary-g4-down-c6-s3"
+  ],
+  "difficulty": 2,
+  "summary": "掌握小数加减法：小数点对齐，按位相加减。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "对齐小数点",
+      "definition": "小数加减法要把小数点对齐，相同数位相加减。位数不够末尾补0。小数点对齐就是数位对齐。$3.45+1.2=4.65$。",
+      "intuition": "小数点对齐就是数位对齐。",
+      "example": "$3.45+1.2=4.65$。"
+    },
+    {
+      "name": "进退位",
+      "definition": "按整数加减法规则进退位，结果点小数点与数位对齐。验算可用逆运算。小数部分规则与整数相同。$5.6-2.37=3.23$。",
+      "intuition": "规则与整数相同。",
+      "example": "$5.6-2.37=3.23$。"
+    }
+  ],
+  "keyPoints": [
+    "小数点对齐",
+    "位数不够补0",
+    "正确进退位",
+    "结果点小数点"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$12.5+3.75=?$",
+      "approach": "对齐小数点。",
+      "solution": "16.25。"
+    },
+    {
+      "question": "$8-3.46=?$",
+      "approach": "8.00-3.46。",
+      "solution": "4.54。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "末位对齐非小数点",
+      "reason": "必须小数点对齐。"
+    },
+    {
+      "mistake": "整数部分忘记补0",
+      "reason": "8写成8.00。"
+    }
+  ]
+}

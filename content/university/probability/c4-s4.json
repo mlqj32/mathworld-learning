@@ -1,0 +1,61 @@
+{
+  "id": "uni-prob-c4-s4",
+  "title": "§4 矩、协方差矩阵",
+  "level": "topic",
+  "parentSection": "uni-prob-c4-s4",
+  "relatedTopics": [
+    "uni-prob-c4-s3",
+    "uni-prob-c4-s2",
+    "uni-prob-c4-s1"
+  ],
+  "difficulty": 4,
+  "summary": "了解原点矩、中心矩及协方差矩阵。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "矩",
+      "definition": "原点矩 $\\nu_k=E(X^k)$；中心矩$\\mu_k=E[(X-E(X))^k]$；$\\mu_2=D(X)$。",
+      "intuition": "分布形状描述。",
+      "example": "偏度 $\\mu_3/\\mu_2^{3/2}$。",
+      "counterexample": "高阶矩存在性。"
+    },
+    {
+      "name": "协方差矩阵",
+      "definition": "$\\mathbf\\Sigma=(\\text{Cov}(X_i,X_j))$对称半正定；多元正态完全由均值向量与协方差矩阵决定。",
+      "intuition": "多维扩展。",
+      "example": "二维正态 $\\mathbf\\Sigma$。",
+      "counterexample": "须对称半正定。"
+    }
+  ],
+  "keyPoints": [
+    "样本矩估计总体矩",
+    "协方差矩阵特征值主成分",
+    "正定协方差矩阵可 Cholesky"
+  ],
+  "formulas": [
+    "$\\mu_k=E[(X-E(X))^k]$",
+    "$\\text{Cov}(\\mathbf X)=E[(\\mathbf X-\\boldsymbol\\mu)(\\mathbf X-\\boldsymbol\\mu)^T]$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $X\\sim N(0,1)$的四阶中心矩。",
+      "approach": "正态四阶矩 3（超额峰度 0）。",
+      "solution": "$\\mu_4=3$。"
+    },
+    {
+      "question": "二维 (X,Y) 协方差矩阵 $\\begin{pmatrix}1&\\rho \\\\ \\rho&1\\end{pmatrix}$何时半正定？",
+      "approach": "特征值 $1\\pm\\rho\\geq 0$。",
+      "solution": "|$\\rho|\\leq 1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "协方差矩阵不对称",
+      "reason": "应 $\\Sigma^T=\\Sigma$"
+    },
+    {
+      "mistake": "矩存在性未说明",
+      "reason": "高阶矩可能不存在"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "senior-xx2-c5-s1",
+  "title": "5.1 导数的概念及其意义（困难）",
+  "level": "topic",
+  "parentSection": "senior-xx2-c5-s1",
+  "relatedTopics": [
+    "senior-xx2-c5-s2",
+    "senior-xx2-c5-s3"
+  ],
+  "difficulty": 4,
+  "summary": "理解平均变化率与瞬时变化率，掌握导数定义 $f'(x_0)=\\lim_{\\Delta x\\to0}\\dfrac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$及其几何意义（切线斜率）。",
+  "readingTimeMinutes": 17,
+  "concepts": [
+    {
+      "name": "导数定义",
+      "definition": "$f'(x_0)=\\lim_{\\Delta x\\to0}\\dfrac{\\Delta y}{\\Delta x}=\\lim_{\\Delta x\\to0}\\dfrac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$，表示$x_0$ 处瞬时变化率。",
+      "intuition": "平均速度取极限得瞬时速度。",
+      "formula": "$f'(x_0)=\\lim_{\\Delta x\\to0}\\dfrac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$",
+      "example": "$f(x)=x^2$在$x=1$处$f'(1)=2$。"
+    },
+    {
+      "name": "几何意义",
+      "definition": "$f'(x_0)$为曲线$y=f(x)$在$(x_0,f(x_0))$ 处切线的斜率。",
+      "intuition": "切线是局部最佳线性逼近。",
+      "formula": "$k_{\\text{切}}=f'(x_0)$"
+    }
+  ],
+  "keyPoints": [
+    "导数存在 $\\Leftrightarrow$左导数=右导数",
+    "可导必连续，连续不一定可导",
+    "切线方程 $y-f(x_0)=f'(x_0)(x-x_0)$"
+  ],
+  "formulas": [
+    "$f'(x_0)=\\lim_{\\Delta x\\to0}\\dfrac{\\Delta y}{\\Delta x}$",
+    "$k=f'(x_0)$",
+    "$f'(x_0)=\\lim_{h\\to0}\\dfrac{f(x_0+h)-f(x_0)}{h}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "用定义求 $f(x)=x^2$在$x=2$ 的导数。",
+      "approach": "差商极限。",
+      "solution": "$\\lim_{h\\to0}\\dfrac{(2+h)^2-4}{h}=\\lim_{h\\to0}(4+h)=4$。"
+    },
+    {
+      "question": "$f(x)=|x|$在$x=0$ 是否可导？",
+      "approach": "左右导数。",
+      "solution": "左导 -1，右导 1，不可导。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "把导数当作 $\\dfrac{f(x)}{x}$",
+      "reason": "导数是差商极限。"
+    },
+    {
+      "mistake": "连续就断言可导",
+      "reason": "如 |x| 在 0 处连续不可导。"
+    }
+  ]
+}

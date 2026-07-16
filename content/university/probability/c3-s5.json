@@ -1,0 +1,62 @@
+{
+  "id": "uni-prob-c3-s5",
+  "title": "§5 两个随机变量的函数的分布（极难）",
+  "level": "topic",
+  "parentSection": "uni-prob-c3-s5",
+  "relatedTopics": [
+    "uni-prob-c3-s4",
+    "uni-prob-c3-s3",
+    "uni-prob-c3-s2"
+  ],
+  "difficulty": 4,
+  "summary": "掌握两个随机变量函数的分布：$Z=X+Y$、$M=\\max(X,Y)$等。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "$Z=X+Y$ 密度",
+      "definition": "独立时 $f_Z(z)=\\int f_X(x)f_Y(z-x)dx$（卷积）。",
+      "intuition": "和的分布。",
+      "example": "正态独立和仍正态。",
+      "counterexample": "需独立（或特定结构）。",
+      "formula": "$f_{X+Y}=f_X*f_Y$"
+    },
+    {
+      "name": "极值分布",
+      "definition": "$M=\\max(X,Y)$：$F_M(z)=F_X(z)F_Y(z)$（独立）；$N=\\min$：$F_N=1-(1-F_X)(1-F_Y)$。",
+      "intuition": "独立极值公式。",
+      "example": "系统可靠性。",
+      "counterexample": "非独立需一般公式。"
+    }
+  ],
+  "keyPoints": [
+    "分布函数法通用",
+    "卷积用于独立和",
+    "$Z=X/Y$ 用 Jacobian"
+  ],
+  "formulas": [
+    "$f_{X+Y}=f_X*f_Y$",
+    "$F_{\\max}=F_X F_Y$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$X,Y i.i.d. Exp(\\lambda)$，求$Z=X+Y$ 密度。",
+      "approach": "卷积。",
+      "solution": "$f_Z=\\lambda^2 z e^{-\\lambda z}$（$z>0$，Gamma(2,$\\lambda)$）。"
+    },
+    {
+      "question": "独立 $U(0,1)$，求$M=\\max(X,Y)$密度。",
+      "approach": "$F_M=z^2$，求导。",
+      "solution": "$f_M=2z$（$0<z<1$）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "卷积用于非独立",
+      "reason": "需独立"
+    },
+    {
+      "mistake": "极值公式用错 $min/max$",
+      "reason": "max 用乘积 F"
+    }
+  ]
+}

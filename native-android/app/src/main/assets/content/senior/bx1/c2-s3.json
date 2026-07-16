@@ -1,0 +1,64 @@
+{
+  "id": "senior-bx1-c2-s3",
+  "title": "2.3 二次函数与一元二次方程、不等式（困难）",
+  "level": "topic",
+  "parentSection": "senior-bx1-c2-s3",
+  "summary": "建立二次函数、一元二次方程、一元二次不等式三者之间的联系，利用函数图象与代数变形解决方程与不等式问题。",
+  "concepts": [
+    {
+      "name": "三个二次的关系",
+      "definition": "对于 $f(x)=ax^2+bx+c \\\\ (a\\neq0)$，方程$ax^2+bx+c=0$的根是函数图象与 x 轴交点的横坐标；不等式$ax^2+bx+c>0$（或 <0）的解集对应图象在 x 轴上方（或下方）的 x 取值范围。",
+      "intuition": "把抛物线画出来：交点的横坐标就是方程的解，图象在 x 轴上面的部分对应大于零的不等式。",
+      "formula": "$ax^2+bx+c=0 \\Leftrightarrow f(x)=0;\\quad ax^2+bx+c>0 \\Leftrightarrow f(x)>0$",
+      "example": "解 $x^2-3x+2>0$：因式分解得$(x-1)(x-2)>0$，结合开口向上的抛物线，解集为$x<1$或$x>2$。",
+      "counterexample": "当 $\\Delta<0$且$a>0$ 时，ax^2+bx+c>0$ 恒成立，方程无实根但不等式有解（全体实数）。"
+    },
+    {
+      "name": "判别式 Δ 与根的情况",
+      "definition": "对于 $ax^2+bx+c=0$，判别式$\\Delta=b^2-4ac$。$\\Delta>0$两不等实根；$\\Delta=0$两相等实根；$\\Delta<0$无实根。",
+      "intuition": "Δ 衡量抛物线与 x 轴'碰几次'：碰两次、碰一次、不碰。",
+      "formula": "$\\Delta = b^2 - 4ac$",
+      "example": "$x^2-4x+4=0$中$\\Delta=16-16=0$，有重根$x=2$。",
+      "counterexample": "Δ<0 只说明无实根，在复数范围内仍有根，高中阶段实数范围内无解。"
+    }
+  ],
+  "keyPoints": [
+    "解一元二次不等式：先求对应方程的根，再看开口方向确定解集",
+    "含参数问题需分类讨论开口方向与 Δ 的符号",
+    "数形结合：方程↔交点，不等式↔图象上下方"
+  ],
+  "formulas": [
+    "$x = \\dfrac{-b \\pm \\sqrt{b^2-4ac}}{2a}$",
+    "$\\Delta = b^2 - 4ac$",
+    "$a>0，\\Delta>0 \\Rightarrow ax^2+bx+c>0 \\Leftrightarrow x<x_1 \\text{ 或 } x>x_2$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "解不等式 $2x^2 - 5x + 2 \\leq 0$。",
+      "approach": "因式分解求根，开口向上，小于等于零取两根之间。",
+      "solution": "$2x^2-5x+2=(2x-1)(x-2)\\leq0$，根为$x=\\dfrac12, \\\\ x=2$。因$a=2>0$，解集为$\\dfrac12 \\leq x \\leq 2$。"
+    },
+    {
+      "question": "已知关于 x 的不等式 $x^2+ax+1>0$ 恒成立，求 a 的取值范围。",
+      "approach": "恒成立 ⟺ 对应二次函数最小值大于0，或 Δ<0 且 $a>0$。",
+      "solution": "开口向上，需 $\\Delta=a^2-4<0$，即 -$2<a<2$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "不等式解集写反（如 $a>0$ 时写成两根之间）",
+      "reason": "未结合开口方向，只机械记'大于取两边'而忽略 a 的符号。"
+    },
+    {
+      "mistake": "忽略分母或定义域",
+      "reason": "化归为标准形式前未整理，或含分式时不考虑分母不为零。"
+    }
+  ],
+  "relatedTopics": [
+    "senior-bx1-c2-s1",
+    "senior-bx1-c2-s2",
+    "senior-bx1-c3-s2"
+  ],
+  "difficulty": 4,
+  "readingTimeMinutes": 15
+}

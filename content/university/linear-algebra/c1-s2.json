@@ -1,0 +1,57 @@
+{
+  "id": "uni-la-c1-s2",
+  "title": "§2 全排列和对换",
+  "level": "topic",
+  "parentSection": "uni-la-c1-s2",
+  "relatedTopics": [
+    "uni-la-c1-s1",
+    "uni-la-c1-s3",
+    "uni-la-c1-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握 n 阶行列式定义所需的排列、对换与逆序数概念。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "排列与逆序数",
+      "definition": "n 个不同自然数 $j_1j_2\\cdots j_n$的排列；逆序数$\\tau(j_1\\cdots j_n)$为逆序对个数。",
+      "intuition": "排列描述下标顺序；逆序数决定符号。",
+      "example": "$\\tau(231)=2$。",
+      "counterexample": "偶排列 $\\tau$为偶，奇排列$\\tau$为奇。"
+    },
+    {
+      "name": "对换",
+      "definition": "交换排列中两元素称为对换；对换改变排列奇偶性。",
+      "intuition": "任意排列可经对换化为标准排列。",
+      "example": "相邻对换与远距对换。",
+      "counterexample": "对换次数奇偶性不变。"
+    }
+  ],
+  "keyPoints": [
+    "标准排列 $12\\cdots n$逆序数为 0",
+    "对换奇偶性：(-1)^{$\\text{对换次数}$}",
+    "为 n 阶行列式定义铺垫"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求排列 41352 的逆序数。",
+      "approach": "逐个统计逆序对。",
+      "solution": "$\\tau=5$（奇排列）。"
+    },
+    {
+      "question": "证明对换改变排列奇偶性。",
+      "approach": "归纳或分析逆序数变化。",
+      "solution": "对换使逆序数奇偶性改变。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "逆序数与对换次数混淆",
+      "reason": "逆序数是固有量"
+    },
+    {
+      "mistake": "认为任意排列逆序数相同",
+      "reason": "不同排列一般不同"
+    }
+  ]
+}

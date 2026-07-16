@@ -1,0 +1,61 @@
+{
+  "id": "primary-g2-up-c4-s1",
+  "title": "乘法的初步认识",
+  "level": "topic",
+  "parentSection": "primary-g2-up-c4-s1",
+  "relatedTopics": [
+    "primary-g2-up-c4-s2",
+    "primary-g2-up-c4-s3"
+  ],
+  "difficulty": 1,
+  "summary": "初步认识乘法：求几个相同加数的和的简便运算，认识乘号，会把加法改写为乘法。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "乘法的含义",
+      "definition": "求几个相同加数的和，可以用乘法简便计算；a个b相加写作 b×a 或 a×b。3个4相加，一个一个加麻烦，写成4×3更快。5个2相加：2×$5=10$。相关公式：$4+4+4=4\\times 3=12$",
+      "intuition": "3个4相加，一个一个加麻烦，写成4×3更快。",
+      "example": "5个2相加：2×$5=10$。",
+      "counterexample": "2+3+4加数不同，不能直接用乘法。",
+      "formula": "$4+4+4=4\\times 3=12$"
+    },
+    {
+      "name": "乘法算式各部分",
+      "definition": "乘法算式中，相乘的两个数叫因数，结果叫积。因数×因数=积。3×$4=12$，3和4是因数，12是积。练习时应结合具体情境验算，并说清楚每一步的道理。",
+      "intuition": "因数×因数=积。",
+      "example": "3×$4=12$，3和4是因数，12是积。",
+      "counterexample": "加数不同也写乘法"
+    }
+  ],
+  "keyPoints": [
+    "相同加数才能写乘法",
+    "加数×个数=积",
+    "会读乘法算式",
+    "能在生活情境中指认数量并正确读写"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$3+3+3+3+3=$? 用乘法表示。",
+      "approach": "5个3相加。",
+      "solution": "3×$5=15$。"
+    },
+    {
+      "question": "6×2表示什么？",
+      "approach": "2个6相加或6个2相加。",
+      "solution": "$6+6=12$或$2+2+2+2+2+2=12$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "加数不同也写乘法",
+      "reason": "只有相同加数才能用乘法。"
+    },
+    {
+      "mistake": "因数和个数位置搞混",
+      "reason": "两种读法结果相同，3×4和4×3都是12。"
+    }
+  ],
+  "formulas": [
+    "$\\text{相同加数}\\times\\text{个数}=\\text{积}$"
+  ]
+}

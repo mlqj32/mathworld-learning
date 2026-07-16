@@ -1,0 +1,61 @@
+{
+  "id": "primary-g2-down-c8-s1",
+  "title": "克和千克",
+  "level": "topic",
+  "parentSection": "primary-g2-down-c8-s1",
+  "relatedTopics": [
+    "primary-g2-down-c7-s1",
+    "primary-g2-down-c7-s2",
+    "primary-g2-down-c7-s3"
+  ],
+  "difficulty": 1,
+  "summary": "掌握「克和千克」的核心方法：认识克、千克，掌握质量单位换算和简单称重。",
+  "readingTimeMinutes": 10,
+  "concepts": [
+    {
+      "name": "质量单位",
+      "definition": "克(g)是较轻物体的单位，千克(kg)是常用较大单位。1千克=1000克。称量时用天平或秤，读数带单位。1千克约两袋盐的重量。$500g=0.5kg$；$2kg=2000g$。相关公式：$1\\text{kg}=1000\\text{g}$",
+      "intuition": "1千克约两袋盐的重量。",
+      "example": "$500g=0.5kg$；$2kg=2000g$。",
+      "formula": "$1\\text{kg}=1000\\text{g}$"
+    },
+    {
+      "name": "单位换算",
+      "definition": "大单位化小单位乘进率，小单位化大单位除以进率。比较质量先统一单位。kg→g乘1000，g→kg除1000。$3kg500g=3500g$。",
+      "intuition": "kg→g乘1000，g→kg除1000。",
+      "example": "$3kg500g=3500g$。",
+      "counterexample": "进率用100"
+    }
+  ],
+  "keyPoints": [
+    "认识g和kg",
+    "$1kg=1000g$",
+    "会单位换算",
+    "能估计物体质量"
+  ],
+  "typicalProblems": [
+    {
+      "question": "$2500g=?kg$",
+      "approach": "除以1000。",
+      "solution": "2.5kg。"
+    },
+    {
+      "question": "比较1kg铁和1kg棉花。",
+      "approach": "比质量。",
+      "solution": "一样重。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "进率用100",
+      "reason": "质量进率是1000。"
+    },
+    {
+      "mistake": "千克比克小",
+      "reason": "千克是大单位。"
+    }
+  ],
+  "formulas": [
+    "$1\\text{kg}=1000\\text{g}$"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c12-s1",
+  "title": "第一节 常数项级数的概念和性质",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c12-s1",
+  "relatedTopics": [
+    "uni-calc-down-c12-s2",
+    "uni-calc-down-c12-s3",
+    "uni-calc-down-c12-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握常数项级数的定义、收敛与发散、基本性质及几何级数。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "级数收敛",
+      "definition": "部分和 $S_n=\\sum_{k=1}^n u_k$，若$\\lim S_n=S$存在有限，则$\\sum u_n$收敛于 S。",
+      "intuition": "无穷项求和的极限。",
+      "example": "几何级数 $\\sum ar^n$当 |$r|<1$收敛于$a/(1-r)$。",
+      "counterexample": "发散级数无和。",
+      "formula": "$\\sum u_n=S\\Leftrightarrow\\lim S_n=S$"
+    },
+    {
+      "name": "必要条件",
+      "definition": "收敛级数必有 $\\lim u_n=0$；反之不成立（调和级数反例）。",
+      "intuition": "项不趋于零必发散。",
+      "example": "$\\sum 1/n$发散但$u_n\\to 0$。",
+      "counterexample": "必要条件不可作充分条件。"
+    }
+  ],
+  "keyPoints": [
+    "线性性：收敛级数可逐项加减数乘",
+    "去掉/添加有限项不改变敛散性",
+    "柯西准则：部分和构成柯西列"
+  ],
+  "formulas": [
+    "$\\sum_{n=0}^\\infty ar^n=\\frac a{1-r}\\ (|r|<1)$",
+    "$u_n\\not\\to 0\\Rightarrow\\sum u_n\\text{ 发散}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "判断 $\\sum_{n=1}^\\infty\\frac1{2^n}$的敛散性并求和。",
+      "approach": "几何级数 $r=1/2$。",
+      "solution": "收敛，和为 1。"
+    },
+    {
+      "question": "证明 $\\sum\\frac1n$发散。",
+      "approach": "积分判别或分组。",
+      "solution": "调和级数发散。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "$u_n\\to 0$就判收敛",
+      "reason": "调和级数反例"
+    },
+    {
+      "mistake": "收敛级数可任意换序",
+      "reason": "绝对收敛才可任意换序"
+    }
+  ]
+}

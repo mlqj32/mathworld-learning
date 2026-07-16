@@ -1,0 +1,62 @@
+{
+  "id": "uni-la-c5-s5",
+  "title": "§5 二次型及其标准形（极难）",
+  "level": "topic",
+  "parentSection": "uni-la-c5-s5",
+  "relatedTopics": [
+    "uni-la-c5-s4",
+    "uni-la-c5-s6",
+    "uni-la-c5-s3"
+  ],
+  "difficulty": 4,
+  "summary": "掌握二次型及其矩阵表示、合同变换与标准形。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "二次型",
+      "definition": "$f(\\mathbf x)=\\mathbf x^TA\\mathbf x=\\sum_{i,j}a_{ij}x_ix_j$（A 对称）；线性变换$\\mathbf x=C\\mathbf y$得$f=\\mathbf y^TB\\mathbf y，B=C^TAC$（合同）。",
+      "intuition": "齐次二次多项式。",
+      "example": "$f=x^2+2xy+y^2=(x+y)^2$。",
+      "counterexample": "A 可非唯一但秩相同。",
+      "formula": "$f=\\mathbf x^TA\\mathbf x$"
+    },
+    {
+      "name": "标准形",
+      "definition": "只含平方项 $d_1y_1^2+\\cdots+d_ny_n^2$；正惯性指数=标准形中正系数个数（合同不变）。",
+      "intuition": "化简二次型。",
+      "example": "配方法、正交变换法。",
+      "counterexample": "负惯性指数类似。"
+    }
+  ],
+  "keyPoints": [
+    "秩=非零系数个数（标准形）",
+    "合同变换保惯性指数",
+    "二次型分类：正定、负定、不定"
+  ],
+  "formulas": [
+    "$f=\\mathbf x^TA\\mathbf x$",
+    "$B=C^TAC$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "写出 $f=x^2+4xy+y^2$ 的矩阵。",
+      "approach": "对称矩阵，对角为平方系数，交叉系数折半。",
+      "solution": "$A=\\begin{pmatrix}1&2\\\\2&1\\end{pmatrix}$。"
+    },
+    {
+      "question": "用正交变换化 $f=x_1^2+x_2^2-2x_1x_2$ 为标准形。",
+      "approach": "求 A 特征值。",
+      "solution": "$\\lambda=0,2$，标准形$2y_2^2$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "二次型矩阵不对称",
+      "reason": "交叉项系数折半放两边"
+    },
+    {
+      "mistake": "标准形系数=特征值（正交变换）",
+      "reason": "配方法系数不一定"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "primary-g5-down-c2-s2",
+  "title": "2、5的倍数的特征",
+  "level": "topic",
+  "parentSection": "primary-g5-down-c2-s2",
+  "relatedTopics": [
+    "primary-g5-down-c2-s1",
+    "primary-g5-down-c2-s3",
+    "primary-g5-down-c2-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握2、5的倍数的判断方法，理解个位数字与整除的关系。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "2的倍数特征",
+      "definition": "个位是0、2、4、6、8的整数都是2的倍数。因为10是2的倍数，十位及以上不影响个位奇偶性，所以只需看个位。",
+      "intuition": "偶数个一才能每2个一组分完。",
+      "example": "124、580是2的倍数；127不是。",
+      "formula": "$\\text{个位}\\in\\{0,2,4,6,8\\}$"
+    },
+    {
+      "name": "5的倍数特征",
+      "definition": "个位是0或5的整数都是5的倍数。因为$10=2$×5，整十都是5的倍数，再加上个位0或5仍能被5整除。5个一才能凑成整五。235、760是5的倍数；237不是。相关公式：$\\text{个位}\\in\\{0,5\\}$",
+      "intuition": "5个一才能凑成整五。",
+      "example": "235、760是5的倍数；237不是。",
+      "formula": "$\\text{个位}\\in\\{0,5\\}$"
+    }
+  ],
+  "keyPoints": [
+    "看个位判断2的倍数",
+    "看个位判断5的倍数",
+    "理解既是2又是5的倍数是个位0",
+    "会在数列中找2或5的倍数"
+  ],
+  "typicalProblems": [
+    {
+      "question": "452是2的倍数吗？",
+      "approach": "看个位2。",
+      "solution": "是，个位是2。"
+    },
+    {
+      "question": "既是2又是5的倍数，个位可能是几？",
+      "approach": "同时满足两个条件。",
+      "solution": "只能是0。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "看各位数字之和",
+      "reason": "那是3的倍数特征，不是2或5。"
+    },
+    {
+      "mistake": "认为大数不是2的倍数",
+      "reason": "只看个位，与位数无关。"
+    }
+  ]
+}

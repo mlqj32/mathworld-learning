@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-up-c3-s1",
+  "title": "线段、直线、射线",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c3-s1",
+  "relatedTopics": [
+    "primary-g4-up-c3-s2",
+    "primary-g4-up-c3-s3",
+    "primary-g4-up-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "区分线段、直线、射线，理解各自特征。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "三种线",
+      "definition": "线段有两个端点，可度量长度；射线有一个端点，向一端无限延伸；直线没有端点，向两端无限延伸。端点个数决定类型。手电筒光可看作射线。",
+      "intuition": "端点个数决定类型。",
+      "example": "手电筒光可看作射线。"
+    },
+    {
+      "name": "表示方法",
+      "definition": "线段AB，射线AB（A端点），直线AB或直线l。射线端点在前。尺子上两个刻度间是线段。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "射线端点在前。",
+      "example": "尺子上两个刻度间是线段。"
+    }
+  ],
+  "keyPoints": [
+    "线段两端点可度量",
+    "射线一端无限",
+    "直线两端无限",
+    "正确命名"
+  ],
+  "typicalProblems": [
+    {
+      "question": "线段有几个端点？",
+      "approach": "定义。",
+      "solution": "2个。"
+    },
+    {
+      "question": "直线能度量长度吗？",
+      "approach": "无限延伸。",
+      "solution": "不能。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "射线无端点",
+      "reason": "有一个端点。"
+    },
+    {
+      "mistake": "直线有一端点",
+      "reason": "无端点。"
+    }
+  ]
+}

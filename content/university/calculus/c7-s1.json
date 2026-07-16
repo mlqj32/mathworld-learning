@@ -1,0 +1,57 @@
+{
+  "id": "uni-calc-up-c7-s1",
+  "title": "第一节 微分方程的基本概念",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c7-s1",
+  "relatedTopics": [
+    "uni-calc-up-c7-s2",
+    "uni-calc-up-c7-s3",
+    "uni-calc-up-c7-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握微分方程的基本概念：阶、解、通解、特解、初值问题。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "微分方程",
+      "definition": "含有未知函数及其导数的方程；最高阶导数的阶为方程的阶。",
+      "intuition": "描述变化规律的方程。",
+      "example": "$y'+y=0$ 一阶；$y''+y=0$ 二阶。",
+      "counterexample": "偏微分方程含偏导，本节限常微分方程。"
+    },
+    {
+      "name": "通解与特解",
+      "definition": "通解含与阶数相同个数的任意常数；满足初值条件的解为特解。",
+      "intuition": "常数由初始条件确定。",
+      "example": "$y''+y=0$通解$C_1\\cos x+C_2\\sin x$。",
+      "counterexample": "特解需给定 $y(x_0), \\\\ y'(x_0)$ 等。"
+    }
+  ],
+  "keyPoints": [
+    "验证解：代入方程看恒成立",
+    "初值问题解的存在唯一性（需满足李普希茨等条件）",
+    "解的几何意义：积分曲线族"
+  ],
+  "typicalProblems": [
+    {
+      "question": "验证 $y=C e^{-x}$是$y'+y=0$ 的通解。",
+      "approach": "代入求导。",
+      "solution": "$y'=-C e^{-x}$，y'+y=0$ 成立。"
+    },
+    {
+      "question": "求 $y'=2x$满足$y(0)=1$ 的特解。",
+      "approach": "积分 $y=x^2+C$，代入初值。",
+      "solution": "$y=x^2+1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "通解任意常数个数不对",
+      "reason": "二阶方程应有两个"
+    },
+    {
+      "mistake": "未验证解的定义域",
+      "reason": "如分母为零处无效"
+    }
+  ]
+}

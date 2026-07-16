@@ -1,0 +1,56 @@
+{
+  "id": "primary-g3-down-c1-s2",
+  "title": "认识东北、东南、西北、西南",
+  "level": "topic",
+  "parentSection": "primary-g3-down-c1-s2",
+  "relatedTopics": [
+    "primary-g3-down-c1-s1",
+    "primary-g3-down-c2-s1",
+    "primary-g3-down-c2-s2"
+  ],
+  "difficulty": 2,
+  "summary": "认识八个方向，会在平面图中确定方向。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "八个方向",
+      "definition": "在东、南、西、北之间还有东北、东南、西北、西南四个方向。相邻方向夹角45°。四个主方向之间还有四个。学校在小明家的东北方向。",
+      "intuition": "四个主方向之间还有四个。",
+      "example": "学校在小明家的东北方向。"
+    },
+    {
+      "name": "确定方向",
+      "definition": "先确定一个主方向，再偏东或偏西。如北偏东就是东北。先说主方向再说偏。指南针可测八个方向。练习时应结合具体数值验算，并注意单位与运算顺序。",
+      "intuition": "先说主方向再说偏。",
+      "example": "指南针可测八个方向。"
+    }
+  ],
+  "keyPoints": [
+    "认识八个方向",
+    "在图中标方向",
+    "描述物体位置",
+    "相对方向关系"
+  ],
+  "typicalProblems": [
+    {
+      "question": "东北在哪两个方向之间？",
+      "approach": "东和北。",
+      "solution": "东与北之间。"
+    },
+    {
+      "question": "西南的相对方向？",
+      "approach": "对角。",
+      "solution": "东北。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "东南西北顺序乱",
+      "reason": "顺时针东东南南…。"
+    },
+    {
+      "mistake": "偏方向说反",
+      "reason": "北偏东是东北。"
+    }
+  ]
+}

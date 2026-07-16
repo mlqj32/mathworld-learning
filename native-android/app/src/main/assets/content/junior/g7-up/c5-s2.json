@@ -1,0 +1,60 @@
+{
+  "id": "junior-g7-up-c5-s2",
+  "title": "5.2 解一元一次方程",
+  "level": "topic",
+  "parentSection": "junior-g7-up-c5-s2",
+  "relatedTopics": [
+    "junior-g7-up-c5-s1",
+    "junior-g7-up-c5-s3"
+  ],
+  "difficulty": 2,
+  "summary": "掌握解一元一次方程的基本步骤：去分母、去括号、移项、合并同类项、系数化为 1。",
+  "readingTimeMinutes": 13,
+  "concepts": [
+    {
+      "name": "等式性质",
+      "definition": "等式两边同加（减）、同乘（除以不为零的数）同一个数或式，等式仍成立。",
+      "intuition": "天平两边同时加同样重量，仍然平衡——这就是移项、系数化 1 的依据。",
+      "formula": "$a=b \\Rightarrow a+c=b+c,\\quad a=b \\Rightarrow ka=kb\\ (k\\neq0)$",
+      "example": "$x+3=7$两边减 3 得$x=4$。"
+    },
+    {
+      "name": "移项",
+      "definition": "把方程中的项从一边移到另一边时改变符号，叫移项。",
+      "intuition": "“过桥要变号”——从等号一边到另一边，符号要翻转。",
+      "formula": "$x+3=7 \\Rightarrow x=7-3$",
+      "example": "$2x-5=3$移项得$2x=3+5=8$，x=4$。",
+      "counterexample": "移项时不变号会导致错误，如 $x+3=7$写成$x=7+3$。"
+    }
+  ],
+  "keyPoints": [
+    "移项要变号",
+    "去分母时各项都要乘最小公倍数",
+    "系数化为 1 时注意符号"
+  ],
+  "formulas": [
+    "$ax=b \\Rightarrow x=\\dfrac{b}{a}\\ (a\\neq0)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "解方程 $\\dfrac{2x-1}{3} - \\dfrac{x+2}{2} = 1$。",
+      "approach": "去分母 6，去括号，移项合并。",
+      "solution": "$4(2x-1)-3(x+2)=6$，5x-10=6$，x=16/5$。"
+    },
+    {
+      "question": "解方程 $3(2x-1)-2(x+3)=x+1$。",
+      "approach": "去括号后移项。",
+      "solution": "$6x-3-2x-6=x+1$，3x=10$，x=10/3$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "去分母时漏乘某项",
+      "reason": "方程每一项都要乘最小公倍数，包括常数项。"
+    },
+    {
+      "mistake": "移项不变号",
+      "reason": "移项本质是两边同加相反数，符号必须改变。"
+    }
+  ]
+}

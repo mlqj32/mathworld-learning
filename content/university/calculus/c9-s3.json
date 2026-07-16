@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-down-c9-s3",
+  "title": "第三节 全微分",
+  "level": "topic",
+  "parentSection": "uni-calc-down-c9-s3",
+  "relatedTopics": [
+    "uni-calc-down-c9-s2",
+    "uni-calc-down-c9-s4",
+    "uni-calc-down-c9-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握全微分定义、可微条件及全微分形式不变性。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "全微分",
+      "definition": "若 $\\Delta z=A\\Delta x+B\\Delta y+o(\\rho)$，$\\rho=\\sqrt{\\Delta x^2+\\Delta y^2}$，则$dz=f_x dx+f_y dy$。",
+      "intuition": "函数增量的线性主部。",
+      "example": "$d(x^2+y^2)=2x\\,dx+2y\\,dy$。",
+      "counterexample": "偏导存在不一定可微。",
+      "formula": "$dz=f_x dx+f_y dy$"
+    },
+    {
+      "name": "可微充分条件",
+      "definition": "若 $f_x,f_y$ 在点连续，则 f 在该点可微。",
+      "intuition": "连续偏导保证可微。",
+      "example": "$f=x^2+y^2$ 处处可微。",
+      "counterexample": "偏导存在但间断可能不可微。"
+    }
+  ],
+  "keyPoints": [
+    "可微 $\\Rightarrow$偏导存在且连续$\\nRightarrow$仅偏导存在",
+    "用全微分近似 $\\Delta z\\approx dz$",
+    "可微 $\\Rightarrow$连续"
+  ],
+  "formulas": [
+    "$dz=f_x dx+f_y dy$",
+    "$\\Delta z\\approx dz$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $z=e^{xy}$ 的全微分。",
+      "approach": "求偏导。",
+      "solution": "$dz=e^{xy}(y\\,dx+x\\,dy)$。"
+    },
+    {
+      "question": "判断 $f(x,y)=\\frac{xy}{\\sqrt{x^2+y^2}}$在 (0,0) 是否可微。",
+      "approach": "偏导存在但 $\\Delta z/dz$不趋于0。",
+      "solution": "不可微（沿 $y=x$ 方向检验）。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "偏导存在即写 dz",
+      "reason": "需验证可微"
+    },
+    {
+      "mistake": "dx,dy 与 $\\Delta x,\\Delta y$混用",
+      "reason": "可微时等价"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-up-c4-s3",
+  "title": "第三节 分部积分法",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c4-s3",
+  "relatedTopics": [
+    "uni-calc-up-c4-s2",
+    "uni-calc-up-c4-s4",
+    "uni-calc-up-c4-s1"
+  ],
+  "difficulty": 4,
+  "summary": "熟练运用分部积分公式 $\\int u\\,dv=uv-\\int v\\,du$，掌握 u 的选取次序 LIATE。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "分部积分",
+      "definition": "$\\int u\\,dv=uv-\\int v\\,du$；等价$\\int u(x)v'(x)dx=u(x)v(x)-\\int v(x)u'(x)dx$。",
+      "intuition": "把一个积分化为另一个（ hopefully 更简单）。",
+      "example": "$\\int x e^x dx=x e^x-\\int e^x dx=x e^x-e^x+C$。",
+      "counterexample": "选 u,dv 不当可能循环或更复杂。",
+      "formula": "$\\int u\\,dv=uv-\\int v\\,du$"
+    },
+    {
+      "name": "LIATE 选 u",
+      "definition": "优先选：Logarithm, Inverse trig, Algebraic, Trigonometric, Exponential 为 u。",
+      "intuition": "前者求导后变简单。",
+      "example": "$\\int x\\ln x\\,dx$取$u=\\ln x$。",
+      "counterexample": "有时需多次分部或组合换元。"
+    }
+  ],
+  "keyPoints": [
+    "$\\int e^x\\sin x\\,dx$需两次分部得递推",
+    "定积分分部：代入上下限",
+    "表格法可用于重复分部"
+  ],
+  "formulas": [
+    "$\\int u\\,dv=uv-\\int v\\,du$",
+    "$\\int e^x\\sin x\\,dx=\\frac{e^x(\\sin x-\\cos x)}2+C$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\int x^2 e^x\\,dx$。",
+      "approach": "两次分部，$u=x^2$。",
+      "solution": "$e^x(x^2-2x+2)+C$。"
+    },
+    {
+      "question": "求 $\\int\\arctan x\\,dx$。",
+      "approach": "$u=\\arctan x, \\\\ dv=dx$。",
+      "solution": "$x\\arctan x-\\frac12\\ln(1+x^2)+C$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "分部时 v 取错导致 $\\int v\\,du$更复杂",
+      "reason": "应预判"
+    },
+    {
+      "mistake": "定积分分部忘记代入上下限",
+      "reason": "$[uv]_a^b-\\int_a^b v\\,du$"
+    }
+  ]
+}

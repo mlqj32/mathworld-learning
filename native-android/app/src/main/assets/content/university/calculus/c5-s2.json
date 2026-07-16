@@ -1,0 +1,62 @@
+{
+  "id": "uni-calc-up-c5-s2",
+  "title": "第二节 微积分基本公式",
+  "level": "topic",
+  "parentSection": "uni-calc-up-c5-s2",
+  "relatedTopics": [
+    "uni-calc-up-c5-s1",
+    "uni-calc-up-c5-s3",
+    "uni-calc-up-c5-s4"
+  ],
+  "difficulty": 4,
+  "summary": "掌握积分上限函数与牛顿-莱布尼茨公式，建立微积分基本定理。",
+  "readingTimeMinutes": 25,
+  "concepts": [
+    {
+      "name": "积分上限函数",
+      "definition": "$\\Phi(x)=\\int_a^x f(t)dt$，则$\\Phi'(x)=f(x)$（f 连续时）。",
+      "intuition": "积分对上限求导得被积函数。",
+      "example": "$\\frac d{dx}\\int_0^x e^{t^2}dt=e^{x^2}$。",
+      "counterexample": "需 f 连续；端点变限时用链式法则。",
+      "formula": "$\\Phi'(x)=f(x)$"
+    },
+    {
+      "name": "牛顿-莱布尼茨公式",
+      "definition": "若 $F'=f$且 f 在 [a,b] 可积，则$\\int_a^b f(x)dx=F(b)-F(a)=F(x)|_a^b$。",
+      "intuition": "定积分=原函数在端点之差。",
+      "example": "$\\int_0^\\pi\\sin x\\,dx=-\\cos x|_0^\\pi=2$。",
+      "counterexample": "需 f 连续或满足可积+原函数存在。"
+    }
+  ],
+  "keyPoints": [
+    "变限积分求导：$\\frac d{dx}\\int_{\\alpha(x)}^{\\beta(x)}f= f(\\beta)\\beta'-f(\\alpha)\\alpha'$",
+    "NTF 是计算定积分的主要工具",
+    "注意原函数选取"
+  ],
+  "formulas": [
+    "$\\int_a^b f(x)dx=F(b)-F(a)$",
+    "$\\frac d{dx}\\int_a^x f(t)dt=f(x)$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\frac d{dx}\\int_x^{x^2}\\ln t\\,dt$。",
+      "approach": "变限公式。",
+      "solution": "$2x\\ln(x^2)-\\ln x=x(2\\ln x-1)$。"
+    },
+    {
+      "question": "求 $\\int_0^2|x-1|\\,dx$。",
+      "approach": "分段写原函数。",
+      "solution": "$\\int_0^1(1-x)dx+\\int_1^2(x-1)dx=1$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "NTF 用于不可积函数",
+      "reason": "需满足定理条件"
+    },
+    {
+      "mistake": "变限求导忘记链式法则",
+      "reason": "$\\beta(x)$复合"
+    }
+  ]
+}

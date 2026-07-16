@@ -1,0 +1,60 @@
+{
+  "id": "primary-g6-up-c1-s2",
+  "title": "一个数乘分数",
+  "level": "topic",
+  "parentSection": "primary-g6-up-c1-s2",
+  "relatedTopics": [
+    "primary-g6-up-c1-s1",
+    "primary-g6-up-c1-s3",
+    "primary-g6-up-c1-s4"
+  ],
+  "difficulty": 2,
+  "summary": "掌握分数乘法的计算法则，理解求一个数的几分之几。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "分数乘法意义",
+      "definition": "一个数乘分数表示求这个数的几分之几是多少。如6×$\\frac{2}{3}$表示求6的$\\frac{2}{3}$是多少，即把6平均分成3份取2份，得4。",
+      "intuition": "分数乘法是\"取一部分\"的运算。",
+      "example": "6×$\\frac{2}{3}=4$；10×$\\frac{1}{5}=2$。"
+    },
+    {
+      "name": "计算法则",
+      "definition": "整数乘分数：用整数乘分子作分子，分母不变，能约分先约分。6×$\\frac{2}{3}=\\frac{6×2}{3}=\\frac{12}{3}=4$。",
+      "intuition": "先约分再乘更简便。",
+      "example": "8×$\\frac{3}{4}=\\frac{8×3}{4}=6$。",
+      "formula": "$a\\times\\frac{b}{c}=\\frac{a\\times b}{c}$"
+    }
+  ],
+  "keyPoints": [
+    "理解求一个数的几分之几",
+    "整数乘分数先约分再算",
+    "结果化成最简分数",
+    "能解简单应用题"
+  ],
+  "typicalProblems": [
+    {
+      "question": "计算15×$\\frac{2}{5}$。",
+      "approach": "15与5约分得3。",
+      "solution": "6。"
+    },
+    {
+      "question": "一根绳长12m，用去$\\frac{1}{4}$，用去多少？",
+      "approach": "12×$\\frac{1}{4}$。",
+      "solution": "3m。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "分子分母都乘整数",
+      "reason": "只乘分子，分母不变。"
+    },
+    {
+      "mistake": "忘记约分",
+      "reason": "如4×$\\frac{1}{2}$应得2不是$\\frac{4}{2}$。"
+    }
+  ],
+  "formulas": [
+    "$a\\times\\frac{b}{c}=\\frac{ab}{c}$"
+  ]
+}

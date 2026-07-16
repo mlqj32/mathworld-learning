@@ -1,0 +1,54 @@
+{
+  "id": "primary-g3-up-c1-s2",
+  "title": "根据直观图判断积木形状",
+  "level": "topic",
+  "parentSection": "primary-g3-up-c1-s2",
+  "relatedTopics": [
+    "primary-g3-up-c1-s1",
+    "primary-g3-up-c1-s3"
+  ],
+  "difficulty": 2,
+  "summary": "根据给出的直观图（从某方向看到的形状），判断积木的摆放方式或组成。",
+  "readingTimeMinutes": 9,
+  "concepts": [
+    {
+      "name": "读直观图",
+      "definition": "直观图是从某一方向看到的平面图形，要根据它推断积木的组成。",
+      "intuition": "图是“照片”，要还原成“实物”怎么摆。",
+      "example": "看到三个竖排的正方形，可能是三个正方体竖着叠。"
+    },
+    {
+      "name": "推理验证",
+      "definition": "列出可能的摆法，再对照其他方向的信息排除或确认。",
+      "intuition": "有时一种图对应多种摆法，需要更多信息。",
+      "example": "两个正方形并排，可能是两个正方体并排，也可能是一个长方体。"
+    }
+  ],
+  "keyPoints": [
+    "从直观图还原立体",
+    "可能有多种摆法",
+    "结合多方向信息判断"
+  ],
+  "typicalProblems": [
+    {
+      "question": "从正面看是2×2四个正方形，最少几个正方体？",
+      "approach": "至少4个排成2×2。",
+      "solution": "至少4个正方体。"
+    },
+    {
+      "question": "看到L形三个正方形，可能是怎么摆的？",
+      "approach": "三个正方体L形排列。",
+      "solution": "三个正方体组成L形。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "只看一个面就确定",
+      "reason": "有时需要看多方向才能确定。"
+    },
+    {
+      "mistake": "数方块个数错",
+      "reason": "被挡住的也要算进去。"
+    }
+  ]
+}

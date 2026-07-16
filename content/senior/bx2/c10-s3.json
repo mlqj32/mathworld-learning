@@ -1,0 +1,60 @@
+{
+  "id": "senior-bx2-c10-s3",
+  "title": "10.3 频率与概率",
+  "level": "topic",
+  "parentSection": "senior-bx2-c10-s3",
+  "relatedTopics": [
+    "senior-bx2-c10-s2",
+    "senior-bx2-c10-s1"
+  ],
+  "difficulty": 4,
+  "summary": "理解频率与概率的关系及大数定律思想，会用频率估计概率，了解随机模拟（蒙特卡洛）方法。",
+  "readingTimeMinutes": 14,
+  "concepts": [
+    {
+      "name": "频率与概率",
+      "definition": "在 n 次重复试验中，事件 A 发生次数 $n_A$，频率$\\dfrac{n_A}{n}$；n 很大时频率稳定于概率（大数定律）。",
+      "intuition": "做实验次数越多，频率越接近真实概率。",
+      "formula": "$f_n(A)=\\dfrac{n_A}{n}\\approx P(A)$",
+      "example": "掷硬币 1000 次，正面频率约 0.5。"
+    },
+    {
+      "name": "随机模拟",
+      "definition": "用计算机产生随机数模拟试验，以频率估计概率。",
+      "intuition": "用“假实验”代替真实验求近似概率。",
+      "example": "用随机数估计 $\\pi$的蒙特卡洛方法。"
+    }
+  ],
+  "keyPoints": [
+    "频率是估计，概率是理论值",
+    "试验次数越大估计越准",
+    "模拟需保证随机性与重复足够多次"
+  ],
+  "formulas": [
+    "$f_n(A)=\\dfrac{n_A}{n}$",
+    "$\\lim_{n\\to\\infty} f_n(A)=P(A)$",
+    "$P(A)\\approx\\dfrac{m}{n}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "某事件 100 次试验发生 23 次，估计概率。",
+      "approach": "频率估计。",
+      "solution": "$\\hat P\\approx0.23$。"
+    },
+    {
+      "question": "为何频率会稳定于概率？",
+      "approach": "大数定律。",
+      "solution": "试验次数增大，随机波动相对减小，频率趋近概率。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "少量试验的频率当作精确概率",
+      "reason": "频率有随机波动。"
+    },
+    {
+      "mistake": "认为概率必须等于频率",
+      "reason": "概率是理论值，频率是估计。"
+    }
+  ]
+}

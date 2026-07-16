@@ -1,0 +1,65 @@
+{
+  "id": "junior-g9-down-c26-s2",
+  "title": "26.2 实际问题与反比例函数（困难）",
+  "level": "topic",
+  "parentSection": "junior-g9-down-c26-s2",
+  "relatedTopics": [
+    "junior-g9-down-c26-s1",
+    "junior-g9-down-c27-s1",
+    "junior-g9-down-c27-s2"
+  ],
+  "difficulty": 3,
+  "summary": "会用反比例函数解决行程、工程、几何面积等实际问题，正确建立 $xy=k$ 模型并注意自变量取值范围。",
+  "readingTimeMinutes": 13,
+  "concepts": [
+    {
+      "name": "反比例关系建模",
+      "definition": "若两个变量 x,y 满足 $xy=k$（k 为常数），则它们成反比例关系，可用$y=\\dfrac{k}{x}$描述。",
+      "intuition": "一个变大、另一个变小，且乘积不变，如固定路程时速度与时间成反比。",
+      "formula": "$xy=k$",
+      "example": "100 km 路程，速度 $v km/h$与时间 t h 满足$vt=100$。",
+      "counterexample": "$y=\\dfrac{k}{x}+1$不是反比例，乘积不恒定。"
+    },
+    {
+      "name": "几何中的反比例",
+      "definition": "反比例函数图象上任意一点向两坐标轴作垂线，所围矩形面积等于 |k|。",
+      "intuition": "|$x|\\cdot|y|=|k|$，矩形面积直接读出 |k|。",
+      "formula": "$S_{\\text{矩形}}=|k|$",
+      "example": "$y=\\dfrac{12}{x}$上点 (3,4)，矩形面积$3\\times4=12=|k|$。",
+      "counterexample": "三角形面积不是 |k|，需区分矩形与三角形模型。"
+    }
+  ],
+  "keyPoints": [
+    "先找乘积为定值的两个量",
+    "确定 k 的实际意义与单位",
+    "注意自变量实际取值范围",
+    "双曲线应用常涉及象限限制"
+  ],
+  "formulas": [
+    "$xy=k$",
+    "$vt=s$",
+    "$S=|k|$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "汽车以 $60 km/h$行驶需 4 h，求以$80 km/h$ 行驶所需时间。",
+      "approach": "路程一定，速度与时间成反比。",
+      "solution": "$60\\times4=80t，t=3 h$。"
+    },
+    {
+      "question": "矩形面积 24，一边长 x，另一边 y，求 y 关于 x 的函数及 $x=6$ 时 y。",
+      "approach": "$xy=24$。",
+      "solution": "$y=\\dfrac{24}{x}$；$x=6$时$y=4$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "和成反比的两个量相加为定值",
+      "reason": "反比例是乘积为定值，不是和为定值。"
+    },
+    {
+      "mistake": "忽略实际问题中自变量不能为 0",
+      "reason": "如时间、边长等必须取正值。"
+    }
+  ]
+}

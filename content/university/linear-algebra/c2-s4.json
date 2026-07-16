@@ -1,0 +1,60 @@
+{
+  "id": "uni-la-c2-s4",
+  "title": "§4 矩阵分块法",
+  "level": "topic",
+  "parentSection": "uni-la-c2-s4",
+  "relatedTopics": [
+    "uni-la-c2-s3",
+    "uni-la-c2-s2",
+    "uni-la-c2-s1"
+  ],
+  "difficulty": 4,
+  "summary": "掌握矩阵分块运算及分块求逆（对角块、三角块）。",
+  "readingTimeMinutes": 20,
+  "concepts": [
+    {
+      "name": "分块矩阵",
+      "definition": "将矩阵划分为子块，加法对应块相加；乘法按块乘法（维数匹配）。",
+      "intuition": "大矩阵分块简化运算。",
+      "example": "$\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix}$^{-1}=$\\begin{pmatrix}A^{-1}&0\\\\0&B^{-1}\\end{pmatrix}$。",
+      "counterexample": "块乘法维数须匹配。"
+    },
+    {
+      "name": "分块求逆",
+      "definition": "对角块矩阵逆为各块逆；$\\begin{pmatrix}A&C\\\\0&B\\end{pmatrix}$^{-1}=$\\begin{pmatrix}A^{-1}&-A^{-1}CB^{-1}\\\\0&B^{-1}\\end{pmatrix}$。",
+      "intuition": "上三角块逆公式。",
+      "example": "分块对角阵求逆。",
+      "counterexample": "公式需块可逆。"
+    }
+  ],
+  "keyPoints": [
+    "分块转置：块转置且转置",
+    "分块用于理论证明",
+    "稀疏结构利用分块"
+  ],
+  "formulas": [
+    "$\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix}^{-1}=\\begin{pmatrix}A^{-1}&0\\\\0&B^{-1}\\end{pmatrix}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "设 $A=\\begin{pmatrix}E&0\\\\C&D\\end{pmatrix}$（E,D 可逆），求$A^{-1}$。",
+      "approach": "分块公式。",
+      "solution": "$A^{-1}=\\begin{pmatrix}E&0\\\\-D^{-1}CE&D^{-1}\\end{pmatrix}$。"
+    },
+    {
+      "question": "计算 $\\begin{pmatrix}1&0&2\\\\0&1&0\\\\3&0&1\\end{pmatrix}\\begin{pmatrix}1&1\\\\0&1\\\\1&0\\end{pmatrix}$的分块乘法。",
+      "approach": "按块划分。",
+      "solution": "按块乘法规则计算。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "分块乘法维数不匹配",
+      "reason": "左块列=右块行"
+    },
+    {
+      "mistake": "非对角块直接用对角公式",
+      "reason": "用正确分块逆公式"
+    }
+  ]
+}

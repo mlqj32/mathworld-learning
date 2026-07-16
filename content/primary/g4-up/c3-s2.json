@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-up-c3-s2",
+  "title": "角",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c3-s2",
+  "relatedTopics": [
+    "primary-g4-up-c3-s1",
+    "primary-g4-up-c3-s3",
+    "primary-g4-up-c3-s4"
+  ],
+  "difficulty": 2,
+  "summary": "认识角，区分锐角、直角、钝角。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "角的概念",
+      "definition": "从一点引出两条射线所组成的图形叫角。这个点叫顶点，两条射线叫边。角的大小与边的长短无关。角由顶点和两条边决定。三角尺上的角。",
+      "intuition": "角由顶点和两条边决定。",
+      "example": "三角尺上的角。"
+    },
+    {
+      "name": "角的分类",
+      "definition": "锐角<90°，直角=90°，钝角90°～180°，平角=180°，周角=360°。按度数分类。45°锐角，120°钝角。",
+      "intuition": "按度数分类。",
+      "example": "45°锐角，120°钝角。"
+    }
+  ],
+  "keyPoints": [
+    "角有顶点和边",
+    "大小与边长无关",
+    "分类按度数",
+    "会用三角尺判断"
+  ],
+  "typicalProblems": [
+    {
+      "question": "角的大小与什么有关？",
+      "approach": "边的张开程度。",
+      "solution": "与边长无关。"
+    },
+    {
+      "question": "100°是什么角？",
+      "approach": "90°<100°<180°。",
+      "solution": "钝角。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "边越长角越大",
+      "reason": "与边长无关。"
+    },
+    {
+      "mistake": "直角>钝角",
+      "reason": "钝角>90°。"
+    }
+  ]
+}

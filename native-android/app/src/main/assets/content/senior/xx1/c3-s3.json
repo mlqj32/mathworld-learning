@@ -1,0 +1,60 @@
+{
+  "id": "senior-xx1-c3-s3",
+  "title": "3.3 抛物线（极难）",
+  "level": "topic",
+  "parentSection": "senior-xx1-c3-s3",
+  "relatedTopics": [
+    "senior-xx1-c3-s2",
+    "senior-xx1-c3-s1"
+  ],
+  "difficulty": 4,
+  "summary": "理解抛物线的定义、标准方程、焦点与准线，掌握四种开口形式及几何性质。",
+  "readingTimeMinutes": 16,
+  "concepts": [
+    {
+      "name": "抛物线定义",
+      "definition": "平面内到定点 F（焦点）与定直线 l（准线）距离相等的点的轨迹；$y^2=2px$（$p>0$）焦点$(\\dfrac{p}{2},0)$，准线$x=-\\dfrac{p}{2}$。",
+      "intuition": "抛出的物体轨迹近似抛物线。",
+      "formula": "$|PF|=d(P,l)$",
+      "example": "$y^2=4x$中$p=2$，焦点 (1,0)。"
+    },
+    {
+      "name": "四种形式",
+      "definition": "$y^2=\\pm2px$，$x^2=\\pm2py$，焦点在坐标轴上，p 为焦准距一半。",
+      "intuition": "开口方向看平方项在哪个变量上。"
+    }
+  ],
+  "keyPoints": [
+    "$p>0$ 决定开口方向与焦点位置",
+    "焦点到准线距离为 p",
+    "过焦点且垂直对称轴的弦叫通径，长 2p"
+  ],
+  "formulas": [
+    "$y^2=2px$",
+    "$F(\\dfrac{p}{2},0)$",
+    "$x=-\\dfrac{p}{2}$",
+    "$|PF|=x+\\dfrac{p}{2}\\text{（对 }y^2=2px\\text{）}$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "抛物线 $y^2=8x$ 的焦点与准线？",
+      "approach": "$2p=8,p=4$。",
+      "solution": "焦点 (2,0)，准线 $x=-2$。"
+    },
+    {
+      "question": "到焦点 (0,2) 与准线 $y=-2$ 等距的轨迹？",
+      "approach": "定义。",
+      "solution": "$x^2=8y$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "焦点坐标 (p,0) 而非 $(\\dfrac{p}{2},0)$",
+      "reason": "$y^2=2px$焦点为$(\\dfrac{p}{2},0)$。"
+    },
+    {
+      "mistake": "开口向 x 轴正半轴写 $x^2=2py$",
+      "reason": "应为 $y^2=2px$。"
+    }
+  ]
+}

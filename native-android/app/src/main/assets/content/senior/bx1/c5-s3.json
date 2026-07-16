@@ -1,0 +1,60 @@
+{
+  "id": "senior-bx1-c5-s3",
+  "title": "5.3 诱导公式",
+  "level": "topic",
+  "parentSection": "senior-bx1-c5-s3",
+  "relatedTopics": [
+    "senior-bx1-c5-s2",
+    "senior-bx1-c5-s4",
+    "senior-bx1-c5-s1"
+  ],
+  "difficulty": 3,
+  "summary": "掌握诱导公式“奇变偶不变，符号看象限”的推导与应用，会将任意角三角函数化为锐角三角函数。",
+  "readingTimeMinutes": 15,
+  "concepts": [
+    {
+      "name": "诱导公式",
+      "definition": "形如 $\\sin(2k\\pi+\\alpha)=\\sin\\alpha$；$\\sin(\\pi-\\alpha)=\\sin\\alpha$；$\\sin(\\dfrac\\pi2-\\alpha)=\\cos\\alpha$等，统一将角化到$0\\sim2\\pi$或锐角。",
+      "intuition": "看 $\\alpha$视为锐角时，原角在哪个象限，函数取该象限符号。",
+      "formula": "$\\sin(\\pi-\\alpha)=\\sin\\alpha，\\cos(\\pi+\\alpha)=-\\cos\\alpha$",
+      "example": "$\\sin\\dfrac{5\\pi}{6}=\\sin(\\pi-\\dfrac\\pi6)=\\sin\\dfrac\\pi6=\\dfrac12$。"
+    },
+    {
+      "name": "奇变偶不变",
+      "definition": "形如 $\\sin(\\dfrac{k\\pi}{2}\\pm\\alpha)$：k 为奇数时函数名互换（sin↔cos），k 为偶数时不变；符号由象限定。",
+      "intuition": "“$dfrac\\pi2$的奇数倍”换名，“偶数倍”不换名。"
+    }
+  ],
+  "keyPoints": [
+    "先化到 $0\\sim2\\pi$再用公式",
+    "“符号看象限”中 $\\alpha$一律当锐角",
+    "注意 $\\tan$的周期为$\\pi$"
+  ],
+  "formulas": [
+    "$\\sin(2k\\pi+\\alpha)=\\sin\\alpha$",
+    "$\\sin(\\dfrac\\pi2+\\alpha)=\\cos\\alpha$",
+    "$\\cos(\\pi-\\alpha)=-\\cos\\alpha$"
+  ],
+  "typicalProblems": [
+    {
+      "question": "求 $\\cos\\dfrac{7\\pi}{4}$。",
+      "approach": "$\\dfrac{7\\pi}{4}=2\\pi-\\dfrac\\pi4$。",
+      "solution": "$\\cos\\dfrac{7\\pi}{4}=\\cos(-\\dfrac\\pi4)=\\cos\\dfrac\\pi4=\\dfrac{\\sqrt{2}}{2}$。"
+    },
+    {
+      "question": "化简 $\\sin(\\pi+\\alpha)$。",
+      "approach": "诱导公式。",
+      "solution": "-$\\sin\\alpha$。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "奇变偶不变用错 k",
+      "reason": "看 $\\dfrac{k\\pi}{2}$中 k 的奇偶，不是看整个角。"
+    },
+    {
+      "mistake": "符号看象限时把 $\\alpha$当钝角",
+      "reason": "一律假设 $\\alpha$为锐角。"
+    }
+  ]
+}

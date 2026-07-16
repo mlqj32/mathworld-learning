@@ -1,0 +1,56 @@
+{
+  "id": "primary-g4-up-c3-s3",
+  "title": "角的度量",
+  "level": "topic",
+  "parentSection": "primary-g4-up-c3-s3",
+  "relatedTopics": [
+    "primary-g4-up-c3-s2",
+    "primary-g4-up-c3-s4",
+    "primary-g4-up-c3-s1"
+  ],
+  "difficulty": 2,
+  "summary": "认识量角器，会度量角和画角。",
+  "readingTimeMinutes": 11,
+  "concepts": [
+    {
+      "name": "量角器",
+      "definition": "量角器用于度量角的大小，单位是度（°）。中心对顶点，0度线对一边，读另一边的刻度。中心对顶点，边对0线。度量得65°。",
+      "intuition": "中心对顶点，边对0线。",
+      "example": "度量得65°。"
+    },
+    {
+      "name": "画角",
+      "definition": "先画射线，端点对准量角器中心，0刻度线重合，在所需度数处点一点，连射线。先画一边再定点。画50°角。",
+      "intuition": "先画一边再定点。",
+      "example": "画50°角。"
+    }
+  ],
+  "keyPoints": [
+    "1周角=360°",
+    "1平角=180°",
+    "会读量角器",
+    "会画指定度数的角"
+  ],
+  "typicalProblems": [
+    {
+      "question": "周角多少度？",
+      "approach": "转一圈。",
+      "solution": "360°。"
+    },
+    {
+      "question": "量角器读数看错内外圈？",
+      "approach": "看0刻度在哪圈。",
+      "solution": "0在内圈读内圈。"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "内外圈读反",
+      "reason": "看0刻度位置。"
+    },
+    {
+      "mistake": "中心不对顶点",
+      "reason": "必须对准。"
+    }
+  ]
+}
